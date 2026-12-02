@@ -269,7 +269,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Failed to connect to rendezvous server", "No se pudo conectar al servidor de encuentro"),
 
-        ("Please try later", "Por favor intente mas tarde"),
+        ("Please try later", "Por favor intente más tarde"),
 
         ("Remote desktop is offline", "El escritorio remoto está desconectado"),
 
@@ -535,7 +535,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Total", "Total"),
 
-        ("items", "items"),
+        ("items", "elementos"),
 
         ("Selected", "Seleccionado"),
 
@@ -585,9 +585,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Unsupported", "No soportado"),
 
-        ("Peer denied", "Par denegado"),
+        ("Peer denied", "Conexión rechazada"),
 
-        ("Peer exit", "Par salio"),
+        ("Peer exit", "Par desconectado"),
 
         ("Failed to turn off", "Error al apagar"),
 
@@ -595,9 +595,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Language", "Idioma"),
 
-        ("Keep RustDesk background service", "Dejar MyDesk como Servicio en 2do plano"),
+        ("Keep RustDesk background service", "Dejar MyDesk como Servicio en segundo plano"),
 
-        ("Ignore Battery Optimizations", "Ignorar optimizacioens de bateria"),
+        ("Ignore Battery Optimizations", "Ignorar optimizaciones de batería"),
 
         ("android_open_battery_optimizations_tip", "Si deseas deshabilitar esta característica, por favor, ve a la página siguiente de ajustes, busca y entra en  [Batería] y desmarca [Sin restricción]"),
 
@@ -613,11 +613,11 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Translate mode", "Modo traducido"),
 
-        ("Use permanent password", "Usar contraseña permamente"),
+        ("Use permanent password", "Usar contraseña permanente"),
 
         ("Use both passwords", "Usar ambas contraseñas"),
 
-        ("Set permanent password", "Establecer contraseña permamente"),
+        ("Set permanent password", "Establecer contraseña permanente"),
 
         ("Enable remote restart", "Habilitar reinicio remoto"),
 
@@ -627,7 +627,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Restarting remote device", "Reiniciando dispositivo remoto"),
 
-        ("remote_restarting_tip", "El dispositivo remoto se está reiniciando. Por favor cierre este mensaje y vuelva a conectarse con la contraseña peremanente en unos momentos."),
+        ("remote_restarting_tip", "El dispositivo remoto se está reiniciando. Por favor cierre este mensaje y vuelva a conectarse con la contraseña permanente en unos momentos."),
 
         ("Copied", "Copiado"),
 
@@ -737,7 +737,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Please wait for confirmation of UAC...", "Por favor, espera confirmación de UAC"),
 
-        ("elevated_foreground_window_tip", "La ventana actual del escritorio remoto necesita privilegios elevados para funcionar, así que no puedes usar ratón y teclado temporalmente. Puedes solicitar al usuario remoto que minimize la ventana actual o hacer clic en el botón de elevación de la ventana de gestión de conexión. Para evitar este problema, se recomienda instalar el programa en el dispositivo remto."),
+        ("elevated_foreground_window_tip", "La ventana actual del escritorio remoto necesita privilegios elevados para funcionar, así que no puedes usar ratón y teclado temporalmente. Puedes solicitar al usuario remoto que minimize la ventana actual o hacer clic en el botón de elevación de la ventana de gestión de conexión. Para evitar este problema, se recomienda instalar el programa en el dispositivo remoto."),
 
         ("Disconnected", "Desconectado"),
 
@@ -891,7 +891,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("No transfers in progress", "No hay transferencias en curso"),
 
-        ("Set one-time password length", "Establecer contraseña de un solo uso"),
+        ("Set one-time password length", "Establecer la longitud de la contraseña de un solo uso"),
 
         ("RDP Settings", "Ajustes RDP"),
 
@@ -1117,7 +1117,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Email verification code must be 6 characters.", "El código de verificación por mail debe tener 6 caracteres"),
 
-        ("2FA code must be 6 digits.", "El cóidigo 2FA debe tener 6 dígitos"),
+        ("2FA code must be 6 digits.", "El código 2FA debe tener 6 dígitos"),
 
         ("Multiple Windows sessions found", "Encontradas sesiones de múltiples ventanas"),
 
@@ -1163,7 +1163,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("default_proxy_tip", "El protocolo y puerto predeterminados es Socks5 y 1080"),
 
-        ("no_audio_input_device_tip", "No se ha encontrado ningún dispositivo de entrada de autio."),
+        ("no_audio_input_device_tip", "No se ha encontrado ningún dispositivo de entrada de audio."),
 
         ("Incoming", "Entrante"),
 
@@ -1219,7 +1219,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Send clipboard keystrokes", "Enviar pulsaciones de teclas"),
 
-        ("network_error_tip", "Por fvor, comprueba tu conexión de red e inténtalo de nuevo."),
+        ("network_error_tip", "Por favor, comprueba tu conexión de red e inténtalo de nuevo."),
 
         ("Unlock with PIN", "Desbloquear con PIN"),
 
@@ -1263,7 +1263,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Update client clipboard", "Actualizar portapapeles del cliente"),
 
-        ("Untagged", "Sin itiquetar"),
+        ("Untagged", "Sin etiquetar"),
 
         ("new-version-of-{}-tip", "Hay una nueva versión de {} disponible"),
 
@@ -1373,7 +1373,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Terminal (Run as administrator)", "Terminal (Ejecutar como administrador)"),
 
-        ("terminal-admin-login-tip", "Por favor, introduzca el usuario y la contrasseña del administrador en el lado controlado."),
+        ("terminal-admin-login-tip", "Por favor, introduzca el usuario y la contraseña del administrador en el lado controlado."),
 
         ("Failed to get user token.", "No se ha podido obtener el token de usuario"),
 
@@ -1387,7 +1387,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("elevation_username_tip", "Introduzca el nombre de usuario o dominio\\NombreDeUsuario"),
 
-        ("Preparing for installation ...", "Preparando instlación..."),
+        ("Preparing for installation ...", "Preparando instalación..."),
 
         ("Show my cursor", "Mostrar mi cursor"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "Habilitar perforación de agujero TCP"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "La solicitud de compartir pantalla fue rechazada en el dispositivo remoto"),
 
         ("The screen sharing request timed out on the remote device", "La solicitud de compartir pantalla ha agotado el tiempo de espera en el dispositivo remoto"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Cuánto tiempo espera una conexión de relé ya establecida a la conexión directa WebRTC antes de usarse en su lugar. Auméntelo para dar más tiempo a una conexión directa lenta; redúzcalo para recurrir antes al relé en redes donde no es posible una conexión directa. Déjelo vacío para el valor predeterminado de 2.5 segundos."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Para comenzar una llamada de voz activar \"Captura de audio\" en la página \"Compartir pantalla\"."),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "Su servidor personalizado usa HTTP sin cifrar. Contacte con su administrador para habilitar HTTPS."),
+
         ("api_server_empty_tip", "Con el Servidor API vacío, su servidor personalizado usa HTTP de forma predeterminada. Contacte con su administrador para habilitar HTTPS."),
+
         ("RustDesk storage", "Almacenamiento de MyDesk"),
+
         ("Other folders", "Otras carpetas"),
+
         ("Choose which folder remote devices can access.", "Elija a qué carpeta pueden acceder los dispositivos remotos."),
+
         ("android-logs-folder-tip", "Elija Android → media para guardar los archivos de registro."),
+
         ("Choose folder", "Elegir carpeta"),
+
         ("Please select Android → media.", "Seleccione Android → media."),
+
         ("Trust duration (days)", "Duración de la confianza (días)"),
+
         ("Renew trust", "Renovar confianza"),
+
         ("install-directory-not-empty-tip", "La carpeta seleccionada no está vacía. La instalación puede eliminar los datos existentes. Considera elegir otra carpeta."),
+
         ("Request approval", "Solicitar aprobación"),
+
         ("Forever", "Para siempre"),
 
         ("username-login-disabled-oidc-unavailable", "El inicio de sesión con nombre de usuario y contraseña está deshabilitado y no hay métodos de inicio de sesión OIDC disponibles."),
@@ -1651,6 +1666,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Para acceso desatendido en Wayland, pruebe la captura de pantalla DRM o use X11 si no funciona."),
 
         ("login-wayland-drm-tip", "Para acceder a la pantalla de inicio de sesión de Wayland, pruebe la captura DRM o cámbiela a X11."),
+
+        ("Keyboard mode", "Modo de teclado"),
+
+        ("Enable Unicode input", "Habilitar la entrada Unicode"),
+
+        ("unicode-input-tip", "Captura texto Unicode enviado por herramientas como KeePassXC Auto-Type. Requiere la fuente de entrada 1."),
+
     ].iter().cloned().collect();
 }
 
