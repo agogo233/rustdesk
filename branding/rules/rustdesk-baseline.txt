@@ -14,7 +14,6 @@ Cargo.lock	source = "git+https://github.com/rustdesk-org/cpal?branch=osx-screenc
 Cargo.lock	source = "git+https://github.com/rustdesk-org/netdev?branch=rustdesk-0.22#cda9ab9d65b7c9e5d455d4300187d3fb96a542ab"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/default_net#78f8f70cd85151a3a2c4a3230d80d5272703c02e"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/evdev#cec616e37790293d2cd2aa54a96601ed6b1b35a9"
-Cargo.lock	source = "git+https://github.com/rustdesk-org/wezterm?branch=rustdesk/pty_based_0.8.1#80174f8009f41565f0fa8c66dab90d4f9211ae16"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/fuser?branch=refact/tag-0.16.0-cargo-1.75.0#a3c0babe4a533f8dbcff5bce59ae7f2424b8d877"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/hwcodec#ec38ebaf2454269d4c5668a57e3813c6e5541be7"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/impersonate-system#2f429010a5a10b1fe5eceb553c6672fd53d20167"
@@ -24,8 +23,6 @@ Cargo.lock	source = "git+https://github.com/rustdesk-org/keepawake-rs#64d568586d
 Cargo.lock	source = "git+https://github.com/rustdesk-org/machine-uid#381ff579c1dc3a6c54db9dfec47c44bcb0246542"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/magnum-opus#588c6e1f9ed50c3a01fa64f3bd3e7cdb0378a114"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/parity-tokio-ipc#d0ae39bffe5d5a3e8d82a1b6bcb1ca5a9b2f1c01"
-Cargo.lock	source = "git+https://github.com/rustdesk-org/wezterm?branch=rustdesk/pty_based_0.8.1#80174f8009f41565f0fa8c66dab90d4f9211ae16"
-Cargo.lock	source = "git+https://github.com/rustdesk-org/rdev#0904f23ce496e255461a98848b85c11fa5a62eab"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63#49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63#49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/pulsectl#d2ec086b5770dce934a66956364d09df8cc9484c"
@@ -914,7 +911,7 @@ src/lang/eo.rs	        ("RustDesk cannot reach the desktop session on the remote
 src/lang/eo.rs	        ("RustDesk could not obtain a usable screen from the XDG Desktop Portal, the PipeWire library may be too old", "MyDesk ne povis akiri uzeblan ekranon de XDG Desktop Portal, la biblioteko PipeWire eble estas tro malnova"),
 src/lang/eo.rs	        ("RustDesk could not load a GStreamer component needed for screen capture ({})", "MyDesk ne povis ŝargi komponanton de GStreamer necesan por ekrankapto ({})"),
 src/lang/eo.rs	        ("RustDesk storage", "Konservejo de MyDesk"),
-src/lang/es.rs	        ("Keep RustDesk background service", "Dejar MyDesk como Servicio en 2do plano"),
+src/lang/es.rs	        ("Keep RustDesk background service", "Dejar MyDesk como Servicio en segundo plano"),
 src/lang/es.rs	        ("Show RustDesk", "Mostrar MyDesk"),
 src/lang/es.rs	        ("About RustDesk", "Acerca de MyDesk"),
 src/lang/es.rs	        ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
