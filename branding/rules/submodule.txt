@@ -1,2 +1,2 @@
 # 子模块 pin: <路径>	<URL>	<branch>	<gitlink sha>
-libs/hbb_common	https://github.com/agogo233/hbb_common.git	Mod	a9810ff9086ed11add3675573d1eb716a78b593e
+libs/hbb_common	https://github.com/agogo233/hbb_common.git	Mod	84d88deb3dc1ebe41236ad15c4120304f9f6ac1c
