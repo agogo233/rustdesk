@@ -1,5 +1,5 @@
 diff --git a/src/lang/ar.rs b/src/lang/ar.rs
-index 309e858de..b63a45c64 100644
+index 58b582607..7a7c45556 100644
 --- a/src/lang/ar.rs
 +++ b/src/lang/ar.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -1673,7 +1673,7 @@ index 309e858de..b63a45c64 100644
          ("api_server_connection_tip", "يستخدم خادمك المخصص HTTP غير المشفر. تواصل مع المسؤول لتفعيل HTTPS."),
          ("api_server_empty_tip", "عندما يكون «خادم API» فارغًا، يستخدم خادمك المخصص HTTP افتراضيًا. تواصل مع المسؤول لتفعيل HTTPS."),
          ("RustDesk storage", "تخزين MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "المجلد المحدد ليس فارغًا. قد يؤدي التثبيت إلى حذف البيانات الموجودة. يُنصح باختيار مجلد آخر."),
          ("Request approval", "طلب الموافقة"),
          ("Forever", "إلى الأبد"),
@@ -1687,11 +1687,14 @@ index 309e858de..b63a45c64 100644
          ("wayland-drm-tip", "للوصول غير المراقب على Wayland، جرّب التقاط الشاشة عبر DRM، أو استخدم X11 إذا لم يعمل."),
 +
          ("login-wayland-drm-tip", "للوصول إلى شاشة تسجيل الدخول في Wayland، جرّب التقاط الشاشة عبر DRM أو حوّلها إلى X11."),
+         ("Keyboard mode", "وضع لوحة المفاتيح"),
+         ("Enable Unicode input", "تفعيل إدخال Unicode"),
+         ("unicode-input-tip", "التقاط نص Unicode الذي ترسله أدوات مثل KeePassXC Auto-Type. يتطلب استخدام مصدر الإدخال 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/az.rs b/src/lang/az.rs
-index 613dacb9c..5935931ae 100644
+index 30ce96d9c..b216dc283 100644
 --- a/src/lang/az.rs
 +++ b/src/lang/az.rs
 @@ -2,816 +2,1626 @@ lazy_static::lazy_static! {
@@ -3376,10 +3379,10 @@ index 613dacb9c..5935931ae 100644
          ("wayland-drm-tip", "Wayland-da nəzarətsiz giriş üçün DRM ekran çəkilişini sınayın, işləməzsə X11 işlədin."),
 +
          ("login-wayland-drm-tip", "Wayland giriş ekranına daxil olmaq üçün DRM ekran çəkilişini sınayın və ya onu X11-ə keçirin."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Klaviatura rejimi"),
+         ("Enable Unicode input", "Unicode girişini aktivləşdir"),
 diff --git a/src/lang/be.rs b/src/lang/be.rs
-index 6199b286c..5ec246a86 100644
+index 33ded8dd1..23f3289ea 100644
 --- a/src/lang/be.rs
 +++ b/src/lang/be.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -5053,7 +5056,7 @@ index 6199b286c..5ec246a86 100644
          ("api_server_connection_tip", "Ваш уласны сервер выкарыстоўвае незашыфраваны HTTP. Звярніцеся да адміністратара, каб уключыць HTTPS."),
          ("api_server_empty_tip", "Калі поле «Сервер API» пустое, ваш уласны сервер па змаўчанні выкарыстоўвае HTTP. Звярніцеся да адміністратара, каб уключыць HTTPS."),
          ("RustDesk storage", "Сховішча MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Выбраная папка не пустая. Усталёўванне можа выдаліць наяўныя даныя. Лепш выберыце іншую папку."),
          ("Request approval", "Запытаць дазвол"),
          ("Forever", "Назаўсёды"),
@@ -5067,11 +5070,14 @@ index 6199b286c..5ec246a86 100644
          ("wayland-drm-tip", "Для аўтаматычнага доступу ў Wayland паспрабуйце захоп экрана праз DRM, а калі не працуе — X11."),
 +
          ("login-wayland-drm-tip", "Для доступу да экрана ўваходу Wayland паспрабуйце захоп экрана праз DRM або пераключыце яго на X11."),
+         ("Keyboard mode", "Рэжым клавіятуры"),
+         ("Enable Unicode input", "Уключыць увод Unicode"),
+         ("unicode-input-tip", "Захопліваць тэкст Unicode, які дасылаюць інструменты накшталт KeePassXC Auto-Type. Патрабуецца крыніца ўводу 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/bg.rs b/src/lang/bg.rs
-index 894e83456..55d18ac33 100644
+index 025a847d9..97a76f20f 100644
 --- a/src/lang/bg.rs
 +++ b/src/lang/bg.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -6745,7 +6751,7 @@ index 894e83456..55d18ac33 100644
          ("api_server_connection_tip", "Вашият собствен сървър използва некриптиран HTTP. Свържете се с администратора си, за да включи HTTPS."),
          ("api_server_empty_tip", "Когато полето „API сървър“ е празно, вашият собствен сървър по подразбиране използва HTTP. Свържете се с администратора си, за да включи HTTPS."),
          ("RustDesk storage", "Хранилище на MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Избраната папка не е празна. Инсталацията може да изтрие съществуващите данни. Препоръчително е да изберете друга папка."),
          ("Request approval", "Поискай одобрение"),
          ("Forever", "Завинаги"),
@@ -6759,11 +6765,14 @@ index 894e83456..55d18ac33 100644
          ("wayland-drm-tip", "За безконтролен достъп в Wayland опитайте заснемане чрез DRM или използвайте X11, ако не работи."),
 +
          ("login-wayland-drm-tip", "За достъп до екрана за влизане с Wayland опитайте заснемане чрез DRM или го превключете на X11."),
+         ("Keyboard mode", "Режим на клавиатурата"),
+         ("Enable Unicode input", "Разрешаване на въвеждане на Unicode"),
+         ("unicode-input-tip", "Прихващане на Unicode текст, изпратен от инструменти като KeePassXC Auto-Type. Изисква източник на въвеждане 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ca.rs b/src/lang/ca.rs
-index b734ee5c5..543df01cf 100644
+index 8beedbb37..5712321dd 100644
 --- a/src/lang/ca.rs
 +++ b/src/lang/ca.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -8451,10 +8460,10 @@ index b734ee5c5..543df01cf 100644
          ("wayland-drm-tip", "Per a l'accés desatès a Wayland, proveu la captura de pantalla DRM, o useu X11 si no funciona."),
 +
          ("login-wayland-drm-tip", "Per accedir a la pantalla d'inici de sessió de Wayland, proveu la captura DRM o canvieu-la a X11."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Mode de teclat"),
+         ("Enable Unicode input", "Habilita l'entrada Unicode"),
 diff --git a/src/lang/cn.rs b/src/lang/cn.rs
-index 6644721dd..b3783bdda 100644
+index e5d0a6c28..cc0d64929 100644
 --- a/src/lang/cn.rs
 +++ b/src/lang/cn.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -10093,7 +10102,7 @@ index 6644721dd..b3783bdda 100644
          ("api_server_connection_tip", "自定义服务器正在使用未加密的 HTTP。请联系管理员启用 HTTPS。"),
          ("api_server_empty_tip", "API 服务器留空时，自定义服务器默认使用 HTTP。请联系管理员启用 HTTPS。"),
          ("RustDesk storage", "MyDesk 存储空间"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "所选文件夹不为空。安装可能删除现有数据。建议选择其他文件夹。"),
          ("Request approval", "请求批准"),
          ("Forever", "永久"),
@@ -10107,11 +10116,14 @@ index 6644721dd..b3783bdda 100644
          ("wayland-drm-tip", "如需在 Wayland 上无人值守访问，请尝试 DRM 捕获屏幕；如果不起作用，请使用 X11。"),
 +
          ("login-wayland-drm-tip", "如需访问 Wayland 登录界面，请尝试 DRM 捕获屏幕，或将其切换到 X11。"),
+         ("Keyboard mode", "键盘模式"),
+         ("Enable Unicode input", "启用 Unicode 输入"),
+         ("unicode-input-tip", "捕获 KeePassXC 自动输入等工具发送的 Unicode 文本。需要使用输入源 1。"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/cs.rs b/src/lang/cs.rs
-index eb0ad1ab6..7babc8017 100644
+index 9e920a3c1..ce721c33d 100644
 --- a/src/lang/cs.rs
 +++ b/src/lang/cs.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -11785,7 +11797,7 @@ index eb0ad1ab6..7babc8017 100644
          ("api_server_connection_tip", "Váš vlastní server používá nešifrovaný HTTP. Pro povolení HTTPS kontaktujte svého správce."),
          ("api_server_empty_tip", "Pokud je API Server prázdný, váš vlastní server ve výchozím nastavení používá HTTP. Pro povolení HTTPS kontaktujte svého správce."),
          ("RustDesk storage", "Úložiště MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Vybraná složka není prázdná. Instalace může odstranit existující data. Zvažte výběr jiné složky."),
          ("Request approval", "Požádat o schválení"),
          ("Forever", "Navždy"),
@@ -11799,11 +11811,14 @@ index eb0ad1ab6..7babc8017 100644
          ("wayland-drm-tip", "Pro bezobslužný přístup ve Waylandu zkuste snímání obrazovky přes DRM, nebo použijte X11, pokud nefunguje."),
 +
          ("login-wayland-drm-tip", "Pro přístup k přihlašovací obrazovce Waylandu zkuste snímání přes DRM nebo ji přepněte na X11."),
+         ("Keyboard mode", "Režim klávesnice"),
+         ("Enable Unicode input", "Povolit vstup Unicode"),
+         ("unicode-input-tip", "Zachytávat text Unicode odesílaný nástroji, jako je KeePassXC Auto-Type. Vyžaduje zdroj vstupu 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/da.rs b/src/lang/da.rs
-index 72bd99d83..d3ace47a4 100644
+index 9906ae14b..943eeed7c 100644
 --- a/src/lang/da.rs
 +++ b/src/lang/da.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -13495,7 +13510,7 @@ index 72bd99d83..d3ace47a4 100644
          ("api_server_connection_tip", "Din brugerdefinerede server bruger ukrypteret HTTP. Kontakt din administrator for at aktivere HTTPS."),
          ("api_server_empty_tip", "Når API Server er tom, bruger din brugerdefinerede server HTTP som standard. Kontakt din administrator for at aktivere HTTPS."),
          ("RustDesk storage", "MyDesk-lager"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valgte mappe er ikke tom. Installationen kan slette eksisterende data. Overvej at vælge en anden mappe."),
          ("Request approval", "Anmod om godkendelse"),
          ("Forever", "For evigt"),
@@ -13509,11 +13524,14 @@ index 72bd99d83..d3ace47a4 100644
          ("wayland-drm-tip", "Prøv DRM-skærmoptagelse for ubemandet adgang under Wayland, eller brug X11, hvis det ikke virker."),
 +
          ("login-wayland-drm-tip", "Prøv DRM-skærmoptagelse for at få adgang til Waylands login-skærm, eller skift den til X11."),
+         ("Keyboard mode", "Tastaturtilstand"),
+         ("Enable Unicode input", "Aktivér Unicode-input"),
+         ("unicode-input-tip", "Opfang Unicode-tekst sendt af værktøjer som KeePassXC Auto-Type. Kræver inputkilde 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/de.rs b/src/lang/de.rs
-index d6e7352a6..36a621058 100644
+index 246f51e89..296007040 100644
 --- a/src/lang/de.rs
 +++ b/src/lang/de.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -15187,7 +15205,7 @@ index d6e7352a6..36a621058 100644
          ("api_server_connection_tip", "Ihr benutzerdefinierter Server verwendet unverschlüsseltes HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
          ("api_server_empty_tip", "Wenn der API-Server leer ist, verwendet Ihr benutzerdefinierter Server standardmäßig HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
          ("RustDesk storage", "MyDesk-Speicher"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Der ausgewählte Ordner ist nicht leer. Bei der Installation können vorhandene Daten gelöscht werden. Erwägen Sie, einen anderen Ordner auszuwählen."),
          ("Request approval", "Genehmigung anfordern"),
          ("Forever", "Für immer"),
@@ -15201,11 +15219,14 @@ index d6e7352a6..36a621058 100644
          ("wayland-drm-tip", "Für unbeaufsichtigten Zugriff unter Wayland DRM-Bildschirmaufnahme versuchen, sonst X11 verwenden."),
 +
          ("login-wayland-drm-tip", "Für den Wayland-Anmeldebildschirm DRM-Bildschirmaufnahme versuchen oder auf X11 umstellen."),
+         ("Keyboard mode", "Tastaturmodus"),
+         ("Enable Unicode input", "Unicode-Eingabe aktivieren"),
+         ("unicode-input-tip", "Unicode-Text erfassen, der von Werkzeugen wie KeePassXC Auto-Type gesendet wird. Erfordert Eingabequelle 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/el.rs b/src/lang/el.rs
-index 8fd445b6a..7cdb8d39d 100644
+index 6337ca2d4..469a1f85b 100644
 --- a/src/lang/el.rs
 +++ b/src/lang/el.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -16879,7 +16900,7 @@ index 8fd445b6a..7cdb8d39d 100644
          ("api_server_connection_tip", "Ο προσαρμοσμένος διακομιστής σας χρησιμοποιεί μη κρυπτογραφημένο HTTP. Επικοινωνήστε με τον διαχειριστή σας για να ενεργοποιήσει το HTTPS."),
          ("api_server_empty_tip", "Όταν το πεδίο «Διακομιστής API» είναι κενό, ο προσαρμοσμένος διακομιστής σας χρησιμοποιεί από προεπιλογή HTTP. Επικοινωνήστε με τον διαχειριστή σας για να ενεργοποιήσει το HTTPS."),
          ("RustDesk storage", "Χώρος αποθήκευσης MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Ο επιλεγμένος φάκελος δεν είναι κενός. Η εγκατάσταση ενδέχεται να διαγράψει υπάρχοντα δεδομένα. Εξετάστε το ενδεχόμενο να επιλέξετε διαφορετικό φάκελο."),
          ("Request approval", "Αίτημα έγκρισης"),
          ("Forever", "Για πάντα"),
@@ -16893,11 +16914,14 @@ index 8fd445b6a..7cdb8d39d 100644
          ("wayland-drm-tip", "Για πρόσβαση χωρίς επίβλεψη στο Wayland, δοκιμάστε την καταγραφή μέσω DRM ή χρησιμοποιήστε X11 αν δεν λειτουργεί."),
 +
          ("login-wayland-drm-tip", "Για πρόσβαση στην οθόνη εισόδου του Wayland, δοκιμάστε την καταγραφή μέσω DRM ή αλλάξτε την σε X11."),
+         ("Keyboard mode", "Λειτουργία πληκτρολογίου"),
+         ("Enable Unicode input", "Ενεργοποίηση εισαγωγής Unicode"),
+         ("unicode-input-tip", "Λήψη κειμένου Unicode που αποστέλλεται από εργαλεία όπως το KeePassXC Auto-Type. Απαιτείται η πηγή εισόδου 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/en.rs b/src/lang/en.rs
-index f104023dc..944e39de6 100644
+index d28ee4cc2..33cf366e7 100644
 --- a/src/lang/en.rs
 +++ b/src/lang/en.rs
 @@ -89,7 +89,6 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
@@ -16948,7 +16972,7 @@ index f104023dc..944e39de6 100644
          ("relay-fallback-delay-tip", "How long a relay connection that is already up waits for the direct WebRTC connection before it is used instead. Raise it to give a slow direct connection more time to win; lower it to settle on the relay sooner on networks where a direct connection cannot be made. Leave empty for the default of 2.5 seconds."),
          ("shortcut-page-description", "Bind a key combination to each session action below. Each binding must include at least one modifier."),
          ("shortcut-passthrough-tip", "When on, every bound combination is forwarded to the remote. Useful when a binding collides with something you need on the remote."),
-@@ -291,9 +293,11 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -291,6 +293,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("api_server_empty_tip", "With API Server empty, your custom server defaults to HTTP. Contact your administrator to enable HTTPS."),
          ("android-logs-folder-tip", "Choose Android → media to store log files."),
          ("install-directory-not-empty-tip", "The selected folder is not empty. Installation may delete existing data. Consider choosing a different folder."),
@@ -16956,12 +16980,13 @@ index f104023dc..944e39de6 100644
          ("username-login-disabled-oidc-unavailable", "Username and password login is disabled, and no OIDC login methods are available."),
          ("drm-capture-tip", "Captures the screen directly from the graphics card through the MyDesk service, without the Wayland screen sharing prompt, including at the login screen. It may not work on every device; if connections still ask to share the screen, turn this off or use X11. Changing this disconnects current sessions."),
          ("wayland-drm-tip", "For unattended access on Wayland, try DRM screen capture, or use X11 if it does not work."),
-         ("login-wayland-drm-tip", "To access the Wayland login screen, try DRM screen capture or switch it to X11."),
+@@ -298,3 +301,4 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+         ("unicode-input-tip", "Capture Unicode text sent by tools such as KeePassXC Auto-Type. Requires input source 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/eo.rs b/src/lang/eo.rs
-index fd80f82ef..5d911eed9 100644
+index e9c7ce456..869d20070 100644
 --- a/src/lang/eo.rs
 +++ b/src/lang/eo.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -18635,7 +18660,7 @@ index fd80f82ef..5d911eed9 100644
          ("api_server_connection_tip", "Via propra servilo uzas neĉifritan HTTP. Kontaktu vian administranton por ebligi HTTPS."),
          ("api_server_empty_tip", "Kiam \"Servilo de API\" estas malplena, via propra servilo implicite uzas HTTP. Kontaktu vian administranton por ebligi HTTPS."),
          ("RustDesk storage", "Konservejo de MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "La elektita dosierujo ne estas malplena. La instalado povas forigi ekzistantajn datumojn. Konsideru elekti alian dosierujon."),
          ("Request approval", "Peti aprobon"),
          ("Forever", "Por ĉiam"),
@@ -18649,14 +18674,17 @@ index fd80f82ef..5d911eed9 100644
          ("wayland-drm-tip", "Por senĉeesta aliro ĉe Wayland, provu DRM-ekrankapton, aŭ uzu X11 se ĝi ne funkcias."),
 +
          ("login-wayland-drm-tip", "Por aliri la ensalutan ekranon de Wayland, provu DRM-ekrankapton aŭ ŝanĝu ĝin al X11."),
+         ("Keyboard mode", "Klavara reĝimo"),
+         ("Enable Unicode input", "Ebligi Unicode-enigon"),
+         ("unicode-input-tip", "Kapti Unicode-tekston senditan de iloj kiel KeePassXC Auto-Type. Postulas enigfonton 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/es.rs b/src/lang/es.rs
-index 382b8ca17..0ab7d8f3e 100644
+index ec9ab9844..118a85f27 100644
 --- a/src/lang/es.rs
 +++ b/src/lang/es.rs
-@@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
+@@ -2,836 +2,1677 @@ lazy_static::lazy_static! {
  pub static ref T: std::collections::HashMap<&'static str, &'static str> =
      [
          ("Status", "Estado"),
@@ -18927,7 +18955,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Failed to connect to rendezvous server", "No se pudo conectar al servidor de encuentro"),
 +
-         ("Please try later", "Por favor intente mas tarde"),
+         ("Please try later", "Por favor intente más tarde"),
 +
          ("Remote desktop is offline", "El escritorio remoto está desconectado"),
 +
@@ -19193,7 +19221,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Total", "Total"),
 +
-         ("items", "items"),
+         ("items", "elementos"),
 +
          ("Selected", "Seleccionado"),
 +
@@ -19243,9 +19271,9 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Unsupported", "No soportado"),
 +
-         ("Peer denied", "Par denegado"),
+         ("Peer denied", "Conexión rechazada"),
 +
-         ("Peer exit", "Par salio"),
+         ("Peer exit", "Par desconectado"),
 +
          ("Failed to turn off", "Error al apagar"),
 +
@@ -19253,9 +19281,9 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Language", "Idioma"),
 +
-         ("Keep RustDesk background service", "Dejar MyDesk como Servicio en 2do plano"),
+         ("Keep RustDesk background service", "Dejar MyDesk como Servicio en segundo plano"),
 +
-         ("Ignore Battery Optimizations", "Ignorar optimizacioens de bateria"),
+         ("Ignore Battery Optimizations", "Ignorar optimizaciones de batería"),
 +
          ("android_open_battery_optimizations_tip", "Si deseas deshabilitar esta característica, por favor, ve a la página siguiente de ajustes, busca y entra en  [Batería] y desmarca [Sin restricción]"),
 +
@@ -19271,11 +19299,11 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Translate mode", "Modo traducido"),
 +
-         ("Use permanent password", "Usar contraseña permamente"),
+         ("Use permanent password", "Usar contraseña permanente"),
 +
          ("Use both passwords", "Usar ambas contraseñas"),
 +
-         ("Set permanent password", "Establecer contraseña permamente"),
+         ("Set permanent password", "Establecer contraseña permanente"),
 +
          ("Enable remote restart", "Habilitar reinicio remoto"),
 +
@@ -19285,7 +19313,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Restarting remote device", "Reiniciando dispositivo remoto"),
 +
-         ("remote_restarting_tip", "El dispositivo remoto se está reiniciando. Por favor cierre este mensaje y vuelva a conectarse con la contraseña peremanente en unos momentos."),
+         ("remote_restarting_tip", "El dispositivo remoto se está reiniciando. Por favor cierre este mensaje y vuelva a conectarse con la contraseña permanente en unos momentos."),
 +
          ("Copied", "Copiado"),
 +
@@ -19395,7 +19423,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Please wait for confirmation of UAC...", "Por favor, espera confirmación de UAC"),
 +
-         ("elevated_foreground_window_tip", "La ventana actual del escritorio remoto necesita privilegios elevados para funcionar, así que no puedes usar ratón y teclado temporalmente. Puedes solicitar al usuario remoto que minimize la ventana actual o hacer clic en el botón de elevación de la ventana de gestión de conexión. Para evitar este problema, se recomienda instalar el programa en el dispositivo remto."),
+         ("elevated_foreground_window_tip", "La ventana actual del escritorio remoto necesita privilegios elevados para funcionar, así que no puedes usar ratón y teclado temporalmente. Puedes solicitar al usuario remoto que minimize la ventana actual o hacer clic en el botón de elevación de la ventana de gestión de conexión. Para evitar este problema, se recomienda instalar el programa en el dispositivo remoto."),
 +
          ("Disconnected", "Desconectado"),
 +
@@ -19550,7 +19578,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("No transfers in progress", "No hay transferencias en curso"),
 +
-         ("Set one-time password length", "Establecer contraseña de un solo uso"),
+         ("Set one-time password length", "Establecer la longitud de la contraseña de un solo uso"),
 +
          ("RDP Settings", "Ajustes RDP"),
 +
@@ -19778,7 +19806,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Email verification code must be 6 characters.", "El código de verificación por mail debe tener 6 caracteres"),
 +
-         ("2FA code must be 6 digits.", "El cóidigo 2FA debe tener 6 dígitos"),
+         ("2FA code must be 6 digits.", "El código 2FA debe tener 6 dígitos"),
 +
          ("Multiple Windows sessions found", "Encontradas sesiones de múltiples ventanas"),
 +
@@ -19825,7 +19853,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("default_proxy_tip", "El protocolo y puerto predeterminados es Socks5 y 1080"),
 +
-         ("no_audio_input_device_tip", "No se ha encontrado ningún dispositivo de entrada de autio."),
+         ("no_audio_input_device_tip", "No se ha encontrado ningún dispositivo de entrada de audio."),
 +
          ("Incoming", "Entrante"),
 +
@@ -19881,7 +19909,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Send clipboard keystrokes", "Enviar pulsaciones de teclas"),
 +
-         ("network_error_tip", "Por fvor, comprueba tu conexión de red e inténtalo de nuevo."),
+         ("network_error_tip", "Por favor, comprueba tu conexión de red e inténtalo de nuevo."),
 +
          ("Unlock with PIN", "Desbloquear con PIN"),
 +
@@ -19925,7 +19953,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Update client clipboard", "Actualizar portapapeles del cliente"),
 +
-         ("Untagged", "Sin itiquetar"),
+         ("Untagged", "Sin etiquetar"),
 +
          ("new-version-of-{}-tip", "Hay una nueva versión de {} disponible"),
 +
@@ -20036,7 +20064,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("Terminal (Run as administrator)", "Terminal (Ejecutar como administrador)"),
 +
-         ("terminal-admin-login-tip", "Por favor, introduzca el usuario y la contrasseña del administrador en el lado controlado."),
+         ("terminal-admin-login-tip", "Por favor, introduzca el usuario y la contraseña del administrador en el lado controlado."),
 +
          ("Failed to get user token.", "No se ha podido obtener el token de usuario"),
 +
@@ -20050,7 +20078,7 @@ index 382b8ca17..0ab7d8f3e 100644
 +
          ("elevation_username_tip", "Introduzca el nombre de usuario o dominio\\NombreDeUsuario"),
 +
-         ("Preparing for installation ...", "Preparando instlación..."),
+         ("Preparing for installation ...", "Preparando instalación..."),
 +
          ("Show my cursor", "Mostrar mi cursor"),
 +
@@ -20207,7 +20235,9 @@ index 382b8ca17..0ab7d8f3e 100644
          ("Enable TCP hole punching", "Habilitar perforación de agujero TCP"),
 +
 +        ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
++
 +        ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
++
          ("The screen sharing request was declined on the remote device", "La solicitud de compartir pantalla fue rechazada en el dispositivo remoto"),
 +
          ("The screen sharing request timed out on the remote device", "La solicitud de compartir pantalla ha agotado el tiempo de espera en el dispositivo remoto"),
@@ -20261,6 +20291,7 @@ index 382b8ca17..0ab7d8f3e 100644
 -        ("shortcut-key-not-supported", "\"{}\" no se puede usar como atajo."),
 -        ("On", "Activado"),
 -        ("Off", "Desactivado"),
++
 +        ("Keyboard shortcuts", ""),
 +
 +        ("Configure shortcuts...", ""),
@@ -20326,11 +20357,29 @@ index 382b8ca17..0ab7d8f3e 100644
 +        ("Off", ""),
 +
          ("api_server_connection_tip", "Su servidor personalizado usa HTTP sin cifrar. Contacte con su administrador para habilitar HTTPS."),
++
          ("api_server_empty_tip", "Con el Servidor API vacío, su servidor personalizado usa HTTP de forma predeterminada. Contacte con su administrador para habilitar HTTPS."),
++
          ("RustDesk storage", "Almacenamiento de MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("Other folders", "Otras carpetas"),
++
+         ("Choose which folder remote devices can access.", "Elija a qué carpeta pueden acceder los dispositivos remotos."),
++
+         ("android-logs-folder-tip", "Elija Android → media para guardar los archivos de registro."),
++
+         ("Choose folder", "Elegir carpeta"),
++
+         ("Please select Android → media.", "Seleccione Android → media."),
++
+         ("Trust duration (days)", "Duración de la confianza (días)"),
++
+         ("Renew trust", "Renovar confianza"),
++
          ("install-directory-not-empty-tip", "La carpeta seleccionada no está vacía. La instalación puede eliminar los datos existentes. Considera elegir otra carpeta."),
++
          ("Request approval", "Solicitar aprobación"),
++
          ("Forever", "Para siempre"),
 +
          ("username-login-disabled-oidc-unavailable", "El inicio de sesión con nombre de usuario y contraseña está deshabilitado y no hay métodos de inicio de sesión OIDC disponibles."),
@@ -20342,11 +20391,18 @@ index 382b8ca17..0ab7d8f3e 100644
          ("wayland-drm-tip", "Para acceso desatendido en Wayland, pruebe la captura de pantalla DRM o use X11 si no funciona."),
 +
          ("login-wayland-drm-tip", "Para acceder a la pantalla de inicio de sesión de Wayland, pruebe la captura DRM o cámbiela a X11."),
++
+         ("Keyboard mode", "Modo de teclado"),
++
+         ("Enable Unicode input", "Habilitar la entrada Unicode"),
++
+         ("unicode-input-tip", "Captura texto Unicode enviado por herramientas como KeePassXC Auto-Type. Requiere la fuente de entrada 1."),
++
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/et.rs b/src/lang/et.rs
-index 0255e50d3..b04983471 100644
+index 872a2dcbe..ca1a9afc3 100644
 --- a/src/lang/et.rs
 +++ b/src/lang/et.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -22020,7 +22076,7 @@ index 0255e50d3..b04983471 100644
          ("api_server_connection_tip", "Sinu kohandatud server kasutab krüpteerimata HTTP-d. HTTPS-i lubamiseks võta ühendust administraatoriga."),
          ("api_server_empty_tip", "Kui väli „Rakendusliidese server“ on tühi, kasutab sinu kohandatud server vaikimisi HTTP-d. HTTPS-i lubamiseks võta ühendust administraatoriga."),
          ("RustDesk storage", "MyDeski salvestusruum"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Valitud kaust ei ole tühi. Paigaldamine võib olemasolevad andmed kustutada. Kaalu teise kausta valimist."),
          ("Request approval", "Küsi heakskiitu"),
          ("Forever", "Igavesti"),
@@ -22034,11 +22090,14 @@ index 0255e50d3..b04983471 100644
          ("wayland-drm-tip", "Järelvalveta juurdepääsuks Waylandis proovi DRM-ekraanihõivet või kasuta X11, kui see ei tööta."),
 +
          ("login-wayland-drm-tip", "Waylandi sisselogimisekraanile juurdepääsuks proovi DRM-ekraanihõivet või lülita see X11 peale."),
+         ("Keyboard mode", "Klaviatuurirežiim"),
+         ("Enable Unicode input", "Luba Unicode'i sisestus"),
+         ("unicode-input-tip", "Püüa kinni selliste tööriistade nagu KeePassXC Auto-Type saadetud Unicode'i tekst. Nõuab sisendallikat 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/eu.rs b/src/lang/eu.rs
-index 474e67325..6e4d7c330 100644
+index 7cfa2ce40..b0e2368ab 100644
 --- a/src/lang/eu.rs
 +++ b/src/lang/eu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -23712,7 +23771,7 @@ index 474e67325..6e4d7c330 100644
          ("api_server_connection_tip", "Zure zerbitzari pertsonalizatuak zifratu gabeko HTTP erabiltzen du. Jarri harremanetan administratzailearekin HTTPS gaitzeko."),
          ("api_server_empty_tip", "API zerbitzaria hutsik badago, zure zerbitzari pertsonalizatuak HTTP erabiltzen du lehenespenez. Jarri harremanetan administratzailearekin HTTPS gaitzeko."),
          ("RustDesk storage", "MyDesk biltegiratzea"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Hautatutako karpeta ez dago hutsik. Instalazioak lehendik dauden datuak ezaba ditzake. Beste karpeta bat aukeratzea gomendatzen da."),
          ("Request approval", "Eskatu onespena"),
          ("Forever", "Betiko"),
@@ -23726,11 +23785,14 @@ index 474e67325..6e4d7c330 100644
          ("wayland-drm-tip", "Wayland-en arretarik gabeko sarrerarako, probatu DRM pantaila-kaptura, edo erabili X11 ez badabil."),
 +
          ("login-wayland-drm-tip", "Wayland-en saio-hasierako pantailara sartzeko, probatu DRM pantaila-kaptura edo aldatu X11-ra."),
+         ("Keyboard mode", "Teklatuaren modua"),
+         ("Enable Unicode input", "Gaitu Unicode sarrera"),
+         ("unicode-input-tip", "Atzeman KeePassXC Auto-Type bezalako tresnek bidalitako Unicode testua. 1. sarrera-iturria behar du."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/fa.rs b/src/lang/fa.rs
-index 7885564de..4d83260dc 100644
+index 16fd036ba..f8d60c400 100644
 --- a/src/lang/fa.rs
 +++ b/src/lang/fa.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -25394,7 +25456,7 @@ index 7885564de..4d83260dc 100644
          ("api_server_connection_tip", "سرور سفارشی شما از HTTP رمزنگاری‌نشده استفاده می‌کند. برای فعال‌سازی HTTPS با مدیر سیستم خود تماس بگیرید."),
          ("api_server_empty_tip", "وقتی «سرور API» خالی باشد، سرور سفارشی شما به‌طور پیش‌فرض از HTTP استفاده می‌کند. برای فعال‌سازی HTTPS با مدیر سیستم خود تماس بگیرید."),
          ("RustDesk storage", "حافظه MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "پوشه انتخاب‌شده خالی نیست. نصب ممکن است داده‌های موجود را حذف کند. بهتر است پوشه دیگری انتخاب کنید."),
          ("Request approval", "درخواست تأیید"),
          ("Forever", "برای همیشه"),
@@ -25408,11 +25470,14 @@ index 7885564de..4d83260dc 100644
          ("wayland-drm-tip", "برای دسترسی بدون مراقبت در Wayland، ضبط صفحه با DRM را امتحان کنید و اگر کار نکرد از X11 استفاده کنید."),
 +
          ("login-wayland-drm-tip", "برای دسترسی به صفحه ورود Wayland، ضبط صفحه با DRM را امتحان کنید یا آن را به X11 تغییر دهید."),
+         ("Keyboard mode", "حالت صفحه کلید"),
+         ("Enable Unicode input", "فعال‌سازی ورودی Unicode"),
+         ("unicode-input-tip", "متن Unicode ارسال‌شده توسط ابزارهایی مانند KeePassXC Auto-Type را دریافت می‌کند. به منبع ورودی 1 نیاز دارد."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/fi.rs b/src/lang/fi.rs
-index a8e7b1d33..98196b904 100644
+index 4651b3221..9c87ee1e3 100644
 --- a/src/lang/fi.rs
 +++ b/src/lang/fi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -27100,10 +27165,10 @@ index a8e7b1d33..98196b904 100644
          ("wayland-drm-tip", "Kokeile valvomattomaan käyttöön Waylandissa DRM-näytönkaappausta, tai käytä X11:tä, jos se ei toimi."),
 +
          ("login-wayland-drm-tip", "Kokeile Waylandin kirjautumisnäyttöön DRM-näytönkaappausta tai vaihda se X11:een."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Näppäimistötila"),
+         ("Enable Unicode input", "Ota Unicode-syöte käyttöön"),
 diff --git a/src/lang/fr.rs b/src/lang/fr.rs
-index 45c923e25..5bb1b58b8 100644
+index b2b0a6e40..891d5ed91 100644
 --- a/src/lang/fr.rs
 +++ b/src/lang/fr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -28791,10 +28856,10 @@ index 45c923e25..5bb1b58b8 100644
          ("wayland-drm-tip", "Pour un accès non assisté sous Wayland, essayez la capture d’écran DRM, ou utilisez X11 si elle ne fonctionne pas."),
 +
          ("login-wayland-drm-tip", "Pour accéder à l’écran de connexion Wayland, essayez la capture d’écran DRM ou passez-le sous X11."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Mode du clavier"),
+         ("Enable Unicode input", "Activer la saisie Unicode"),
 diff --git a/src/lang/ge.rs b/src/lang/ge.rs
-index 001457db2..44d4ec8da 100644
+index 570ea09a0..877ac3543 100644
 --- a/src/lang/ge.rs
 +++ b/src/lang/ge.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -30468,7 +30533,7 @@ index 001457db2..44d4ec8da 100644
          ("api_server_connection_tip", "თქვენი მორგებული სერვერი იყენებს დაუშიფრავ HTTP-ს. HTTPS-ის ჩასართავად დაუკავშირდით თქვენს ადმინისტრატორს."),
          ("api_server_empty_tip", "როცა „API სერვერი“ ცარიელია, თქვენი მორგებული სერვერი ნაგულისხმევად იყენებს HTTP-ს. HTTPS-ის ჩასართავად დაუკავშირდით თქვენს ადმინისტრატორს."),
          ("RustDesk storage", "MyDesk-ის საცავი"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "არჩეული საქაღალდე ცარიელი არ არის. ინსტალაციამ შეიძლება წაშალოს არსებული მონაცემები. რეკომენდებულია სხვა საქაღალდის არჩევა."),
          ("Request approval", "დამტკიცების მოთხოვნა"),
          ("Forever", "სამუდამოდ"),
@@ -30482,11 +30547,14 @@ index 001457db2..44d4ec8da 100644
          ("wayland-drm-tip", "Wayland-ზე ავტომატური წვდომისთვის სცადეთ DRM-ით ეკრანის გადაღება, ან გამოიყენეთ X11, თუ არ მუშაობს."),
 +
          ("login-wayland-drm-tip", "Wayland-ის შესვლის ეკრანზე წვდომისთვის სცადეთ DRM-ით გადაღება ან გადართეთ X11-ზე."),
+         ("Keyboard mode", "კლავიატურის რეჟიმი"),
+         ("Enable Unicode input", "Unicode შეყვანის ჩართვა"),
+         ("unicode-input-tip", "Unicode ტექსტის მიღება, რომელსაც აგზავნიან ისეთი ხელსაწყოები, როგორიცაა KeePassXC Auto-Type. საჭიროა შეყვანის წყარო 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/gl.rs b/src/lang/gl.rs
-index 9a0bd65eb..6483adf14 100644
+index d62a6c2a4..f1e2ed0cc 100644
 --- a/src/lang/gl.rs
 +++ b/src/lang/gl.rs
 @@ -2,816 +2,1626 @@ lazy_static::lazy_static! {
@@ -32163,10 +32231,10 @@ index 9a0bd65eb..6483adf14 100644
          ("wayland-drm-tip", "Para acceso desatendido en Wayland, proba a captura de pantalla DRM ou usa X11 se non funciona."),
 +
          ("login-wayland-drm-tip", "Para acceder á pantalla de inicio de sesión de Wayland, proba a captura DRM ou cámbiaa a X11."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Modo de teclado"),
+         ("Enable Unicode input", "Activar a entrada Unicode"),
 diff --git a/src/lang/gu.rs b/src/lang/gu.rs
-index ce06d8f60..09354d144 100644
+index b94cb6028..1a6505708 100644
 --- a/src/lang/gu.rs
 +++ b/src/lang/gu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -33854,10 +33922,10 @@ index ce06d8f60..09354d144 100644
          ("wayland-drm-tip", "Wayland પર અનટેન્ડેડ ઍક્સેસ માટે DRM સ્ક્રીન કેપ્ચર અજમાવો, કામ ન કરે તો X11 નો ઉપયોગ કરો."),
 +
          ("login-wayland-drm-tip", "Wayland લોગિન સ્ક્રીન ઍક્સેસ કરવા DRM સ્ક્રીન કેપ્ચર અજમાવો અથવા તેને X11 પર બદલો."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "કીબોર્ડ મોડ"),
+         ("Enable Unicode input", "Unicode ઇનપુટ સક્ષમ કરો"),
 diff --git a/src/lang/he.rs b/src/lang/he.rs
-index 9934dd78f..78af45d56 100644
+index 5894554a8..16cb6a9b4 100644
 --- a/src/lang/he.rs
 +++ b/src/lang/he.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -35538,7 +35606,7 @@ index 9934dd78f..78af45d56 100644
          ("api_server_connection_tip", "השרת המותאם אישית שלך משתמש ב-HTTP לא מוצפן. פנה למנהל המערכת שלך כדי להפעיל HTTPS."),
          ("api_server_empty_tip", "כשהשדה \"שרת API\" ריק, השרת המותאם אישית שלך משתמש ב-HTTP כברירת מחדל. פנה למנהל המערכת שלך כדי להפעיל HTTPS."),
          ("RustDesk storage", "אחסון MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "התיקייה שנבחרה אינה ריקה. ההתקנה עלולה למחוק נתונים קיימים. מומלץ לבחור תיקייה אחרת."),
          ("Request approval", "בקש אישור"),
          ("Forever", "לתמיד"),
@@ -35552,11 +35620,14 @@ index 9934dd78f..78af45d56 100644
          ("wayland-drm-tip", "לגישה ללא ליווי ב-Wayland, נסה לכידת מסך באמצעות DRM, או השתמש ב-X11 אם זה לא עובד."),
 +
          ("login-wayland-drm-tip", "לגישה למסך ההתחברות של Wayland, נסה לכידת מסך באמצעות DRM או העבר אותו ל-X11."),
+         ("Keyboard mode", "מצב מקלדת"),
+         ("Enable Unicode input", "אפשר קלט Unicode"),
+         ("unicode-input-tip", "לכידת טקסט Unicode שנשלח מכלים כגון KeePassXC Auto-Type. נדרש מקור קלט 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/hi.rs b/src/lang/hi.rs
-index ac56ccbd0..79cf78a7a 100644
+index 5de2a99c7..670cc5cd7 100644
 --- a/src/lang/hi.rs
 +++ b/src/lang/hi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -37244,10 +37315,10 @@ index ac56ccbd0..79cf78a7a 100644
          ("wayland-drm-tip", "Wayland पर अनअटेंडेड एक्सेस के लिए DRM स्क्रीन कैप्चर आज़माएँ, काम न करे तो X11 का उपयोग करें।"),
 +
          ("login-wayland-drm-tip", "Wayland लॉगिन स्क्रीन एक्सेस करने के लिए DRM स्क्रीन कैप्चर आज़माएँ या इसे X11 पर बदलें।"),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "कीबोर्ड मोड"),
+         ("Enable Unicode input", "Unicode इनपुट सक्षम करें"),
 diff --git a/src/lang/hr.rs b/src/lang/hr.rs
-index 9d82afd1d..926075e58 100644
+index 43d6f0de7..29262ae17 100644
 --- a/src/lang/hr.rs
 +++ b/src/lang/hr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -38921,7 +38992,7 @@ index 9d82afd1d..926075e58 100644
          ("api_server_connection_tip", "Vaš prilagođeni poslužitelj koristi nešifrirani HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
          ("api_server_empty_tip", "Kada je API poslužitelj prazan, vaš prilagođeni poslužitelj prema zadanim postavkama koristi HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
          ("RustDesk storage", "MyDesk pohrana"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Odabrana mapa nije prazna. Instalacija može izbrisati postojeće podatke. Razmislite o odabiru druge mape."),
          ("Request approval", "Zatraži odobrenje"),
          ("Forever", "Zauvijek"),
@@ -38935,11 +39006,14 @@ index 9d82afd1d..926075e58 100644
          ("wayland-drm-tip", "Za pristup bez nadzora na Waylandu isprobajte DRM snimanje zaslona ili koristite X11 ako ne radi."),
 +
          ("login-wayland-drm-tip", "Za pristup Waylandovu zaslonu za prijavu isprobajte DRM snimanje zaslona ili ga prebacite na X11."),
+         ("Keyboard mode", "Način rada tipkovnice"),
+         ("Enable Unicode input", "Omogući Unicode unos"),
+         ("unicode-input-tip", "Hvatanje Unicode teksta koji šalju alati poput KeePassXC Auto-Type. Potreban je izvor unosa 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/hu.rs b/src/lang/hu.rs
-index 3d03e2786..0e2a82c1d 100644
+index 8698e2498..5f51c54bb 100644
 --- a/src/lang/hu.rs
 +++ b/src/lang/hu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -40627,10 +40701,10 @@ index 3d03e2786..0e2a82c1d 100644
          ("wayland-drm-tip", "Felügyelet nélküli hozzáféréshez Waylanden próbálja ki a DRM-képernyőrögzítést, vagy használja az X11-et."),
 +
          ("login-wayland-drm-tip", "A Wayland bejelentkezési képernyőjéhez próbálja ki a DRM-képernyőrögzítést, vagy váltson X11-re."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Billentyűzetmód"),
+         ("Enable Unicode input", "Unicode-bevitel engedélyezése"),
 diff --git a/src/lang/id.rs b/src/lang/id.rs
-index 32b48417c..e96b0dccf 100644
+index 2d8eb1986..cf7585b78 100644
 --- a/src/lang/id.rs
 +++ b/src/lang/id.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -42321,7 +42395,7 @@ index 32b48417c..e96b0dccf 100644
          ("api_server_connection_tip", "Server kustom Anda menggunakan HTTP tanpa enkripsi. Hubungi administrator Anda untuk mengaktifkan HTTPS."),
          ("api_server_empty_tip", "Jika Server API dikosongkan, server kustom Anda secara default menggunakan HTTP. Hubungi administrator Anda untuk mengaktifkan HTTPS."),
          ("RustDesk storage", "Penyimpanan MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Folder yang dipilih tidak kosong. Instalasi dapat menghapus data yang ada. Pertimbangkan untuk memilih folder lain."),
          ("Request approval", "Minta persetujuan"),
          ("Forever", "Selamanya"),
@@ -42335,63 +42409,1651 @@ index 32b48417c..e96b0dccf 100644
          ("wayland-drm-tip", "Untuk akses tanpa pengawasan di Wayland, coba tangkapan layar DRM, atau gunakan X11 jika tidak berfungsi."),
 +
          ("login-wayland-drm-tip", "Untuk mengakses layar login Wayland, coba tangkapan layar DRM atau ubah ke X11."),
+         ("Keyboard mode", "Mode papan ketik"),
+         ("Enable Unicode input", "Aktifkan input Unicode"),
+         ("unicode-input-tip", "Tangkap teks Unicode yang dikirim oleh alat seperti KeePassXC Auto-Type. Memerlukan sumber input 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/it.rs b/src/lang/it.rs
-index 35806417c..9e6cd4434 100644
+index 8a62da033..befc0e050 100644
 --- a/src/lang/it.rs
 +++ b/src/lang/it.rs
-@@ -464,7 +464,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -2,836 +2,1674 @@ lazy_static::lazy_static! {
+ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+     [
+         ("Status", "Stato"),
++
+         ("Your Desktop", "Questo desktop"),
++
+         ("desk_tip", "Puoi accedere a questo desktop usando l'ID e la password indicati qui sotto."),
++
+         ("Password", "Password"),
++
+         ("Ready", "Pronto"),
++
+         ("Established", "Stabilita"),
++
+         ("connecting_status", "Connessione alla rete MyDesk..."),
++
+         ("Enable service", "Abilita servizio"),
++
+         ("Start service", "Avvia servizio"),
++
+         ("Service is running", "Il servizio è in esecuzione"),
++
+         ("Service is not running", "Il servizio non è in esecuzione"),
++
+         ("not_ready_status", "Non pronto. Verifica la connessione"),
++
+         ("Control Remote Desktop", "Controlla desktop remoto"),
++
+         ("Transfer file", "Trasferisci file"),
++
+         ("Connect", "Connetti"),
++
+         ("Recent sessions", "Sessioni recenti"),
++
+         ("Address book", "Rubrica"),
++
+         ("Confirmation", "Conferma"),
++
+         ("TCP tunneling", "Tunnel TCP"),
++
+         ("Remove", "Rimuovi"),
++
+         ("Refresh random password", "Nuova password casuale"),
++
+         ("Set your own password", "Imposta la password"),
++
+         ("Enable keyboard/mouse", "Abilita tastiera/mouse"),
++
+         ("Enable clipboard", "Abilita appunti"),
++
+         ("Enable file transfer", "Abilita trasferimento file"),
++
+         ("Enable TCP tunneling", "Abilita tunnel TCP"),
++
+         ("IP Whitelisting", "IP autorizzati"),
++
+         ("ID/Relay Server", "Server ID/Relay"),
++
+         ("Import server config", "Importa configurazione server dagli appunti"),
++
+         ("Export Server Config", "Esporta configurazione server negli appunti"),
++
+         ("Import server configuration successfully", "Configurazione server importata con successo"),
++
+         ("Export server configuration successfully", "Configurazione Server esportata con successo"),
++
+         ("Invalid server configuration", "Configurazione server non valida"),
++
+         ("Clipboard is empty", "Gli appunti sono vuoti"),
++
+         ("Stop service", "Arresta servizio"),
++
+         ("Change ID", "Cambia ID"),
++
+         ("Your new ID", "Il nuovo ID"),
++
+         ("length %min% to %max%", "lunghezza da %min% a %max%"),
++
+         ("starts with a letter", "inizia con una lettera"),
++
+         ("allowed characters", "caratteri consentiti"),
++
+         ("id_change_tip", "Puoi usare solo i caratteri a-z, A-Z, 0-9, - (dash) e _ (sottolineato).\nIl primo carattere deve essere a-z o A-Z.\nLa lunghezza deve essere fra 6 e 16 caratteri."),
++
+         ("Website", "Sito web programma"),
++
+         ("About", "Info programma"),
++
+         ("Slogan_tip", "Realizzato con il cuore in questo mondo caotico!"),
++
+         ("Privacy Statement", "Informativa sulla privacy"),
++
+         ("Mute", "Audio disabilitato"),
++
+         ("Build Date", "Data build"),
++
+         ("Version", "Versione"),
++
+         ("Home", "Home"),
++
+         ("Audio Input", "Ingresso audio"),
++
+         ("Enhancements", "Miglioramenti"),
++
+         ("Hardware Codec", "Codec hardware"),
++
+         ("Adaptive bitrate", "Bitrate adattivo"),
++
+         ("ID Server", "ID server"),
++
+         ("Relay Server", "Server relay"),
++
+         ("API Server", "Server API"),
++
+         ("invalid_http", "deve iniziare con http:// o https://"),
++
+         ("Invalid IP", "Indirizzo IP non valido"),
++
+         ("Invalid format", "Formato non valido"),
++
+         ("server_not_support", "Non ancora supportato dal server"),
++
+         ("Not available", "Non disponibile"),
++
+         ("Too frequent", "Troppo frequente"),
++
+         ("Cancel", "Annulla"),
++
+         ("Skip", "Ignora"),
++
+         ("Close", "Chiudi"),
++
+         ("Retry", "Riprova"),
++
+         ("OK", "OK"),
++
+         ("Password Required", "Richiesta password"),
++
+         ("Please enter your password", "Inserisci la password"),
++
+         ("Remember password", "Ricorda password"),
++
+         ("Wrong Password", "Password errata"),
++
+         ("Do you want to enter again?", "Vuoi riprovare?"),
++
+         ("Connection Error", "Errore connessione"),
++
+         ("Error", "Errore"),
++
+         ("Reset by the peer", "Reimpostata dal dispositivo remoto"),
++
+         ("Connecting...", "Connessione..."),
++
+         ("Connection in progress. Please wait.", "Connessione..."),
++
+         ("Please try 1 minute later", "Riprova fra 1 minuto"),
++
+         ("Login Error", "Errore accesso"),
++
+         ("Successful", "Completato"),
++
+         ("Connected, waiting for image...", "Connesso, in attesa dell'immagine..."),
++
+         ("Name", "Nome"),
++
+         ("Type", "Tipo"),
++
+         ("Modified", "Modificato"),
++
+         ("Size", "Dimensione"),
++
+         ("Show Hidden Files", "Visualizza file nascosti"),
++
+         ("Receive", "Ricevi"),
++
+         ("Send", "Invia"),
++
+         ("Refresh File", "Aggiorna file"),
++
+         ("Local", "Locale"),
++
+         ("Remote", "Remoto"),
++
+         ("Remote Computer", "Computer remoto"),
++
+         ("Local Computer", "Computer locale"),
++
+         ("Confirm Delete", "Conferma eliminazione"),
++
+         ("Delete", "Elimina"),
++
+         ("Properties", "Proprietà"),
++
+         ("Multi Select", "Selezione multipla"),
++
+         ("Select All", "Seleziona tutto"),
++
+         ("Unselect All", "Deseleziona tutto"),
++
+         ("Empty Directory", "Cartella vuota"),
++
+         ("Not an empty directory", "Non è una cartella vuota"),
++
+         ("Are you sure you want to delete this file?", "Vuoi eliminare questo file?"),
++
+         ("Are you sure you want to delete this empty directory?", "Vuoi eliminare questa cartella vuota?"),
++
+         ("Are you sure you want to delete the file of this directory?", "Vuoi eliminare il file di questa cartella?"),
++
+         ("Do this for all conflicts", "Ricorda questa scelta per tutti i conflitti"),
++
+         ("This is irreversible!", "Questo è irreversibile!"),
++
+         ("Deleting", "Eliminazione di"),
++
+         ("files", "file"),
++
+         ("Waiting", "In attesa"),
++
+         ("Finished", "Completato"),
++
+         ("Speed", "Velocità"),
++
+         ("Custom Image Quality", "Qualità immagine personalizzata"),
++
+         ("Privacy mode", "Modalità privacy"),
++
+         ("Block user input", "Blocca input utente"),
++
+         ("Unblock user input", "Sblocca input utente"),
++
+         ("Adjust Window", "Adatta finestra"),
++
+         ("Original", "Originale"),
++
+         ("Shrink", "Restringi"),
++
+         ("Stretch", "Allarga"),
++
+         ("Scrollbar", "Barra scorrimento"),
++
+         ("ScrollAuto", "Scorri automaticamente"),
++
+         ("Good image quality", "Qualità immagine buona"),
++
+         ("Balanced", "Bilanciata qualità/velocità"),
++
+         ("Optimize reaction time", "Ottimizza tempo reazione"),
++
+         ("Custom", "Profilo personalizzato"),
++
+         ("Show remote cursor", "Visualizza cursore remoto"),
++
+         ("Show quality monitor", "Visualizza qualità video"),
++
+         ("Disable clipboard", "Disabilita appunti"),
++
+         ("Lock after session end", "Blocca al termine della sessione"),
++
+         ("Insert Ctrl + Alt + Del", "Inserisci Ctrl + Alt + Del"),
++
+         ("Insert Lock", "Blocco inserimento"),
++
+         ("Refresh", "Aggiorna"),
++
+         ("ID does not exist", "L'ID non esiste"),
++
+         ("Failed to connect to rendezvous server", "Errore connessione al server rendezvous"),
++
+         ("Please try later", "Riprova più tardi"),
++
+         ("Remote desktop is offline", "Il desktop remoto è offline"),
++
+         ("Key mismatch", "La chiave non corrisponde"),
++
+         ("Timeout", "Timeout"),
++
+         ("Failed to connect to relay server", "Errore connessione al server relay"),
++
+         ("Failed to connect via rendezvous server", "Errore connessione tramite il server rendezvous"),
++
+         ("Failed to connect via relay server", "Errore connessione tramite il server relay"),
++
+         ("Failed to make direct connection to remote desktop", "Impossibile connettersi direttamente al desktop remoto"),
++
+         ("Set Password", "Imposta password"),
++
+         ("OS Password", "Password sistema operativo"),
++
+         ("install_tip", "A causa del Controllo Account Utente (UAC), MyDesk potrebbe non funzionare correttamente come desktop remoto.\nPer evitare questo problema, fai clic sul tasto qui sotto per installare MyDesk a livello di sistema."),
++
+         ("Click to upgrade", "Aggiorna"),
++
+         ("Configure", "Configura"),
++
+         ("config_acc", "Per controllare il desktop dall'esterno, devi fornire a MyDesk il permesso 'Accessibilità'."),
++
+         ("config_screen", "Per controllare il desktop dall'esterno, devi fornire a MyDesk il permesso 'Registrazione schermo'."),
++
+         ("Installing ...", "Installazione ..."),
++
+         ("Install", "Installa"),
++
+         ("Installation", "Installazione"),
++
+         ("Installation Path", "Percorso installazione"),
++
+         ("Create start menu shortcuts", "Crea i collegamenti nel menu Start"),
++
+         ("Create desktop icon", "Crea un'icona sul desktop"),
++
+         ("agreement_tip", "Avviando l'installazione, accetti i termini del contratto di licenza."),
++
+         ("Accept and Install", "Accetta e installa"),
++
+         ("End-user license agreement", "Contratto di licenza utente finale"),
++
+         ("Generating ...", "Generazione ..."),
++
+         ("Your installation is lower version.", "Questa installazione non è aggiornata."),
++
+         ("not_close_tcp_tip", "Non chiudere questa finestra mentre stai usando il tunnel"),
++
+         ("Listening ...", "In ascolto ..."),
++
+         ("Remote Host", "Host remoto"),
++
+         ("Remote Port", "Porta remota"),
++
+         ("Action", "Azione"),
++
+         ("Add", "Aggiungi"),
++
+         ("Local Port", "Porta locale"),
++
+         ("Local Address", "Indirizzo locale"),
++
+         ("Change Local Port", "Cambia porta locale"),
++
+         ("setup_server_tip", "Per una connessione più veloce, configura uno specifico server"),
++
+         ("Too short, at least 6 characters.", "Troppo corta, almeno 6 caratteri"),
++
+         ("The confirmation is not identical.", "La password di conferma non corrisponde"),
++
+         ("Permissions", "Permessi"),
++
+         ("Accept", "Accetta"),
++
+         ("Dismiss", "Rifiuta"),
++
+         ("Disconnect", "Disconnetti"),
++
+         ("Enable file copy and paste", "Consenti copia e incolla di file"),
++
+         ("Connected", "Connesso"),
++
+         ("Direct and encrypted connection", "Connessione diretta e cifrata"),
++
+         ("Relayed and encrypted connection", "Connessione tramite relay e cifrata"),
++
+         ("Direct and unencrypted connection", "Connessione diretta e non cifrata"),
++
+         ("Relayed and unencrypted connection", "Connessione tramite relay e non cifrata"),
++
+         ("Enter Remote ID", "Inserisci ID remoto"),
++
+         ("Enter your password", "Inserisci la password"),
++
+         ("Logging in...", "Autenticazione..."),
++
+         ("Enable RDP session sharing", "Abilita condivisione sessione RDP"),
++
+         ("Auto Login", "Accesso automatico"),
++
+         ("Enable direct IP access", "Abilita accesso diretto tramite IP"),
++
+         ("Rename", "Rinomina"),
++
+         ("Space", "Spazio"),
++
+         ("Create desktop shortcut", "Crea collegamento sul desktop"),
++
+         ("Change Path", "Modifica percorso"),
++
+         ("Create Folder", "Crea cartella"),
++
+         ("Please enter the folder name", "Inserisci il nome della cartella"),
++
+         ("Fix it", "Risolvi"),
++
+         ("Warning", "Avviso"),
++
+         ("Login screen using Wayland is not supported", "La schermata di accesso non è supportata usando Wayland"),
++
+         ("Reboot required", "Riavvio necessario"),
++
+         ("Unsupported display server", "Display server non supportato"),
++
+         ("x11 expected", "necessario xll"),
++
+         ("Port", "Porta"),
++
+         ("Settings", "Impostazioni"),
++
+         ("Username", "Nome utente"),
++
+         ("Invalid port", "Numero porta non valido"),
++
+         ("Closed manually by the peer", "Chiuso manualmente dal dispositivo remoto"),
++
+         ("Enable remote configuration modification", "Abilita modifica remota configurazione"),
++
+         ("Run without install", "Esegui senza installare"),
++
+         ("Connect via relay", "Collegati tramite relay"),
++
+         ("Always connect via relay", "Collegati sempre tramite relay"),
++
+         ("whitelist_tip", "Possono connettersi a questo desktop solo gli indirizzi IP autorizzati"),
++
+         ("Login", "Accedi"),
++
+         ("Verify", "Verifica"),
++
+         ("Remember me", "Ricordami"),
++
+         ("Trust this device", "Registra questo dispositivo come attendibile"),
++
+         ("Verification code", "Codice di verifica"),
++
+         ("verification_tip", "È stato inviato un codice di verifica all'indirizzo email registrato, per accedere inserisci il codice di verifica."),
++
+         ("Logout", "Esci"),
++
+         ("Tags", "Etichette"),
++
+         ("Search ID", "Cerca ID"),
++
+         ("whitelist_sep", "Separati da virgola, punto e virgola, spazio o a capo"),
++
+         ("Add ID", "Aggiungi ID"),
++
+         ("Add Tag", "Aggiungi etichetta"),
++
+         ("Unselect all tags", "Deseleziona tutte le etichette"),
++
+         ("Network error", "Errore di rete"),
++
+         ("Username missed", "Nome utente mancante"),
++
+         ("Password missed", "Password mancante"),
++
+         ("Wrong credentials", "Credenziali errate"),
++
+         ("The verification code is incorrect or has expired", "Il codice di verifica non è corretto o è scaduto"),
++
+         ("Edit Tag", "Modifica etichetta"),
++
+         ("Forget Password", "Dimentica password"),
++
+         ("Favorites", "Preferiti"),
++
+         ("Add to Favorites", "Aggiungi ai preferiti"),
++
+         ("Remove from Favorites", "Rimuovi dai preferiti"),
++
+         ("Empty", "Vuoto"),
++
+         ("Invalid folder name", "Nome della cartella non valido"),
++
+         ("Socks5 Proxy", "Proxy Socks5"),
++
+         ("Socks5/Http(s) Proxy", "Proxy Socks5/Http(s)"),
++
+         ("Discovered", "Rilevate"),
++
+         ("install_daemon_tip", "Per avviare il programma all'accensione, è necessario installarlo come servizio di sistema."),
++
+         ("Remote ID", "ID remoto"),
++
+         ("Paste", "Incolla"),
++
+         ("Paste here?", "Incollare qui?"),
++
+         ("Are you sure to close the connection?", "Vuoi chiudere la connessione?"),
++
+         ("Download new version", "Scarica nuova versione"),
++
+         ("Touch mode", "Modalità tocco"),
++
+         ("Mouse mode", "Modalità mouse"),
++
+         ("One-Finger Tap", "Tocca con un dito"),
++
+         ("Left Mouse", "Mouse sinistro"),
++
+         ("One-Long Tap", "Tocco lungo con un dito"),
++
+         ("Two-Finger Tap", "Tocca con due dita"),
++
+         ("Right Mouse", "Mouse destro"),
++
+         ("One-Finger Move", "Movimento con un dito"),
++
+         ("Double Tap & Move", "Tocca due volte e sposta"),
++
+         ("Mouse Drag", "Trascina il mouse"),
++
+         ("Three-Finger vertically", "Tre dita in verticale"),
++
+         ("Mouse Wheel", "Rotellina del mouse"),
++
+         ("Two-Finger Move", "Movimento con due dita"),
++
+         ("Canvas Move", "Sposta tela"),
++
+         ("Pinch to Zoom", "Pizzica per zoomare"),
++
+         ("Canvas Zoom", "Zoom tela"),
++
+         ("Reset canvas", "Ripristina tela"),
++
+         ("No permission of file transfer", "Nessun permesso per il trasferimento file"),
++
+         ("Note", "Nota"),
++
+         ("Connection", "Connessione"),
++
+         ("Share screen", "Condividi schermo"),
++
+         ("Chat", "Chat"),
++
+         ("Total", "Totale"),
++
+         ("items", "Oggetti"),
++
+         ("Selected", "Selezionato"),
++
+         ("Screen Capture", "Cattura schermo"),
++
+         ("Input Control", "Controllo input"),
++
+         ("Audio Capture", "Acquisizione audio"),
++
+         ("Do you accept?", "Accetti?"),
++
+         ("Open System Setting", "Apri impostazioni di sistema"),
++
+         ("How to get Android input permission?", "Come ottenere l'autorizzazione input in Android?"),
++
+         ("android_input_permission_tip1", "Affinché un dispositivo remoto possa controllare un dispositivo Android tramite mouse o tocco, devi consentire a MyDesk di usare il servizio 'Accessibilità'."),
++
+         ("android_input_permission_tip2", "Vai nella pagina delle impostazioni di sistema che si aprirà di seguito, trova e accedi a [Servizi installati], attiva il servizio [MyDesk Input]."),
++
+         ("android_new_connection_tip", "È stata ricevuta una nuova richiesta di controllo per il dispositivo attuale."),
++
+         ("android_service_will_start_tip", "L'attivazione di Cattura schermo avvierà automaticamente il servizio, consentendo ad altri dispositivi di richiedere una connessione da questo dispositivo."),
++
+         ("android_stop_service_tip", "La chiusura del servizio chiuderà automaticamente tutte le connessioni stabilite."),
++
+         ("android_version_audio_tip", "L'attuale versione di Android non supporta l'acquisizione audio, esegui l'aggiornamento ad Android 10 o versioni successive."),
++
+         ("android_start_service_tip", "Per avviare il servizio di condivisione dello schermo seleziona [Avvia servizio] o abilita l'autorizzazione [Cattura schermo]."),
++
+         ("android_permission_may_not_change_tip", "Le autorizzazioni per le connessioni stabilite non possono essere modificate istantaneamente fino alla riconnessione."),
++
+         ("Account", "Account"),
++
+         ("Overwrite", "Sovrascrivi"),
++
+         ("This file exists, skip or overwrite this file?", "Questo file esiste, vuoi ignorarlo o sovrascrivere questo file?"),
++
+         ("Quit", "Esci"),
++
+         ("Help", "Aiuto"),
++
+         ("Failed", "Fallito"),
++
+         ("Succeeded", "Completato"),
++
+         ("Someone turns on privacy mode, exit", "Qualcuno ha attivato la modalità privacy, uscita"),
++
+         ("Unsupported", "Non supportato"),
++
+         ("Peer denied", "Accesso negato al dispositivo remoto"),
++
+         ("Peer exit", "Uscita dal dispostivo remoto"),
++
+         ("Failed to turn off", "Impossibile spegnere"),
++
+         ("Turned off", "Spegni"),
++
+         ("Language", "Lingua"),
++
+         ("Keep RustDesk background service", "Mantieni il servizio di MyDesk in background"),
++
+         ("Ignore Battery Optimizations", "Ignora le ottimizzazioni della batteria"),
++
+         ("android_open_battery_optimizations_tip", "Se vuoi disabilitare questa funzione, vai nelle impostazioni dell'applicazione MyDesk, apri la sezione 'Batteria' e deseleziona 'Senza restrizioni'."),
++
+         ("Start on boot", "Avvia all'accensione"),
++
+         ("Start the screen sharing service on boot, requires special permissions", "L'avvio del servizio di condivisione dello schermo all'accensione richiede autorizzazioni speciali"),
++
+         ("Connection not allowed", "Connessione non consentita"),
++
+         ("Legacy mode", "Modalità legacy"),
++
+         ("Map mode", "Modalità mappa"),
++
+         ("Translate mode", "Modalità traduzione"),
++
+         ("Use permanent password", "Usa password permanente"),
++
+         ("Use both passwords", "Usa password monouso e permanente"),
++
+         ("Set permanent password", "Imposta password permanente"),
++
+         ("Enable remote restart", "Abilita riavvio da remoto"),
++
+         ("Restart remote device", "Riavvia dispositivo remoto"),
++
+         ("Are you sure you want to restart", "Vuoi riavviare?"),
++
+         ("Restarting remote device", "Il dispositivo remoto si sta riavviando"),
++
+         ("remote_restarting_tip", "Riavvia il dispositivo remoto"),
++
+         ("Copied", "Copiato"),
++
+         ("Exit Fullscreen", "Esci dalla modalità schermo intero"),
++
+         ("Fullscreen", "A schermo intero"),
++
+         ("Mobile Actions", "Azioni mobili"),
++
+         ("Select Monitor", "Seleziona schermo"),
++
+         ("Control Actions", "Azioni controllo"),
++
+         ("Display Settings", "Impostazioni visualizzazione"),
++
+         ("Ratio", "Rapporto"),
++
+         ("Image Quality", "Qualità immagine"),
++
+         ("Scroll Style", "Stile scorrimento"),
++
+         ("Show Toolbar", "Visualizza barra strumenti"),
++
+         ("Hide Toolbar", "Nascondi barra strumenti"),
++
+         ("Direct Connection", "Connessione diretta"),
++
+         ("Relay Connection", "Connessione relay"),
++
+         ("Secure Connection", "Connessione sicura"),
++
+         ("Insecure Connection", "Connessione non sicura"),
++
+         ("Scale original", "Scala originale"),
++
+         ("Scale adaptive", "Scala adattiva"),
++
+         ("General", "Generale"),
++
+         ("Security", "Sicurezza"),
++
+         ("Theme", "Tema"),
++
+         ("Dark Theme", "Tema scuro"),
++
+         ("Light Theme", "Tema chiaro"),
++
+         ("Dark", "Scuro"),
++
+         ("Light", "Chiaro"),
++
+         ("Follow System", "Sistema"),
++
+         ("Enable hardware codec", "Abilita codec hardware"),
++
+         ("Unlock Security Settings", "Sblocca impostazioni sicurezza"),
++
+         ("Enable audio", "Abilita audio"),
++
+         ("Unlock Network Settings", "Sblocca impostazioni di rete"),
++
+         ("Server", "Server"),
++
+         ("Direct IP Access", "Accesso IP diretto"),
++
+         ("Proxy", "Proxy"),
++
+         ("Apply", "Applica"),
++
+         ("Disconnect all devices?", "Vuoi disconnettere tutti i dispositivi?"),
++
+         ("Clear", "Azzera"),
++
+         ("Audio Input Device", "Dispositivo ingresso audio"),
++
+         ("Use IP Whitelisting", "Usa elenco IP autorizzati"),
++
+         ("Network", "Rete"),
++
+         ("Pin Toolbar", "Blocca barra strumenti"),
++
+         ("Unpin Toolbar", "Sblocca barra strumenti"),
++
+         ("Recording", "Registrazione"),
++
+         ("Directory", "Cartella"),
++
+         ("Automatically record incoming sessions", "Registra automaticamente sessioni in entrata"),
++
+         ("Automatically record outgoing sessions", "Registra automaticamente sessioni in uscita"),
++
+         ("Change", "Modifica"),
++
+         ("Start session recording", "Inizia registrazione sessione"),
++
+         ("Stop session recording", "Ferma registrazione sessione"),
++
+         ("Enable recording session", "Abilita registrazione sessione"),
++
+         ("Enable LAN discovery", "Abilita rilevamento LAN"),
++
+         ("Deny LAN discovery", "Non effettuare rilevamento LAN"),
++
+         ("Write a message", "Scrivi un messaggio"),
++
+         ("Prompt", "Richiedi"),
++
+         ("Please wait for confirmation of UAC...", "Attendi la conferma dell'UAC..."),
++
+         ("elevated_foreground_window_tip", "La finestra attuale del desktop remoto richiede per funzionare privilegi più elevati, quindi non è possibile usare temporaneamente il mouse e la tastiera.\nÈ possibile chiedere all'utente remoto di ridurre a icona la finestra attuale o di selezionare il pulsante di elevazione nella finestra di gestione della connessione.\nPer evitare questo problema, ti consigliamo di installare il software nel dispositivo remoto."),
++
+         ("Disconnected", "Disconnesso"),
++
+         ("Other", "Altro"),
++
+         ("Confirm before closing multiple tabs", "Conferma prima di chiudere più schede"),
++
+         ("Keyboard Settings", "Impostazioni tastiera"),
++
+         ("Full Access", "Accesso completo"),
++
+         ("Screen Share", "Condivisione schermo"),
++
+         ("ubuntu-21-04-required", "Wayland richiede Ubuntu 21.04 o versione successiva."),
++
+         ("wayland-requires-higher-linux-version", "Wayland richiede una versione superiore della distribuzione Linux.\nProva X11 desktop o cambia il sistema operativo."),
++
+         ("xdp-portal-unavailable", "Acquisizione dello schermo di Wayland non riuscita. Il portale desktop XDG potrebbe essersi bloccato o non essere disponibile. Prova a riavviarlo con `systemctl --user restart xdg-desktop-portal`."),
++
+         ("JumpLink", "Vai a"),
++
+         ("Please Select the screen to be shared(Operate on the peer side).", "Seleziona lo schermo da condividere (opera sul lato dispositivo remoto)."),
++
+         ("Show RustDesk", "Visualizza MyDesk"),
++
+         ("This PC", "Questo PC"),
++
+         ("or", "O"),
++
+         ("Elevate", "Eleva"),
++
+         ("Zoom cursor", "Cursore zoom"),
++
+         ("Accept sessions via password", "Accetta sessioni via password"),
++
+         ("Accept sessions via click", "Accetta sessioni via clic"),
++
+         ("Accept sessions via both", "Accetta sessioni con entrambe le password"),
++
+         ("Please wait for the remote side to accept your session request...", "Attendi che il dispositivo remoto accetti la richiesta di sessione..."),
++
+         ("One-time Password", "Password monouso"),
++
+         ("Use one-time password", "Usa password monouso"),
++
+         ("One-time password length", "Lunghezza password monouso"),
++
+         ("Request access to your device", "Richiedi accesso al dispositivo"),
++
+         ("Hide connection management window", "Nascondi la finestra di gestione delle connessioni"),
++
+         ("hide_cm_tip", "Permetti di nascondere solo se si accettano sessioni con password permanente"),
++
+         ("wayland_experiment_tip", "Il supporto Wayland è in fase sperimentale, se vuoi un accesso stabile usa X11."),
++
+         ("Right click to select tabs", "Clic con il tasto destro per selezionare le schede"),
++
+         ("Skipped", "Saltato"),
++
+         ("Add to address book", "Aggiungi alla rubrica"),
++
+         ("Group", "Gruppo"),
++
+         ("Search", "Cerca"),
++
+         ("Closed manually by web console", "Chiudi manualmente dalla console web"),
++
+         ("Local keyboard type", "Tipo tastiera locale"),
++
+         ("Select local keyboard type", "Seleziona il tipo di tastiera locale"),
++
+         ("software_render_tip", "Se nel computer con Linux è presente una scheda grafica Nvidia e la finestra remota si chiude immediatamente dopo la connessione, installa il nuovo driver open source e usa il rendering software.\nPotrebbe essere necessario un riavvio del programma."),
++
+         ("Always use software rendering", "Usa sempre rendering software"),
++
+         ("config_input", "Per controllare il desktop remoto con la tastiera, è necessario concedere le autorizzazioni a MyDesk 'Monitoraggio input'."),
++
+         ("config_microphone", "Per poter chiamare, è necessario concedere l'autorizzazione 'Registra audio' a MyDesk."),
++
+         ("request_elevation_tip", "Se c'è qualcuno nel lato remoto è possibile richiedere l'elevazione."),
++
+         ("Wait", "Attendi"),
++
+         ("Elevation Error", "Errore durante elevazione dei diritti"),
++
+         ("Ask the remote user for authentication", "Chiedi autenticazione all'utente remoto"),
++
+         ("Choose this if the remote account is administrator", "Scegli questa opzione se l'account remoto è amministratore"),
++
+         ("Transmit the username and password of administrator", "Trasmetti il nome utente e la password dell'amministratore"),
++
+         ("still_click_uac_tip", "Richiedi ancora che l'utente remoto selezioni 'OK' nella finestra UAC dell'esecuzione di MyDesk."),
++
+         ("Request Elevation", "Richiedi elevazione dei diritti"),
++
+         ("wait_accept_uac_tip", "Attendi che l'utente remoto accetti la finestra di dialogo UAC."),
++
+         ("Elevate successfully", "Elevazione dei diritti effettuata correttamente"),
++
+         ("uppercase", "Maiuscola"),
++
+         ("lowercase", "Minuscola"),
++
+         ("digit", "Numero"),
++
+         ("special character", "Carattere speciale"),
++
+         ("length>=8", "Lunghezza >= 8"),
++
+         ("Weak", "Debole"),
++
+         ("Medium", "Media"),
++
+         ("Strong", "Forte"),
++
+         ("Switch Sides", "Cambia lato"),
++
+         ("Please confirm if you want to share your desktop?", "Vuoi condividere il desktop?"),
++
+         ("Display", "Visualizzazione"),
++
+         ("Default View Style", "Stile visualizzazione predefinito"),
++
+         ("Default Scroll Style", "Stile scorrimento predefinito"),
++
+         ("Default Image Quality", "Qualità immagine predefinita"),
++
+         ("Default Codec", "Codec predefinito"),
++
+         ("Bitrate", "Bitrate"),
++
+         ("FPS", "FPS"),
++
+         ("Auto", "Automatico"),
++
+         ("Other Default Options", "Altre opzioni predefinite"),
++
+         ("Voice call", "Chiamata vocale"),
++
+         ("Text chat", "Chat testuale"),
++
+         ("Stop voice call", "Interrompi chiamata vocale"),
++
+         ("relay_hint_tip", "Se non è possibile connettersi direttamente, puoi provare a farlo tramite relay.\nInoltre, se si vuoi usare il relay al primo tentativo, è possibile aggiungere all'ID il suffisso '/r\' o selezionare nella scheda se esiste l'opzione 'Collegati sempre tramite relay'."),
++
+         ("Reconnect", "Riconnetti"),
++
+         ("Codec", "Codec"),
++
+         ("Resolution", "Risoluzione"),
++
+         ("No transfers in progress", "Nessun trasferimento in corso"),
++
+         ("Set one-time password length", "Imposta lunghezza password monouso"),
++
+         ("RDP Settings", "Impostazioni RDP"),
++
+         ("Sort by", "Ordina per"),
++
+         ("New Connection", "Nuova connessione"),
++
+         ("Restore", "Ripristina"),
++
+         ("Minimize", "Minimizza"),
++
+         ("Maximize", "Massimizza"),
++
+         ("Your Device", "Questo dispositivo"),
++
+         ("empty_recent_tip", "Non c'è nessuna sessione recente!\nPianificane una."),
++
+         ("empty_favorite_tip", "Ancora nessuna connessione?\nTrova qualcuno con cui connetterti e aggiungilo ai preferiti!"),
++
+         ("empty_lan_tip", "Sembra proprio che non sia stata rilevata nessuna connessione."),
++
+         ("empty_address_book_tip", "Sembra che per ora nella rubrica non ci siano connessioni."),
++
+         ("Empty Username", "Nome utente vuoto"),
++
+         ("Empty Password", "Password vuota"),
++
+         ("Me", "Io"),
++
          ("identical_file_tip", "Questo file è identico a quello nel dispositivo remoto."),
++
          ("show_monitors_tip", "Visualizza schermi nella barra strumenti"),
++
          ("View Mode", "Modalità visualizzazione"),
 -        ("verify_rustdesk_password_tip", "Conferma password MyDesk"),
++
 +        ("verify_mydesk_password_tip", "Conferma password MyDesk"),
++
 +        ("remember_account_tip", "Ricorda questo account"),
++
 +        ("OS Account", "Account sistema operativo"),
++
          ("No need to elevate", "Elevazione dei privilegi non richiesta"),
++
          ("System Sound", "Dispositivo audio sistema"),
++
          ("Default", "Predefinita"),
-@@ -522,7 +524,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("New RDP", "Nuovo RDP"),
++
+         ("Fingerprint", "Firma digitale"),
++
+         ("Copy Fingerprint", "Copia firma digitale"),
++
+         ("no fingerprints", "Nessuna firma digitale"),
++
+         ("Update", "Aggiorna"),
++
+         ("resolution_original_tip", "Risoluzione originale"),
++
+         ("resolution_fit_local_tip", "Adatta risoluzione locale"),
++
+         ("resolution_custom_tip", "Risoluzione personalizzata"),
++
+         ("Collapse toolbar", "Comprimi barra strumenti"),
++
+         ("Accept and Elevate", "Accetta ed eleva"),
++
+         ("accept_and_elevate_btn_tooltip", "Accetta la connessione ed eleva le autorizzazioni UAC."),
++
+         ("clipboard_wait_response_timeout_tip", "Timeout attesa risposta della copia."),
++
+         ("Incoming connection", "Connessioni in entrata"),
++
+         ("Outgoing connection", "Connessioni in uscita"),
++
+         ("Exit", "Esci da MyDesk"),
++
+         ("Open", "Apri MyDesk"),
++
+         ("logout_tip", "Vuoi disconnetterti?"),
++
+         ("Service", "Servizio"),
++
+         ("Start", "Avvia"),
++
+         ("Stop", "Ferma"),
++
+         ("exceed_max_devices", "Hai raggiunto il numero massimo di dispositivi gestibili."),
++
+         ("Sync with recent sessions", "Sincronizza con le sessioni recenti"),
++
+         ("Sort tags", "Ordina etichette"),
++
+         ("Open connection in new tab", "Apri connessione in una nuova scheda"),
++
+         ("Move tab to new window", "Sposta scheda nella finestra successiva"),
++
+         ("Can not be empty", "Non può essere vuoto"),
++
+         ("Already exists", "Esiste già"),
++
+         ("Change Password", "Modifica password"),
++
+         ("Refresh Password", "Aggiorna password"),
++
+         ("ID", "ID"),
++
+         ("Grid View", "Vista griglia"),
++
+         ("List View", "Vista elenco"),
++
+         ("Select", "Seleziona"),
++
+         ("Toggle Tags", "Attiva/disattiva tag"),
++
+         ("pull_ab_failed_tip", "Impossibile aggiornare la rubrica"),
++
+         ("push_ab_failed_tip", "Impossibile sincronizzare la rubrica con il server"),
++
+         ("synced_peer_readded_tip", "I dispositivi presenti nelle sessioni recenti saranno sincronizzati di nuovo nella rubrica."),
++
+         ("Change Color", "Modifica colore"),
++
+         ("Primary Color", "Colore primario"),
++
+         ("HSV Color", "Colore HSV"),
++
+         ("Installation Successful!", "Installazione completata"),
++
+         ("Installation failed!", "Installazione fallita"),
++
+         ("Reverse mouse wheel", "Funzione rotellina mouse inversa"),
++
+         ("{} sessions", "{} sessioni"),
++
+         ("scam_title", "Potresti essere stato TRUFFATO!"),
++
+         ("scam_text1", "Se sei al telefono con qualcuno che NON conosci NON DI TUA FIDUCIA che ti ha chiesto di usare MyDesk e di avviare il servizio, non procedere e riattacca subito."),
++
+         ("scam_text2", "Probabilmente è un truffatore che cerca di rubare i tuoi soldi o altre informazioni private."),
++
+         ("Don't show again", "Non visualizzare più"),
++
+         ("I Agree", "Accetto"),
++
+         ("Decline", "Non accetto"),
++
+         ("Timeout in minutes", "Timeout in minuti"),
++
          ("auto_disconnect_option_tip", "Chiudi automaticamente sessioni in entrata per inattività utente"),
++
          ("Connection failed due to inactivity", "Connessione non riuscita a causa di inattività"),
++
          ("Check for software update on startup", "All'avvio verifica presenza aggiornamenti programma"),
 -        ("upgrade_rustdesk_server_pro_to_{}_tip", "Aggiorna MyDesk Server Pro alla versione {} o successiva!"),
++
 +        ("upgrade_mydesk_server_pro_to_{}_tip", "Aggiorna MyDesk Server Pro alla versione {} o successiva!"),
++
          ("pull_group_failed_tip", "Impossibile aggiornare il gruppo"),
++
          ("Filter by intersection", "Filtra per incrocio"),
++
          ("Remove wallpaper during incoming sessions", "Rimuovi sfondo durante sessioni in entrata"),
-@@ -633,7 +635,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("Test", "Test"),
++
+         ("display_is_plugged_out_msg", "Lo schermo è scollegato, passo al primo schermo."),
++
+         ("No displays", "Nessuno schermo"),
++
+         ("Open in new window", "Apri in una nuova finestra"),
++
+         ("Show displays as individual windows", "Visualizza schermi come finestre individuali"),
++
+         ("Use all my displays for the remote session", "Nella sessione remota usa tutti gli schermi"),
++
+         ("Change view", "Modifica vista"),
++
+         ("Big tiles", "Icone grandi"),
++
+         ("Small tiles", "Icone piccole"),
++
+         ("List", "Elenco"),
++
+         ("Virtual display", "Schermo virtuale"),
++
+         ("Plug out all", "Scollega tutto"),
++
+         ("True color (4:4:4)", "Colore reale (4:4:4)"),
++
+         ("Enable blocking user input", "Abilita blocco input utente"),
++
+         ("id_input_tip", "Puoi inserire un ID, un IP diretto o un dominio con una porta (<dominio>:<porta>).\nSe vuoi accedere a un dispositivo in un altro server, aggiungi l'indirizzo del server (<id>@<indirizzo_server >?key=<valore_chiave>), ad esempio\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nSe vuoi accedere as un dispositivo in un server pubblico, inserisci \"<id>@public\", per il server pubblico la chiave non è necessaria.\n\nSe vuoi forzare l'uso di una connessione di inoltro alla prima connessione, aggiungi \"/r\" alla fine dell'ID, ad esempio \"9123456234/r\"."),
++
+         ("privacy_mode_impl_mag_tip", "Modo 1"),
++
+         ("privacy_mode_impl_virtual_display_tip", "Modo 2"),
++
+         ("Enter privacy mode", "Entra in modalità privacy"),
++
+         ("Exit privacy mode", "Esci dalla modalità privacy"),
++
+         ("idd_not_support_under_win10_2004_tip", "Il driver video indiretto non è supportato. È richiesto Windows 10, versione 2004 o successiva."),
++
+         ("input_source_1_tip", "Sorgente ingresso (1)"),
++
+         ("input_source_2_tip", "Sorgente ingresso (2)"),
++
+         ("Swap control-command key", "Scambia tasto controllo-comando"),
++
+         ("swap-left-right-mouse", "Scambia pulsante sinistro-destro mouse"),
++
+         ("2FA code", "Codice 2FA"),
++
+         ("More", "Altro"),
++
+         ("enable-2fa-title", "Abilita autenticazione a due fattori"),
++
+         ("enable-2fa-desc", "Configura l'autenticatore.\nPuoi usare un'app di autenticazione come Authy, Microsoft o Google Authenticator sul telefono o desktop.\n\nPer abilitare l'autenticazione a due fattori scansiona il codice QR con l'app e inserisci il codice visualizzato dall'app."),
++
+         ("wrong-2fa-code", "Impossibile verificare il codice.\nVerifica che le impostazioni del codice e dell'ora locale siano corrette"),
++
+         ("enter-2fa-title", "Autenticazione a due fattori"),
++
+         ("Email verification code must be 6 characters.", "Il codice di verifica email deve contenere 6 caratteri."),
++
+         ("2FA code must be 6 digits.", "Il codice 2FA deve essere composto da 6 cifre."),
++
+         ("Multiple Windows sessions found", "Rilevate sessioni Windows multiple"),
++
+         ("Please select the session you want to connect to", "Seleziona la sessione a cui connetterti"),
++
+         ("powered_by_me", "Alimentato da MyDesk"),
++
+         ("outgoing_only_desk_tip", "Questa è un'edizione personalizzata.\nPuoi connetterti ad altri dispositivi, ma gli altri dispositivi non possono connettersi a questo dispositivo."),
++
+         ("preset_password_warning", "Questa è un'edizione personalizzata e viene fornita con una password preimpostata.\nChiunque conosca questa password potrebbe ottenere il pieno controllo del dispositivo.\nSe non te lo aspettavi, disinstalla immediatamente il software."),
++
+         ("Security Alert", "Avviso sicurezza"),
++
+         ("My address book", "Rubrica"),
++
+         ("Personal", "Personale"),
++
+         ("Owner", "Proprietario"),
++
+         ("Set shared password", "Imposta password condivisa"),
++
+         ("Exist in", "Esiste in"),
++
+         ("Read-only", "Sola lettura"),
++
+         ("Read/Write", "Lettura/scrittura"),
++
+         ("Full Control", "Controllo completo"),
++
+         ("share_warning_tip", "I campi sopra indicati sono condivisi e visibili ad altri."),
++
+         ("Everyone", "Everyone"),
++
+         ("ab_web_console_tip", "Altre info sulla console web"),
++
+         ("allow-only-conn-window-open-tip", "Consenti connessione solo se la finestra MyDesk è aperta"),
++
+         ("no_need_privacy_mode_no_physical_displays_tip", "Nessun display fisico, nessuna necessità di usare la modalità privacy."),
++
+         ("Follow remote cursor", "Segui cursore remoto"),
++
+         ("Follow remote window focus", "Segui focus finestra remota"),
++
+         ("default_proxy_tip", "Protocollo e porta predefiniti sono Socks5 e 1080"),
++
+         ("no_audio_input_device_tip", "Nessun dispositivo input audio trovato."),
++
+         ("Incoming", "In entrata"),
++
+         ("Outgoing", "In uscita"),
++
+         ("Clear Wayland screen selection", "Annulla selezione schermata Wayland"),
++
+         ("clear_Wayland_screen_selection_tip", "Dopo aver annullato la selezione schermo, è possibile selezionare nuovamente lo schermo da condividere."),
++
+         ("confirm_clear_Wayland_screen_selection_tip", "Vuoi annullare la selezione schermo Wayland?"),
++
+         ("android_new_voice_call_tip", "È stata ricevuta una nuova richiesta di chiamata vocale. Se accetti, l'audio passerà alla comunicazione vocale."),
++
+         ("texture_render_tip", "Usa il rendering texture per rendere le immagini più fluide. Se riscontri problemi di rendering prova a disabilitare questa opzione."),
++
+         ("Use texture rendering", "Usa rendering texture"),
++
+         ("Floating window", "Finestra galleggiante"),
++
+         ("floating_window_tip", "Aiuta a mantenere il servizio MyDesk in background."),
++
+         ("Keep screen on", "Mantieni schermo acceso"),
++
+         ("Never", "Mai"),
++
+         ("During controlled", "Durante il controllo"),
++
+         ("During service is on", "Quando il servizio è attivo"),
++
+         ("Capture screen using DirectX", "Cattura schermo usando DirectX"),
++
+         ("Back", "Indietro"),
++
+         ("Apps", "App"),
++
+         ("Volume up", "Volume +"),
++
+         ("Volume down", "Volume -"),
++
+         ("Power", "Alimentazione"),
++
+         ("Telegram bot", "Bot Telegram"),
++
+         ("enable-bot-tip", "Se abiliti questa funzione, puoi ricevere il codice 2FA dal tuo bot.\nPuò anche funzionare come notifica di connessione."),
++
+         ("enable-bot-desc", "1. apri una chat con @BotFather.\n2. Invia il comando \"/newbot\", dopo aver completato questo passaggio riceverai un token.\n3. Avvia una chat con il tuo bot appena creato. Per attivarlo Invia un messaggio che inizia con una barra (\"/\") tipo \"/hello\".\n"),
++
+         ("cancel-2fa-confirm-tip", "Vuoi disabilitare 2FA?"),
++
+         ("cancel-bot-confirm-tip", "Vuoi disabilitare il bot Telegram?"),
++
+         ("About RustDesk", "Info su MyDesk"),
++
+         ("Send clipboard keystrokes", "Invia sequenze tasti appunti"),
++
+         ("network_error_tip", "Controlla la connessione di rete, quindi seleziona 'Riprova'."),
++
+         ("Unlock with PIN", "Abilita sblocco con PIN"),
++
+         ("Requires at least {} characters", "Richiede almeno {} caratteri"),
++
+         ("Wrong PIN", "PIN errato"),
++
+         ("Set PIN", "Imposta PIN"),
++
+         ("Enable trusted devices", "Abilita dispositivi attendibili"),
++
+         ("Manage trusted devices", "Gestisci dispositivi attendibili"),
++
+         ("Platform", "Piattaforma"),
++
+         ("Days remaining", "Giorni rimanenti"),
++
+         ("enable-trusted-devices-tip", "Salta verifica 2FA nei dispositivi attendibili"),
++
+         ("Parent directory", "Cartella principale"),
++
+         ("Resume", "Riprendi"),
++
+         ("Invalid file name", "Nome file non valido"),
++
+         ("one-way-file-transfer-tip", "Sul lato controllato è abilitato il trasferimento file unidirezionale."),
++
+         ("Authentication Required", "Richiesta autenticazione"),
++
+         ("Authenticate", "Autentica"),
++
+         ("web_id_input_tip", "È possibile inserire un ID nello stesso server, nel client web non è supportato l'accesso con IP diretto.\nSe vuoi accedere ad un dispositivo in un altro server, aggiungi l'indirizzo del server (<id>@<indirizzo_server>?key=<valore_chiave >), ad esempio,\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nSe vuoi accedere ad un dispositivo in un server pubblico, inserisci \"<id>@public\", la chiave non è necessaria per il server pubblico."),
++
+         ("Download", "Download"),
++
+         ("Upload folder", "Cartella upload"),
++
+         ("Upload files", "File upload"),
++
+         ("Clipboard is synchronized", "Gli appunti sono sincronizzati"),
++
+         ("Update client clipboard", "Aggiorna appunti client"),
++
          ("Untagged", "Senza tag"),
++
          ("new-version-of-{}-tip", "È disponibile una nuova versione di {}"),
++
          ("Accessible devices", "Dispositivi accessibili"),
 -        ("upgrade_remote_rustdesk_client_to_{}_tip", "Aggiorna il client MyDesk remoto alla versione {} o successiva!"),
++
 +        ("upgrade_remote_mydesk_client_to_{}_tip", "Aggiorna il client MyDesk remoto alla versione {} o successiva!"),
++
          ("d3d_render_tip", "Quando è abilitato il rendering D3D, in alcuni computer la schermata del telecomando potrebbe essere nera."),
++
          ("Use D3D rendering", "Usa rendering D3D"),
++
          ("Printer", "Stampante"),
-@@ -769,6 +771,8 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("printer-os-requirement-tip", "La funzione della stampante richiede Windows 10 o superiore."),
++
+         ("printer-requires-installed-{}-client-tip", "Per usare la stampa remota, {} è necessario installare il programma nel dispositivo."),
++
+         ("printer-{}-not-installed-tip", "La stampante {} non è installata."),
++
+         ("printer-{}-ready-tip", "La stampante {} è installata e pronta all'uso."),
++
+         ("Install {} Printer", "Installa la stampante {}"),
++
+         ("Outgoing Print Jobs", "Lavori di stampa in uscita"),
++
+         ("Incoming Print Jobs", "Lavori di stampa in entrata"),
++
+         ("Incoming Print Job", "Lavoro di stampa in entrata"),
++
+         ("use-the-default-printer-tip", "Usa la stampante predefinita"),
++
+         ("use-the-selected-printer-tip", "Usa la stampante selezionata"),
++
+         ("auto-print-tip", "Stampa usando automaticamente la stampante selezionata."),
++
+         ("print-incoming-job-confirm-tip", "Hai ricevuto un lavoro di stampa da remoto. Vuoi eseguirlo sul desktop?"),
++
+         ("remote-printing-disallowed-tile-tip", "Stampa remota disabilitata"),
++
+         ("remote-printing-disallowed-text-tip", "Le impostazioni di autorizzazione del lato controllato negano la stampa remota."),
++
+         ("save-settings-tip", "Salva impostazioni"),
++
+         ("dont-show-again-tip", "Non visualizzare più questo messaggio"),
++
+         ("Take screenshot", "Cattura schermata"),
++
+         ("Taking screenshot", "Cattura schermata"),
++
+         ("screenshot-merged-screen-not-supported-tip", "L'unione della cattura di schermate di più display non è attualmente supportata.\nPassa ad un singolo display e riprova."),
++
+         ("screenshot-action-tip", "Seleziona come continuare con la schermata."),
++
+         ("Save as", "Salva come"),
++
+         ("Export", "Esporta"),
++
+         ("Export Logs", "Esporta registri"),
++
+         ("Import Folder", "Importa cartella"),
++
+         ("Copy to clipboard", "Copia negli appunti"),
++
+         ("Enable remote printer", "Abilita stampante remota"),
++
+         ("Downloading {}", "Download {}"),
++
+         ("{} Update", "Aggiorna {}"),
++
+         ("{}-to-update-tip", "{} si chiuderà e installerà la nuova versione"),
++
+         ("download-new-version-failed-tip", "Download non riuscito.\nÈ possibile riprovare o selezionare 'Download' per scaricare e aggiornarlo manualmente."),
++
+         ("Auto update", "Aggiornamento automatico"),
++
+         ("update-failed-check-msi-tip", "Controllo metodo installazione non riuscito.\nSeleziona 'Download' per scaricare il programma e aggiornarlo manualmente."),
++
+         ("websocket_tip", "Quando usi WebSocket, sono supportate solo le connessioni relay."),
++
+         ("Use WebSocket", "Usa WebSocket"),
++
+         ("Trackpad speed", "Velocità trackpad"),
++
+         ("Default trackpad speed", "Velocità predefinita trackpad"),
++
+         ("Numeric one-time password", "Password numerica monouso"),
++
+         ("Enable IPv6 P2P connection", "Abilita connessione P2P IPv6"),
++
+         ("Enable UDP hole punching", "Abilita hole punching UDP"),
++
+         ("View camera", "Visualizza telecamera"),
++
+         ("Enable camera", "Abilita camera"),
++
+         ("No cameras", "Nessuna camera"),
++
+         ("view_camera_unsupported_tip", "Il dispositivo remoto non supporta la visualizzazione della camera."),
++
+         ("Terminal", "Terminale"),
++
+         ("Enable terminal", "Abilita terminale"),
++
+         ("New tab", "Nuova scheda"),
++
+         ("Keep terminal sessions on disconnect", "Quando disconetti mantieni attiva sessione terminale"),
++
+         ("Terminal (Run as administrator)", "Terminale (esegui come amministratore)"),
++
+         ("terminal-admin-login-tip", "Inserisci il nome utente e la password dell'amministratore del lato controllato."),
++
+         ("Failed to get user token.", "Impossibile ottenere il token utente."),
++
+         ("Incorrect username or password.", "Nome utente o password non corretti."),
++
+         ("The user is not an administrator.", "L'utente non è un amministratore."),
++
+         ("Failed to check if the user is an administrator.", "Impossibile verificare se l'utente è un amministratore."),
++
+         ("Supported only in the installed version.", "Supportato solo nella versione installata."),
++
+         ("elevation_username_tip", "Inserisci Nome utente o dominio sorgente\\nome Utente"),
++
+         ("Preparing for installation ...", "Preparazione installazione..."),
++
+         ("Show my cursor", "Visualizza il mio cursore"),
++
+         ("Scale custom", "Scala personalizzata"),
++
+         ("Custom scale slider", "Cursore scala personalizzata"),
++
+         ("Decrease", "Diminuisci"),
++
+         ("Increase", "Aumenta"),
++
+         ("Show virtual mouse", "Visualizza mouse virtuale"),
++
+         ("Virtual mouse size", "Dimensione mouse virtuale"),
++
+         ("Small", "Piccola"),
++
+         ("Large", "Grande"),
++
+         ("Show virtual joystick", "Visualizza joystick virtuale"),
++
+         ("Edit note", "Modifica nota"),
++
+         ("Alias", "Alias"),
++
+         ("ScrollEdge", "Bordo scorrimento"),
++
+         ("Allow insecure TLS fallback", "Consenti fallback TLS non sicuro"),
++
+         ("allow-insecure-tls-fallback-tip", "Per impostazione predefinita, MyDesk verifica il certificato del server per i protocolli usando TLS.\nCon questa opzione abilitata, MyDesk salterà il passaggio di verifica e procederà in caso di errore di verifica."),
++
+         ("Disable UDP", "Disabilita UDP"),
++
+         ("disable-udp-tip", "Controlla se usare solo TCP.\nQuando questa opzione è abilitata, MyDesk non userà più UDP 31116, verrà invece usato TCP 31116."),
++
+         ("server-oss-not-support-tip", "Nota: il sistema operativo del server MyDesk non include questa funzionalità."),
++
+         ("input note here", "Inserisci nota qui"),
++
+         ("note-at-conn-end-tip", "Visualizza nota alla fine della connessione"),
++
+         ("Show terminal extra keys", "Visualizza tasti aggiuntivi terminale"),
++
+         ("Relative mouse mode", "Modalità relativa mouse"),
++
+         ("rel-mouse-not-supported-peer-tip", "La modalità mouse relativa non è supportata dal peer connesso."),
++
+         ("rel-mouse-not-ready-tip", "La modalità mouse relativa non è ancora pronta. Riprova."),
++
+         ("rel-mouse-lock-failed-tip", "Impossibile bloccare il cursore. La modalità mouse relativa è stata disabilitata."),
++
+         ("rel-mouse-exit-{}-tip", "Premi {} per uscire."),
++
+         ("rel-mouse-permission-lost-tip", "È stata revocato l'accesso alla tastiera. La modalità mouse relativa è stata disabilitata."),
++
+         ("Changelog", "Novità programma"),
++
+         ("keep-awake-during-outgoing-sessions-label", "Mantieni lo schermo attivo durante le sessioni in uscita"),
++
+         ("keep-awake-during-incoming-sessions-label", "Mantieni lo schermo attivo durante le sessioni in ingresso"),
++
+         ("Continue with {}", "Continua con {}"),
++
+         ("Display Name", "Visualizza nome"),
++
+         ("password-hidden-tip", "È impostata una password permanente (nascosta)."),
++
+         ("preset-password-in-use-tip", "È attualmente in uso la password preimpostata."),
++
+         ("Enable privacy mode", "Abilita modalità privacy"),
++
+         ("allow-remote-toolbar-docking-any-edge", "Consenti ancoraggio barra strumenti remota a qualsiasi bordo della finestra"),
++
+         ("API Token", "Token API"),
++
+         ("Deploy", "Distribuisci"),
++
+         ("Custom ID (optional)", "ID personale (opzionale)"),
++
+         ("server_requires_deployment_tip", "Il server richiede che questo dispositivo venga distribuito in modo esplicito.\nVuoi distribuirlo?"),
++
+         ("The server does not require explicit deployment.", "Il server non richiede una distribuzione esplicita."),
++
+         ("Unknown response.", "Risposta sconosciuta"),
++
+         ("wayland-keyboard-input-disabled-tip", "Vuoi consentire l'input da tastiera?"),
++
+         ("wayland-keyboard-input-consent-tip", "Ciò che digiti in questo computer remoto (comprese le password) potrebbe essere letto da altre app presenti nel computer remoto."),
++
+         ("wayland-keyboard-input-applies-to-tip", "Questa scelta si applica a:"),
++
+         ("wayland-soft-keyboard-input-label", "Inserimento tramite tastiera soft"),
++
+         ("wayland-keyboard-input-reset-choice-tip", "Ripristina scelta input da tastiera"),
++
+         ("remember-wayland-keyboard-choice-tip", "Non chiedere più per questo computer remoto"),
++
+         ("Why this happens", "Perché accade questo"),
++
+         ("Switch display", "Cambia schermo"),
++
+         ("Show monitor switch button on the main toolbar", "Visualizza nella barra strumenti principale il pulsante per il cambio schermo"),
++
+         ("Show on the minimized toolbar", "Visualizza nella barra strumenti ridotta a icona"),
++
+         ("All monitors", "Tutti gli schermi"),
++
+         ("#{} monitor", "Schermo {}"),
++
+         ("conn-e2ee-unavailable-tip", "Impossibile verificare la crittografia end-to-end.\nIl dispositivo remoto potrebbe essere ancora in configurazione. Riprova più tardi.\nSe il problema persiste, il server potrebbe non essere attendibile.\nVuoi continuare?"),
++
+         ("ID whitelisting", "ID autorizzati"),
++
+         ("Use ID whitelisting", "Usa elenco ID autorizzati"),
++
+         ("id_whitelist_tip", "Possono connettersi a questo desktop solo gli ID autorizzati"),
++
+         ("id_whitelist_wildcard_tip", "Sono supportati i caratteri jolly: '*' corrisponde a un numero qualsiasi di caratteri, '?' a un solo carattere"),
++
+         ("Invalid ID", "ID non valido"),
++
+         ("Your ID is blocked by the peer", "Il tuo ID è bloccato dal dispositivo remoto"),
++
+         ("Your ip is blocked by the peer", "Il tuo IP è bloccato dal dispositivo remoto"),
++
+         ("id_whitelist_caveat_tip", "L'ID è dichiarato dal client che si connette. Questo elenco riduce l'esposizione e non sostituisce la password o la 2FA"),
++
+         ("whitelist_cidr_tip", "È supportata la notazione CIDR, ad esempio 192.168.1.0/24"),
++
+         ("Continue", "Continua"),
++
+         ("Browser didn't open? Use the url below to sign in.", "Il browser non si è aperto? Usa l'URL qui sotto per accedere."),
++
+         ("Lock canvas", "Blocca tela"),
++
+         ("Sync clipboard between sessions", "Sincronizza appunti tra le sessioni"),
++
+         ("sync-clipboard-between-sessions-tip", "Il testo o le immagini copiati in una sessione remota vengono inviati anche agli appunti delle altre sessioni connesse."),
++
+         ("terminal-clipboard-write-tip", "Un'app nel terminale vuole copiare il testo negli appunti di questo dispositivo. Se concessa, questa autorizzazione si applica alle app terminali in tutte le connessioni finché non la disattivi in Impostazioni. Le operazioni di copia e incolla manuali non sono interessate."),
++
+         ("Allow terminal apps to copy to clipboard", "Consenti alle app terminali di copiare negli appunti"),
++
+         ("Enable", "Abilita"),
++
+         ("Reuse one connection for port forwarding", "Per l'inoltro delle porte riusa una sola connessione "),
++
          ("port-forward-mux-tip", "Fa passare tutte le connessioni di un inoltro porte in un'unica connessione verso il dispositivo remoto, invece di connettersi e autenticarsi di nuovo per ognuna."),
++
          ("Enable WebRTC P2P connection", "Abilita connessione P2P WebRTC"),
++
          ("Enable TCP hole punching", "Abilita hole punching TCP"),
++
 +        ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
++
 +        ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
++
          ("The screen sharing request was declined on the remote device", "La richiesta di condivisione dello schermo nel dispositivo remoto è stata rifiutata"),
++
          ("The screen sharing request timed out on the remote device", "La richiesta di condivisione dello schermo nel dispositivo remoto è scaduta"),
++
          ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", "MyDesk non riesce a raggiungere la sessione desktop nel dispositivo remoto, controlla che sia in esecuzione una sessione desktop e che MyDesk possa usarla"),
-@@ -779,7 +783,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("The desktop portal on the remote device is missing a capability needed for screen sharing or remote control, its backend may not be installed", "Nel portale desktop nel dispositivo remoto manca una funzionalità necessaria per la condivisione dello schermo o il controllo remoto, il relativo backend potrebbe non essere installato"),
++
+         ("Screen sharing was approved on the remote device, but the PipeWire connection could not be opened", "La condivisione dello schermo è stata approvata nel dispositivo remoto, ma non è stato possibile aprire la connessione PipeWire"),
++
+         ("The screen sharing request ended without completing on the remote device", "La richiesta di condivisione dello schermo si è chiusa senza essere completata nel dispositivo remoto"),
++
+         ("RustDesk could not obtain a usable screen from the XDG Desktop Portal, the PipeWire library may be too old", "MyDesk non è riuscito a ottenere una schermata usabile dal portale desktop XDG, la libreria PipeWire potrebbe essere troppo vecchia"),
++
          ("RustDesk could not load a GStreamer component needed for screen capture ({})", "MyDesk non è riuscito a caricare un componente GStreamer necessario per l'acquisizione dello schermo ({})"),
++
          ("Relay fallback delay in seconds", "Ritardo fallback relay (secondi)"),
++
          ("relay-fallback-delay-tip", "Quanto tempo una connessione relay già attiva attende la connessione WebRTC diretta prima di essere usata. Aumentalo per dare a una connessione diretta lenta più tempo per funzionare; diminuiscilo per passare prima al relay sulle reti in cui non è possibile effettuare una connessione diretta. Lascia vuoto per il valore predefinito di 2,5 secondi."),
 -        ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Per avviare una chiamata vocale, attiva nella pagina 'Condividi schermo' la voce 'Cattura audio'."),
++
 +        ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Per avviare una chiamata vocale, attiva nella pagina 'Condivisione schermo' la voce 'Cattura audio'."),
++
          ("Keyboard shortcuts", "Scorciatoie da tastiera"),
++
          ("Configure shortcuts...", "Configura scorciatoie..."),
++
          ("Enable keyboard shortcuts in remote session", "Nella sessione remota abilita scorciatoie da tastiera"),
-@@ -812,23 +816,23 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
++
+         ("shortcut-page-description", "Associa una combinazione di tasti a ciascuna azione della sessione riportata di seguito. Ogni associazione deve includere almeno un modificatore."),
++
+         ("shortcut-passthrough-tip", "Quando è attiva, ogni combinazione associata viene inoltrata alla sessione remota. Utile quando un'associazione entra in conflitto con qualcosa di cui hai bisogno nella sessione remota."),
++
+         ("Pass-through to remote", "Passa direttamente al remoto"),
++
+         ("Reset to defaults", "Ripristina impostazioni predefinite"),
++
+         ("shortcut-reset-confirm-tip", "Questo sostituirà tutti le associazioni attuali con quelle predefinite. Vuoi continuare?"),
++
+         ("Monitor", "Monitor"),
++
+         ("Keyboard", "Tastiera"),
++
+         ("Toggle fullscreen", "Attiva/disattiva schermo pieno"),
++
+         ("Switch to next display", "Passa allo schermo successivo"),
++
+         ("Switch to previous display", "Passa allo schermo precedente"),
++
+         ("Switch to next tab", "Passa alla scheda successiva"),
++
+         ("Switch to previous tab", "Passa alla scheda precedente"),
++
+         ("Toggle session recording", "Attiva/disattiva registrazione sessione"),
++
+         ("Close tab", "Chiudi scheda"),
++
+         ("Toggle toolbar", "Attiva/disattiva barra strumenti"),
++
+         ("Toggle input source", "Attiva/disattiva sorgente input"),
++
+         ("Edit", "Modifica"),
++
+         ("Save", "Salva"),
++
+         ("Set shortcut", "Imposta scorciatoia"),
++
+         ("shortcut-recording-instruction", "Premi la combinazione di tasti che vuoi usare."),
++
+         ("shortcut-recording-press-keys-tip", "Premi una combinazione di tasti..."),
++
+         ("shortcut-must-include-modifiers", "Deve includere almeno un modificatore: {}"),
++
+         ("shortcut-already-bound-to", "Già assegnato a"),
++
+         ("Replace", "Sostituisci"),
++
+         ("Valid", "Valido"),
++
+         ("shortcut-mobile-physical-keyboard-tip", "La registrazione richiede una tastiera fisica. Le tastiere software non sono supportate."),
++
          ("shortcut-key-not-supported", "'{}' non può essere usato come scorciatoia."),
++
          ("On", "ON"),
++
          ("Off", "OFF"),
 -        ("api_server_connection_tip", "Il server personalizzato usa 'HTTP non crittografato'. Per abilitare HTTPS contatta l'amministratore."),
 -        ("api_server_empty_tip", "Con 'Server API' vuoto, il server personalizzato predefinito è 'HTTP'. Per abilitare HTTPS contatta l'amministratore."),
@@ -42406,29 +44068,51 @@ index 35806417c..9e6cd4434 100644
 -        ("install-directory-not-empty-tip", "La cartella selezionata non è vuota. L'installazione potrebbe eliminare i dati esistenti. Valuta la possibilità di scegliere una cartella diversa."),
 -        ("Request approval", "Richiedi approvazione"),
 -        ("Forever", "Per sempre"),
++
 +        ("api_server_connection_tip", ""),
++
 +        ("api_server_empty_tip", ""),
++
 +        ("RustDesk storage", ""),
++
 +        ("Other folders", ""),
++
 +        ("Choose which folder remote devices can access.", ""),
++
 +        ("android-logs-folder-tip", ""),
++
 +        ("Choose folder", ""),
++
 +        ("Please select Android → media.", ""),
++
 +        ("Trust duration (days)", ""),
++
 +        ("Renew trust", ""),
++
 +        ("install-directory-not-empty-tip", ""),
 +
 +        ("Request approval", ""),
++
          ("username-login-disabled-oidc-unavailable", "L'accesso con utente e password è disabilitato e non sono disponibili metodi di accesso OIDC."),
++
          ("Use DRM screen capture", "Usa cattura schermo DRM"),
++
          ("drm-capture-tip", "Cattura lo schermo direttamente dalla scheda grafica tramite il servizio MyDesk, senza il prompt di condivisione dello schermo Wayland, anche al login schermo. Potrebbe non funzionare con tutti i dispositivi; se le connessioni chiedono ancora di condividere lo schermo, disabilita questa opzione o usa X11. La modifica di questa opzione disconnetterà le sessioni attuali."),
++
          ("wayland-drm-tip", "Per l'accesso non presidiato in Wayland, prova 'Cattura schermo DRM', o se non funziona usa X11."),
++
          ("login-wayland-drm-tip", "Per accedere alla schermata di accesso Wayland, prova 'Cattura schermo DRM' o passa a X11."),
--   ].iter().cloned().collect();
-+    ].iter().cloned().collect();
++
+         ("Keyboard mode", ""),
++
+         ("Enable Unicode input", ""),
++
+         ("unicode-input-tip", ""),
++
+    ].iter().cloned().collect();
  }
 diff --git a/src/lang/ja.rs b/src/lang/ja.rs
-index e093b1acd..3e5dfabbb 100644
+index 8ddbfa86c..4c3f8c4b4 100644
 --- a/src/lang/ja.rs
 +++ b/src/lang/ja.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -44117,10 +45801,10 @@ index e093b1acd..3e5dfabbb 100644
          ("wayland-drm-tip", "Wayland で無人アクセスを行うには DRM 画面キャプチャを試し、動作しない場合は X11 を使用してください。"),
 +
          ("login-wayland-drm-tip", "Wayland のログイン画面にアクセスするには、DRM 画面キャプチャを試すか X11 に切り替えてください。"),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "キーボードモード"),
+         ("Enable Unicode input", "Unicode 入力を有効にする"),
 diff --git a/src/lang/ko.rs b/src/lang/ko.rs
-index 930512646..67e61a799 100644
+index fcc853b4c..fd43ee809 100644
 --- a/src/lang/ko.rs
 +++ b/src/lang/ko.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -45791,7 +47475,7 @@ index 930512646..67e61a799 100644
          ("api_server_connection_tip", "사용 중인 맞춤형 서버가 암호화되지 않은 HTTP를 사용합니다. HTTPS를 사용하도록 관리자에게 문의하세요."),
          ("api_server_empty_tip", "API 서버가 비어 있으면 사용자 지정 서버는 기본적으로 HTTP로 설정됩니다. HTTPS를 사용하도록 관리자에게 문의하세요."),
          ("RustDesk storage", "MyDesk 저장소"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "선택한 폴더가 비어 있지 않습니다. 설치 시 기존 데이터가 삭제될 수 있습니다. 다른 폴더를 선택하는 것이 좋습니다."),
          ("Request approval", "승인 요청"),
          ("Forever", "영구"),
@@ -45805,11 +47489,14 @@ index 930512646..67e61a799 100644
          ("wayland-drm-tip", "Wayland에서 무인 접근을 하려면 DRM 화면 캡처를 사용해 보고, 작동하지 않으면 X11을 사용하세요."),
 +
          ("login-wayland-drm-tip", "Wayland 로그인 화면에 접근하려면 DRM 화면 캡처를 사용해 보거나 X11로 전환하세요."),
+         ("Keyboard mode", "키보드 모드"),
+         ("Enable Unicode input", "Unicode 입력 활성화"),
+         ("unicode-input-tip", "KeePassXC Auto-Type 같은 도구가 보내는 Unicode 텍스트를 캡처합니다. 입력 소스 1이 필요합니다."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/kz.rs b/src/lang/kz.rs
-index 614a3cbc1..c6e90eb18 100644
+index f19d942ee..ad51830cd 100644
 --- a/src/lang/kz.rs
 +++ b/src/lang/kz.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -47483,7 +49170,7 @@ index 614a3cbc1..c6e90eb18 100644
          ("api_server_connection_tip", "Сіздің жеке серберіңіз шифрланбаған HTTP қолданады. HTTPS қосу үшін әкімшіңізге хабарласыңыз."),
          ("api_server_empty_tip", "«API Сербері» бос болса, сіздің жеке серберіңіз әдепкі бойынша HTTP қолданады. HTTPS қосу үшін әкімшіңізге хабарласыңыз."),
          ("RustDesk storage", "MyDesk қоймасы"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Таңдалған бума бос емес. Орнату бар деректерді жоюы мүмкін. Басқа буманы таңдаған жөн."),
          ("Request approval", "Мақұлдауды сұрау"),
          ("Forever", "Мәңгі"),
@@ -47497,11 +49184,14 @@ index 614a3cbc1..c6e90eb18 100644
          ("wayland-drm-tip", "Wayland-та қадағалаусыз қолжетімділік үшін DRM арқылы түсіруді көріңіз, жұмыс істемесе X11 қолданыңыз."),
 +
          ("login-wayland-drm-tip", "Wayland кіру экранына қол жеткізу үшін DRM арқылы түсіруді көріңіз немесе оны X11-ге ауыстырыңыз."),
+         ("Keyboard mode", "Пернетақта режимі"),
+         ("Enable Unicode input", "Unicode енгізуін қосу"),
+         ("unicode-input-tip", "KeePassXC Auto-Type сияқты құралдар жіберген Unicode мәтінін қабылдау. Енгізу көзі 1 қажет."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/lt.rs b/src/lang/lt.rs
-index 4a19d0e82..6186d2657 100644
+index 03e63df5a..363418e66 100644
 --- a/src/lang/lt.rs
 +++ b/src/lang/lt.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -49175,7 +50865,7 @@ index 4a19d0e82..6186d2657 100644
          ("api_server_connection_tip", "Jūsų pasirinktinis serveris naudoja nešifruotą HTTP. Susisiekite su administratoriumi, kad įjungtų HTTPS."),
          ("api_server_empty_tip", "Kai API serveris tuščias, jūsų pasirinktinis serveris pagal numatytuosius nustatymus naudoja HTTP. Susisiekite su administratoriumi, kad įjungtų HTTPS."),
          ("RustDesk storage", "MyDesk saugykla"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Pasirinktas aplankas nėra tuščias. Diegimas gali ištrinti esamus duomenis. Apsvarstykite galimybę pasirinkti kitą aplanką."),
          ("Request approval", "Prašyti patvirtinimo"),
          ("Forever", "Visam laikui"),
@@ -49189,11 +50879,14 @@ index 4a19d0e82..6186d2657 100644
          ("wayland-drm-tip", "Neprižiūrimai prieigai Wayland aplinkoje išbandykite DRM ekrano fiksavimą arba naudokite X11, jei neveikia."),
 +
          ("login-wayland-drm-tip", "Norėdami pasiekti Wayland prisijungimo ekraną, išbandykite DRM fiksavimą arba perjunkite jį į X11."),
+         ("Keyboard mode", "Klaviatūros režimas"),
+         ("Enable Unicode input", "Įgalinti Unicode įvestį"),
+         ("unicode-input-tip", "Perimti Unicode tekstą, kurį siunčia tokie įrankiai kaip KeePassXC Auto-Type. Reikalingas įvesties šaltinis 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/lv.rs b/src/lang/lv.rs
-index 0d2a15a7d..35c3bb4c9 100644
+index a5e89a26f..ae17ceb67 100644
 --- a/src/lang/lv.rs
 +++ b/src/lang/lv.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -50867,7 +52560,7 @@ index 0d2a15a7d..35c3bb4c9 100644
          ("api_server_connection_tip", "Jūsu pielāgotais serveris izmanto nešifrētu HTTP. Sazinieties ar administratoru, lai iespējotu HTTPS."),
          ("api_server_empty_tip", "Ja API serveris nav norādīts, jūsu pielāgotais serveris pēc noklusējuma izmanto HTTP. Sazinieties ar administratoru, lai iespējotu HTTPS."),
          ("RustDesk storage", "MyDesk krātuve"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Izvēlētā mape nav tukša. Instalēšana var izdzēst esošos datus. Apsveriet iespēju izvēlēties citu mapi."),
          ("Request approval", "Pieprasīt apstiprinājumu"),
          ("Forever", "Uz visiem laikiem"),
@@ -50881,11 +52574,14 @@ index 0d2a15a7d..35c3bb4c9 100644
          ("wayland-drm-tip", "Neuzraudzītai piekļuvei Wayland vidē izmēģiniet DRM ekrāna tveršanu vai izmantojiet X11, ja tā nedarbojas."),
 +
          ("login-wayland-drm-tip", "Lai piekļūtu Wayland pieteikšanās ekrānam, izmēģiniet DRM ekrāna tveršanu vai pārslēdziet to uz X11."),
+         ("Keyboard mode", "Tastatūras režīms"),
+         ("Enable Unicode input", "Iespējot Unicode ievadi"),
+         ("unicode-input-tip", "Pārtvert Unicode tekstu, ko nosūta tādi rīki kā KeePassXC Auto-Type. Nepieciešams ievades avots 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ml.rs b/src/lang/ml.rs
-index cad84d939..5bf3a37fe 100644
+index 4c7fcebed..7cfc95054 100644
 --- a/src/lang/ml.rs
 +++ b/src/lang/ml.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -52573,10 +54269,10 @@ index cad84d939..5bf3a37fe 100644
          ("wayland-drm-tip", "Wayland-ൽ ആളില്ലാതെയുള്ള ആക്സസിന് DRM സ്ക്രീൻ ക്യാപ്‌ചർ പരീക്ഷിക്കുക, പ്രവർത്തിച്ചില്ലെങ്കിൽ X11 ഉപയോഗിക്കുക."),
 +
          ("login-wayland-drm-tip", "Wayland ലോഗിൻ സ്ക്രീനിൽ പ്രവേശിക്കാൻ DRM സ്ക്രീൻ ക്യാപ്‌ചർ പരീക്ഷിക്കുക അല്ലെങ്കിൽ അത് X11-ലേക്ക് മാറ്റുക."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "കീബോർഡ് മോഡ്"),
+         ("Enable Unicode input", "Unicode ഇൻപുട്ട് പ്രവർത്തനക്ഷമമാക്കുക"),
 diff --git a/src/lang/nb.rs b/src/lang/nb.rs
-index 7fc6c82cb..a2d8e7386 100644
+index 9582e2469..7c97339c2 100644
 --- a/src/lang/nb.rs
 +++ b/src/lang/nb.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -54250,7 +55946,7 @@ index 7fc6c82cb..a2d8e7386 100644
          ("api_server_connection_tip", "Den egendefinerte serveren din bruker ukryptert HTTP. Kontakt administratoren din for å aktivere HTTPS."),
          ("api_server_empty_tip", "Når API Server er tom, bruker den egendefinerte serveren din HTTP som standard. Kontakt administratoren din for å aktivere HTTPS."),
          ("RustDesk storage", "MyDesk-lagring"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valgte mappen er ikke tom. Installasjonen kan slette eksisterende data. Vurder å velge en annen mappe."),
          ("Request approval", "Be om godkjenning"),
          ("Forever", "For alltid"),
@@ -54264,11 +55960,14 @@ index 7fc6c82cb..a2d8e7386 100644
          ("wayland-drm-tip", "Prøv DRM-skjermopptak for uovervåket tilgang på Wayland, eller bruk X11 hvis det ikke virker."),
 +
          ("login-wayland-drm-tip", "Prøv DRM-skjermopptak for å nå Waylands påloggingsskjerm, eller bytt den til X11."),
+         ("Keyboard mode", "Tastaturmodus"),
+         ("Enable Unicode input", "Aktiver Unicode-inndata"),
+         ("unicode-input-tip", "Fang opp Unicode-tekst som sendes av verktøy som KeePassXC Auto-Type. Krever inndatakilde 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/nl.rs b/src/lang/nl.rs
-index 845f6713d..010d2f973 100644
+index 252f91c71..a4bdbb2b3 100644
 --- a/src/lang/nl.rs
 +++ b/src/lang/nl.rs
 @@ -2,783 +2,1567 @@ lazy_static::lazy_static! {
@@ -56083,10 +57782,10 @@ index 845f6713d..010d2f973 100644
          ("wayland-drm-tip", "Probeer voor onbeheerde toegang onder Wayland DRM-schermopname, of gebruik X11 als dat niet werkt."),
 +
          ("login-wayland-drm-tip", "Probeer voor het Wayland-aanmeldingsscherm DRM-schermopname of zet het om naar X11."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Toetsenbordmodus"),
+         ("Enable Unicode input", "Unicode-invoer inschakelen"),
 diff --git a/src/lang/pl.rs b/src/lang/pl.rs
-index 5157bd2ea..2d2aa9661 100644
+index f367637c3..7b251857a 100644
 --- a/src/lang/pl.rs
 +++ b/src/lang/pl.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -57757,7 +59456,7 @@ index 5157bd2ea..2d2aa9661 100644
          ("api_server_connection_tip", "Twój własny serwer używa nieszyfrowanego protokołu HTTP. Skontaktuj się z administratorem, aby włączyć HTTPS."),
          ("api_server_empty_tip", "Gdy pole Serwer API jest puste, Twój własny serwer domyślnie używa HTTP. Skontaktuj się z administratorem, aby włączyć HTTPS."),
          ("RustDesk storage", "Pamięć MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Wybrany folder nie jest pusty. Instalacja może usunąć istniejące dane. Rozważ wybranie innego folderu."),
          ("Request approval", "Poproś o zatwierdzenie"),
          ("Forever", "Na zawsze"),
@@ -57771,11 +59470,14 @@ index 5157bd2ea..2d2aa9661 100644
          ("wayland-drm-tip", "Dla dostępu nienadzorowanego w Wayland wypróbuj przechwytywanie przez DRM lub użyj X11, jeśli nie działa."),
 +
          ("login-wayland-drm-tip", "Aby uzyskać dostęp do ekranu logowania Wayland, wypróbuj przechwytywanie przez DRM lub przełącz go na X11."),
+         ("Keyboard mode", "Tryb klawiatury"),
+         ("Enable Unicode input", "Włącz wprowadzanie Unicode"),
+         ("unicode-input-tip", "Przechwytuj tekst Unicode wysyłany przez narzędzia takie jak KeePassXC Auto-Type. Wymaga źródła wejścia 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/pt_BR.rs b/src/lang/pt_BR.rs
-index 45bcf03b0..9c08579ae 100644
+index 3c0e76c6b..35cd30fd7 100644
 --- a/src/lang/pt_BR.rs
 +++ b/src/lang/pt_BR.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -59416,7 +61118,7 @@ index 45bcf03b0..9c08579ae 100644
          ("api_server_connection_tip", "Seu servidor personalizado está usando HTTP sem criptografia. Entre em contato com o administrador para habilitar HTTPS."),
          ("api_server_empty_tip", "Campo Servidor de API vazio: o servidor personalizado usa HTTP por padrão. Entre em contato com o administrador para habilitar HTTPS."),
          ("RustDesk storage", "Armazenamento do MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "A pasta selecionada não está vazia. A instalação pode excluir dados existentes. Considere escolher outra pasta."),
          ("Request approval", "Solicitar aprovação"),
          ("Forever", "Permanentemente"),
@@ -59430,11 +61132,14 @@ index 45bcf03b0..9c08579ae 100644
          ("wayland-drm-tip", "Para acesso autônomo no Wayland, experimente a captura de tela DRM ou use o X11 se não funcionar."),
 +
          ("login-wayland-drm-tip", "Para acessar a tela de login do Wayland, experimente a captura de tela DRM ou mude-a para o X11."),
+         ("Keyboard mode", "Modo do teclado"),
+         ("Enable Unicode input", "Habilitar entrada Unicode"),
+         ("unicode-input-tip", "Captura texto Unicode enviado por ferramentas como o KeePassXC Auto-Type. Requer a fonte de entrada 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/pt_PT.rs b/src/lang/pt_PT.rs
-index a148d2f7f..111f3c6bf 100644
+index 8bdd6b47a..5a8ca2530 100644
 --- a/src/lang/pt_PT.rs
 +++ b/src/lang/pt_PT.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -61105,7 +62810,7 @@ index a148d2f7f..111f3c6bf 100644
          ("api_server_connection_tip", "O seu servidor personalizado utiliza HTTP não encriptado. Contacte o seu administrador para ativar o HTTPS."),
          ("api_server_empty_tip", "Com o servidor da API vazio, o seu servidor personalizado utiliza HTTP por predefinição. Contacte o seu administrador para ativar o HTTPS."),
          ("RustDesk storage", "Armazenamento do MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "A pasta selecionada não está vazia. A instalação pode eliminar dados existentes. Considere escolher outra pasta."),
          ("Request approval", "Solicitar aprovação"),
          ("Forever", "Para sempre"),
@@ -61119,11 +62824,14 @@ index a148d2f7f..111f3c6bf 100644
          ("wayland-drm-tip", "Para acesso não assistido no Wayland, experimente a captura de ecrã DRM ou utilize o X11 se não funcionar."),
 +
          ("login-wayland-drm-tip", "Para aceder ao ecrã de início de sessão do Wayland, experimente a captura DRM ou mude-o para X11."),
+         ("Keyboard mode", "Modo do teclado"),
+         ("Enable Unicode input", "Ativar entrada Unicode"),
+         ("unicode-input-tip", "Captura texto Unicode enviado por ferramentas como o KeePassXC Auto-Type. Requer a fonte de entrada 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ro.rs b/src/lang/ro.rs
-index e981e7229..129ae23bc 100644
+index 0f33aec44..5d42cbed0 100644
 --- a/src/lang/ro.rs
 +++ b/src/lang/ro.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -62797,7 +64505,7 @@ index e981e7229..129ae23bc 100644
          ("api_server_connection_tip", "Serverul tău personalizat folosește HTTP necriptat. Contactează administratorul pentru a activa HTTPS."),
          ("api_server_empty_tip", "Dacă Server API este gol, serverul tău personalizat folosește implicit HTTP. Contactează administratorul pentru a activa HTTPS."),
          ("RustDesk storage", "Stocare MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Folderul selectat nu este gol. Instalarea poate șterge datele existente. Ia în considerare alegerea altui folder."),
          ("Request approval", "Solicită aprobarea"),
          ("Forever", "Pentru totdeauna"),
@@ -62811,11 +64519,14 @@ index e981e7229..129ae23bc 100644
          ("wayland-drm-tip", "Pentru acces nesupravegheat pe Wayland, încearcă captura de ecran DRM sau folosește X11 dacă nu funcționează."),
 +
          ("login-wayland-drm-tip", "Pentru a accesa ecranul de conectare Wayland, încearcă captura DRM sau comută-l pe X11."),
+         ("Keyboard mode", "Mod tastatură"),
+         ("Enable Unicode input", "Activează introducerea Unicode"),
+         ("unicode-input-tip", "Capturează textul Unicode trimis de instrumente precum KeePassXC Auto-Type. Necesită sursa de intrare 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ru.rs b/src/lang/ru.rs
-index 23fe0191b..4989cd34a 100644
+index df65e5550..9b1114c66 100644
 --- a/src/lang/ru.rs
 +++ b/src/lang/ru.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -64455,7 +66166,7 @@ index 23fe0191b..4989cd34a 100644
          ("api_server_connection_tip", "Ваш собственный сервер использует незашифрованный HTTP. Обратитесь к администратору, чтобы включить HTTPS."),
          ("api_server_empty_tip", "Если поле «Сервер API» пустое, ваш собственный сервер по умолчанию использует HTTP. Обратитесь к администратору, чтобы включить HTTPS."),
          ("RustDesk storage", "Хранилище MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Выбранная папка не пуста. При установке существующие данные могут быть удалены. Рекомендуется выбрать другую папку."),
          ("Request approval", "Запросить одобрение"),
          ("Forever", "Навсегда"),
@@ -64469,11 +66180,14 @@ index 23fe0191b..4989cd34a 100644
          ("wayland-drm-tip", "Для автоматического доступа в Wayland попробуйте захват экрана через DRM, а если не работает — X11."),
 +
          ("login-wayland-drm-tip", "Для доступа к экрану входа Wayland попробуйте захват экрана через DRM или переключите его на X11."),
+         ("Keyboard mode", "Режим клавиатуры"),
+         ("Enable Unicode input", "Включить ввод Unicode"),
+         ("unicode-input-tip", "Перехватывать текст Unicode, отправляемый такими инструментами, как KeePassXC Auto-Type. Требуется источник ввода 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sc.rs b/src/lang/sc.rs
-index a62b9762c..9bbc7d22c 100644
+index 55fea7095..d4008341f 100644
 --- a/src/lang/sc.rs
 +++ b/src/lang/sc.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -66160,10 +67874,10 @@ index a62b9762c..9bbc7d22c 100644
          ("wayland-drm-tip", ""),
 +
          ("login-wayland-drm-tip", ""),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Modalidade de tecladu"),
+         ("Enable Unicode input", "Abìlita s'intrada Unicode"),
 diff --git a/src/lang/sk.rs b/src/lang/sk.rs
-index fc9e03190..192aae98d 100644
+index 95435dfa0..e816bb85f 100644
 --- a/src/lang/sk.rs
 +++ b/src/lang/sk.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -67837,7 +69551,7 @@ index fc9e03190..192aae98d 100644
          ("api_server_connection_tip", "Váš vlastný server používa nešifrovaný HTTP. Ak chcete povoliť HTTPS, kontaktujte svojho správcu."),
          ("api_server_empty_tip", "Ak je API server prázdny, váš vlastný server predvolene používa HTTP. Ak chcete povoliť HTTPS, kontaktujte svojho správcu."),
          ("RustDesk storage", "Úložisko MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Vybraný priečinok nie je prázdny. Inštalácia môže odstrániť existujúce údaje. Zvážte výber iného priečinka."),
          ("Request approval", "Požiadať o schválenie"),
          ("Forever", "Navždy"),
@@ -67851,11 +69565,14 @@ index fc9e03190..192aae98d 100644
          ("wayland-drm-tip", "Pre bezobslužný prístup vo Waylande skúste snímanie obrazovky cez DRM, alebo použite X11, ak nefunguje."),
 +
          ("login-wayland-drm-tip", "Pre prístup k prihlasovacej obrazovke Waylandu skúste snímanie cez DRM alebo ju prepnite na X11."),
+         ("Keyboard mode", "Režim klávesnice"),
+         ("Enable Unicode input", "Povoliť vstup Unicode"),
+         ("unicode-input-tip", "Zachytávať text Unicode odosielaný nástrojmi, ako je KeePassXC Auto-Type. Vyžaduje sa zdroj vstupu 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sl.rs b/src/lang/sl.rs
-index 30468258c..fabadefb5 100644
+index 10edf4520..a814109b5 100644
 --- a/src/lang/sl.rs
 +++ b/src/lang/sl.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -69543,10 +71260,10 @@ index 30468258c..fabadefb5 100644
          ("wayland-drm-tip", "Za nespremljan dostop v Waylandu poskusite zajem zaslona prek DRM ali uporabite X11, če ne deluje."),
 +
          ("login-wayland-drm-tip", "Za dostop do Waylandovega zaslona za prijavo poskusite zajem prek DRM ali ga preklopite na X11."),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "Način tipkovnice"),
+         ("Enable Unicode input", "Omogoči vnos Unicode"),
 diff --git a/src/lang/sq.rs b/src/lang/sq.rs
-index 1eba0133b..25179282c 100644
+index 8976f7ee6..782d09ded 100644
 --- a/src/lang/sq.rs
 +++ b/src/lang/sq.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -71220,7 +72937,7 @@ index 1eba0133b..25179282c 100644
          ("api_server_connection_tip", "Serveri juaj i personalizuar përdor HTTP të pakriptuar. Kontaktoni administratorin tuaj për të aktivizuar HTTPS."),
          ("api_server_empty_tip", "Kur Serveri API është bosh, serveri juaj i personalizuar përdor HTTP si parazgjedhje. Kontaktoni administratorin tuaj për të aktivizuar HTTPS."),
          ("RustDesk storage", "Hapësira ruajtëse e MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Dosja e zgjedhur nuk është bosh. Instalimi mund të fshijë të dhënat ekzistuese. Konsideroni të zgjidhni një dosje tjetër."),
          ("Request approval", "Kërko miratim"),
          ("Forever", "Përgjithmonë"),
@@ -71234,11 +72951,14 @@ index 1eba0133b..25179282c 100644
          ("wayland-drm-tip", "Për akses pa mbikëqyrje në Wayland, provoni kapjen e ekranit me DRM ose përdorni X11 nëse nuk funksionon."),
 +
          ("login-wayland-drm-tip", "Për të hyrë në ekranin e hyrjes së Wayland, provoni kapjen me DRM ose kalojeni në X11."),
+         ("Keyboard mode", "Modaliteti i tastierës"),
+         ("Enable Unicode input", "Aktivizo hyrjen Unicode"),
+         ("unicode-input-tip", "Kap tekstin Unicode të dërguar nga mjete si KeePassXC Auto-Type. Kërkon burimin e hyrjes 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sr.rs b/src/lang/sr.rs
-index f87245209..27f014d69 100644
+index 50a1f3fa4..22d86a861 100644
 --- a/src/lang/sr.rs
 +++ b/src/lang/sr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -72912,7 +74632,7 @@ index f87245209..27f014d69 100644
          ("api_server_connection_tip", "Vaš prilagođeni server koristi nekriptovani HTTP. Obratite se administratoru da omogući HTTPS."),
          ("api_server_empty_tip", "Kada je polje „API server“ prazno, vaš prilagođeni server podrazumevano koristi HTTP. Obratite se administratoru da omogući HTTPS."),
          ("RustDesk storage", "MyDesk skladište"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Izabrani direktorijum nije prazan. Instalacija može da obriše postojeće podatke. Razmislite o izboru drugog direktorijuma."),
          ("Request approval", "Zatraži odobrenje"),
          ("Forever", "Zauvek"),
@@ -72926,11 +74646,14 @@ index f87245209..27f014d69 100644
          ("wayland-drm-tip", "Za pristup bez nadzora na Waylandu probajte DRM snimanje ekrana ili koristite X11 ako ne radi."),
 +
          ("login-wayland-drm-tip", "Za pristup Wayland ekranu za prijavu probajte DRM snimanje ekrana ili ga prebacite na X11."),
+         ("Keyboard mode", "Režim tastature"),
+         ("Enable Unicode input", "Omogući Unicode unos"),
+         ("unicode-input-tip", "Hvatanje Unicode teksta koji šalju alati kao što je KeePassXC Auto-Type. Zahteva izvor unosa 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sv.rs b/src/lang/sv.rs
-index f9d1f8a52..587fe10d0 100644
+index 78faf9b70..fb553c46c 100644
 --- a/src/lang/sv.rs
 +++ b/src/lang/sv.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -74604,7 +76327,7 @@ index f9d1f8a52..587fe10d0 100644
          ("api_server_connection_tip", "Din anpassade server använder okrypterad HTTP. Kontakta din administratör för att aktivera HTTPS."),
          ("api_server_empty_tip", "När API Server är tom använder din anpassade server HTTP som standard. Kontakta din administratör för att aktivera HTTPS."),
          ("RustDesk storage", "MyDesk-lagring"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valda mappen är inte tom. Installationen kan radera befintliga data. Överväg att välja en annan mapp."),
          ("Request approval", "Begär godkännande"),
          ("Forever", "För alltid"),
@@ -74618,11 +76341,14 @@ index f9d1f8a52..587fe10d0 100644
          ("wayland-drm-tip", "Prova DRM-skärminspelning för obevakad åtkomst på Wayland, eller använd X11 om det inte fungerar."),
 +
          ("login-wayland-drm-tip", "Prova DRM-skärminspelning för att nå Waylands inloggningsskärm, eller byt den till X11."),
+         ("Keyboard mode", "Tangentbordsläge"),
+         ("Enable Unicode input", "Aktivera Unicode-inmatning"),
+         ("unicode-input-tip", "Fånga Unicode-text som skickas av verktyg som KeePassXC Auto-Type. Kräver inmatningskälla 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ta.rs b/src/lang/ta.rs
-index 83e454974..e31949af6 100644
+index 98f01218a..653593cd0 100644
 --- a/src/lang/ta.rs
 +++ b/src/lang/ta.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -76296,7 +78022,7 @@ index 83e454974..e31949af6 100644
          ("api_server_connection_tip", "உங்கள் தனிப்பயன் சர்வர் மறைகுறியாக்கப்படாத HTTP-ஐப் பயன்படுத்துகிறது. HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
          ("api_server_empty_tip", "API சர்வர் காலியாக இருக்கும்போது, உங்கள் தனிப்பயன் சர்வர் இயல்பாக HTTP-ஐப் பயன்படுத்தும். HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
          ("RustDesk storage", "MyDesk சேமிப்பகம்"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "தேர்ந்தெடுக்கப்பட்ட கோப்புறை காலியாக இல்லை. நிறுவல் ஏற்கனவே உள்ள தரவை நீக்கக்கூடும். வேறு கோப்புறையைத் தேர்ந்தெடுப்பது நல்லது."),
          ("Request approval", "ஒப்புதல் கோரவும்"),
          ("Forever", "என்றென்றும்"),
@@ -76310,11 +78036,14 @@ index 83e454974..e31949af6 100644
          ("wayland-drm-tip", "Wayland இல் கவனிப்பற்ற அணுகலுக்கு DRM திரைப் பிடிப்பை முயற்சிக்கவும், வேலை செய்யாவிட்டால் X11 ஐப் பயன்படுத்தவும்."),
 +
          ("login-wayland-drm-tip", "Wayland உள்நுழைவுத் திரையை அணுக DRM திரைப் பிடிப்பை முயற்சிக்கவும் அல்லது அதை X11 க்கு மாற்றவும்."),
+         ("Keyboard mode", "விசைப்பலகை முறை"),
+         ("Enable Unicode input", "Unicode உள்ளீட்டை இயக்கு"),
+         ("unicode-input-tip", "KeePassXC Auto-Type போன்ற கருவிகள் அனுப்பும் Unicode உரையைப் பிடிக்கவும். உள்ளீட்டு மூலம் 1 தேவை."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/template.rs b/src/lang/template.rs
-index d49be92c8..50f16d834 100644
+index 46be70197..9c206188e 100644
 --- a/src/lang/template.rs
 +++ b/src/lang/template.rs
 @@ -464,7 +464,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
@@ -76356,7 +78085,7 @@ index d49be92c8..50f16d834 100644
          ("The screen sharing request timed out on the remote device", ""),
          ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", ""),
 diff --git a/src/lang/th.rs b/src/lang/th.rs
-index 2683694d6..a5d706c69 100644
+index 08f1dd635..aaa89edd0 100644
 --- a/src/lang/th.rs
 +++ b/src/lang/th.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -78030,7 +79759,7 @@ index 2683694d6..a5d706c69 100644
          ("api_server_connection_tip", "เซิร์ฟเวอร์ที่กำหนดเองของคุณใช้ HTTP ที่ไม่มีการเข้ารหัส โปรดติดต่อผู้ดูแลระบบของคุณเพื่อเปิดใช้งาน HTTPS"),
          ("api_server_empty_tip", "เมื่อเว้นว่างเซิร์ฟเวอร์ API ไว้ เซิร์ฟเวอร์ที่กำหนดเองของคุณจะใช้ HTTP เป็นค่าเริ่มต้น โปรดติดต่อผู้ดูแลระบบของคุณเพื่อเปิดใช้งาน HTTPS"),
          ("RustDesk storage", "พื้นที่จัดเก็บของ MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "โฟลเดอร์ที่เลือกไม่ว่างเปล่า การติดตั้งอาจลบข้อมูลที่มีอยู่ ควรพิจารณาเลือกโฟลเดอร์อื่น"),
          ("Request approval", "ขออนุมัติ"),
          ("Forever", "ตลอดไป"),
@@ -78044,11 +79773,14 @@ index 2683694d6..a5d706c69 100644
          ("wayland-drm-tip", "สำหรับการเข้าถึงแบบไม่มีผู้ดูแลบน Wayland ให้ลองจับภาพหน้าจอผ่าน DRM หรือใช้ X11 หากใช้ไม่ได้"),
 +
          ("login-wayland-drm-tip", "หากต้องการเข้าถึงหน้าจอเข้าสู่ระบบของ Wayland ให้ลองจับภาพผ่าน DRM หรือเปลี่ยนเป็น X11"),
+         ("Keyboard mode", "โหมดคีย์บอร์ด"),
+         ("Enable Unicode input", "เปิดใช้งานการป้อนข้อมูล Unicode"),
+         ("unicode-input-tip", "จับข้อความ Unicode ที่ส่งจากเครื่องมือ เช่น KeePassXC Auto-Type โดยต้องใช้แหล่งป้อนข้อมูล 1"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/tr.rs b/src/lang/tr.rs
-index 02f55a3bc..39ad9c204 100644
+index 6b84dd9e6..bd949ca99 100644
 --- a/src/lang/tr.rs
 +++ b/src/lang/tr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -79719,7 +81451,7 @@ index 02f55a3bc..39ad9c204 100644
          ("api_server_connection_tip", "Özel sunucunuz şifrelenmemiş HTTP kullanıyor. HTTPS'yi etkinleştirmesi için yöneticinize başvurun."),
          ("api_server_empty_tip", "API sunucusu alanı boş bırakıldığında özel sunucunuz varsayılan olarak HTTP kullanır. HTTPS'yi etkinleştirmesi için yöneticinize başvurun."),
          ("RustDesk storage", "MyDesk depolama alanı"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Seçilen klasör boş değil. Kurulum mevcut verileri silebilir. Farklı bir klasör seçmeyi düşünün."),
          ("Request approval", "Onay iste"),
          ("Forever", "Sonsuza dek"),
@@ -79733,11 +81465,14 @@ index 02f55a3bc..39ad9c204 100644
          ("wayland-drm-tip", "Wayland'de gözetimsiz erişim için DRM ekran yakalamayı deneyin, çalışmazsa X11 kullanın."),
 +
          ("login-wayland-drm-tip", "Wayland giriş ekranına erişmek için DRM ekran yakalamayı deneyin veya ekranı X11'e geçirin."),
+         ("Keyboard mode", "Klavye modu"),
+         ("Enable Unicode input", "Unicode girişini etkinleştir"),
+         ("unicode-input-tip", "KeePassXC Auto-Type gibi araçların gönderdiği Unicode metnini yakalar. Giriş kaynağı 1 gerektirir."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/tw.rs b/src/lang/tw.rs
-index 55f2c87aa..8f2d12a63 100644
+index 2be826a7d..a0d868283 100644
 --- a/src/lang/tw.rs
 +++ b/src/lang/tw.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -81423,10 +83158,10 @@ index 55f2c87aa..8f2d12a63 100644
          ("wayland-drm-tip", "如需在 Wayland 上無人值守存取，請嘗試 DRM 擷取螢幕；若無法運作，請使用 X11。"),
 +
          ("login-wayland-drm-tip", "如需存取 Wayland 登入畫面，請嘗試 DRM 擷取螢幕，或將其切換到 X11。"),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "鍵盤模式"),
+         ("Enable Unicode input", "啟用 Unicode 輸入"),
 diff --git a/src/lang/uk.rs b/src/lang/uk.rs
-index bb30bafea..76662d4f5 100644
+index 7f3120dfb..f96b51694 100644
 --- a/src/lang/uk.rs
 +++ b/src/lang/uk.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -83097,7 +84832,7 @@ index bb30bafea..76662d4f5 100644
          ("api_server_connection_tip", "Ваш власний сервер використовує незашифрований HTTP. Зверніться до адміністратора, щоб увімкнути HTTPS."),
          ("api_server_empty_tip", "Якщо поле «API-сервер» порожнє, ваш власний сервер типово використовує HTTP. Зверніться до адміністратора, щоб увімкнути HTTPS."),
          ("RustDesk storage", "Сховище MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Вибрана тека не порожня. Встановлення може видалити наявні дані. Радимо вибрати іншу теку."),
          ("Request approval", "Запросити схвалення"),
          ("Forever", "Назавжди"),
@@ -83111,11 +84846,14 @@ index bb30bafea..76662d4f5 100644
          ("wayland-drm-tip", "Для автоматичного доступу у Wayland спробуйте захоплення екрана через DRM, а якщо не працює — X11."),
 +
          ("login-wayland-drm-tip", "Для доступу до екрана входу Wayland спробуйте захоплення через DRM або перемкніть його на X11."),
+         ("Keyboard mode", "Режим клавіатури"),
+         ("Enable Unicode input", "Увімкнути введення Unicode"),
+         ("unicode-input-tip", "Перехоплювати текст Unicode, надісланий такими інструментами, як KeePassXC Auto-Type. Потрібне джерело введення 1."),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ur.rs b/src/lang/ur.rs
-index 9a1b3ad0b..59dd0bed4 100644
+index 8938d4bcd..e711f4550 100644
 --- a/src/lang/ur.rs
 +++ b/src/lang/ur.rs
 @@ -1,817 +1,1633 @@
@@ -84813,10 +86551,10 @@ index 9a1b3ad0b..59dd0bed4 100644
          ("wayland-drm-tip", "Wayland پر بغیر نگرانی رسائی کے لیے DRM اسکرین کیپچر آزمائیں، کام نہ کرے تو X11 استعمال کریں۔"),
 +
          ("login-wayland-drm-tip", "Wayland لاگ ان اسکرین تک رسائی کے لیے DRM اسکرین کیپچر آزمائیں یا اسے X11 پر منتقل کریں۔"),
-     ].iter().cloned().collect();
- }
+         ("Keyboard mode", "کی بورڈ موڈ"),
+         ("Enable Unicode input", "Unicode ان پٹ کو فعال کریں"),
 diff --git a/src/lang/vi.rs b/src/lang/vi.rs
-index c959ffe20..b03c812e3 100644
+index 564bfec9b..c400b71bc 100644
 --- a/src/lang/vi.rs
 +++ b/src/lang/vi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -86491,7 +88229,7 @@ index c959ffe20..b03c812e3 100644
          ("api_server_connection_tip", "Máy chủ tùy chỉnh của bạn đang dùng HTTP không mã hóa. Hãy liên hệ quản trị viên để bật HTTPS."),
          ("api_server_empty_tip", "Khi để trống Máy chủ API, máy chủ tùy chỉnh của bạn sẽ mặc định dùng HTTP. Hãy liên hệ quản trị viên để bật HTTPS."),
          ("RustDesk storage", "Bộ nhớ MyDesk"),
-@@ -825,10 +1641,16 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Thư mục đã chọn không trống. Quá trình cài đặt có thể xóa dữ liệu hiện có. Hãy cân nhắc chọn một thư mục khác."),
          ("Request approval", "Yêu cầu phê duyệt"),
          ("Forever", "Vĩnh viễn"),
@@ -86505,6 +88243,9 @@ index c959ffe20..b03c812e3 100644
          ("wayland-drm-tip", "Để truy cập không giám sát trên Wayland, hãy thử chụp màn hình qua DRM, hoặc dùng X11 nếu không hoạt động."),
 +
          ("login-wayland-drm-tip", "Để truy cập màn hình đăng nhập Wayland, hãy thử chụp màn hình qua DRM hoặc chuyển nó sang X11."),
+         ("Keyboard mode", "Chế độ bàn phím"),
+         ("Enable Unicode input", "Bật đầu vào Unicode"),
+         ("unicode-input-tip", "Thu nhận văn bản Unicode do các công cụ như KeePassXC Auto-Type gửi đến. Yêu cầu nguồn đầu vào 1."),
      ].iter().cloned().collect();
  }
 +
