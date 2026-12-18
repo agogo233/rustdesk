@@ -264,7 +264,7 @@ webrtc-util = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8
 webrtc-sctp = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
 
 [package.metadata.winres]
-LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
+LegalCopyright = "Copyright © 2026 Purslane Ltd. All rights reserved."
 ProductName = "MyDesk"
 FileDescription = "MyDesk Remote Desktop"
 OriginalFilename = "mydesk.exe"
@@ -285,7 +285,7 @@ tokio = { version = "1.44", features = ["test-util"] }
 
 [package.metadata.bundle]
 name = "MyDesk"
-identifier = "com.carriez.mydesk"
+identifier = "com.mydesk.mydesk"
 icon = ["res/32x32.png", "res/128x128.png", "res/128x128@2x.png"]
 osx_minimum_system_version = "10.14"
 # View Camera needs NSCameraUsageDescription or macOS kills the process at the

@@ -45,8 +45,8 @@ https://github.com/rustdesk/rustdesk/blob/master/AGENTS.md#end-to-end-tests-on-a
   there, and delete the branch afterwards.
 - Test this PR's CI artifact, or a build made in the workflow.
 - A direct connection between two peers on the same runner needs no server: before
-  the first start of the controlled peer, write `password` in its RustDesk.toml and
-  `direct-server = 'Y'`, `custom-rendezvous-server = '127.0.0.1'` in its RustDesk2.toml,
+  the first start of the controlled peer, write `password` in its MyDesk.toml and
+  `direct-server = 'Y'`, `custom-rendezvous-server = '127.0.0.1'` in its MyDesk2.toml,
   start it, then connect to 127.0.0.1:21118 with `--connect ... --password <pw>`. An
   Android emulator connects to a peer on its runner at 10.0.2.2:21118.
 - If this PR changes what one peer sends to another (protocol fields, clipboard data,
