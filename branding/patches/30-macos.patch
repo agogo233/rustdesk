@@ -1,5 +1,5 @@
 diff --git a/src/platform/macos.rs b/src/platform/macos.rs
-index 5eaeabea1..e6f58c0fe 100644
+index cc194587e..4d70fc872 100644
 --- a/src/platform/macos.rs
 +++ b/src/platform/macos.rs
 @@ -2,14 +2,7 @@
@@ -236,7 +236,7 @@ index 5eaeabea1..e6f58c0fe 100644
      }
      s = s.replace("rustdesk", &crate::get_app_name().to_lowercase());
      s = s.replace("RustDesk", &crate::get_app_name());
-@@ -883,8 +806,8 @@ pub fn lock_screen() {
+@@ -951,8 +874,8 @@ pub fn lock_screen() {
  /// silent auto-update thread.
  pub fn start_os_service() {
      log::info!("Username: {}", crate::username());
@@ -247,7 +247,7 @@ index 5eaeabea1..e6f58c0fe 100644
      if let Err(err) = crate::ipc::start("_service") {
          log::error!("Failed to start ipc_service: {}", err);
      }
-@@ -972,7 +895,23 @@ pub fn quit_gui() {
+@@ -1040,7 +963,23 @@ pub fn quit_gui() {
      };
  }
  
@@ -271,7 +271,7 @@ index 5eaeabea1..e6f58c0fe 100644
      let cmd = std::env::current_exe()?;
      // RustDesk.app/Contents/MacOS/RustDesk
      let app_dir = cmd
-@@ -983,63 +922,46 @@ pub fn update_me() -> ResultType<()> {
+@@ -1051,63 +990,46 @@ pub fn update_me() -> ResultType<()> {
      let Some(app_dir) = app_dir else {
          bail!("Unknown app directory of current exe file: {:?}", cmd);
      };
@@ -362,7 +362,7 @@ index 5eaeabea1..e6f58c0fe 100644
          }
          if crate::common::is_server_running() {
              // This process hosts the backend. A new GUI could reuse our IPC and
-@@ -1047,19 +969,11 @@ fn update_me_from_source(update_source: UpdateSource) -> ResultType<()> {
+@@ -1115,19 +1037,11 @@ fn update_me_from_source(update_source: UpdateSource) -> ResultType<()> {
              return relaunch_after_update_exit(&app_name);
          }
      }
@@ -385,7 +385,7 @@ index 5eaeabea1..e6f58c0fe 100644
      // leave open a little time
      std::thread::sleep(std::time::Duration::from_millis(300));
      Ok(())
-@@ -1106,38 +1020,16 @@ fi
+@@ -1174,38 +1088,16 @@ fi
  pub fn update_from_dmg(dmg_path: &str) -> ResultType<()> {
      let update_temp_dir = get_update_temp_dir_string();
      println!("Starting update from DMG: {}", dmg_path);
@@ -430,7 +430,7 @@ index 5eaeabea1..e6f58c0fe 100644
      Ok(())
  }
  
-@@ -1185,7 +1077,6 @@ fn validate_update_tree(path: &Path, framework_root: Option<&Path>) -> ResultTyp
+@@ -1253,7 +1145,6 @@ fn validate_update_tree(path: &Path, framework_root: Option<&Path>) -> ResultTyp
                  .file_name()
                  .and_then(|name| name.to_str())
                  .is_some_and(|name| name.ends_with(".framework"))
@@ -438,7 +438,7 @@ index 5eaeabea1..e6f58c0fe 100644
              {
                  Some(child.as_path())
              } else {
-@@ -1194,40 +1085,7 @@ fn validate_update_tree(path: &Path, framework_root: Option<&Path>) -> ResultTyp
+@@ -1262,40 +1153,7 @@ fn validate_update_tree(path: &Path, framework_root: Option<&Path>) -> ResultTyp
              validate_update_tree(&child, child_framework_root)?;
          }
      } else if !metadata.file_type().is_file() {
@@ -480,7 +480,7 @@ index 5eaeabea1..e6f58c0fe 100644
      }
      Ok(())
  }
-@@ -1236,7 +1094,13 @@ fn verify_update_app_identity(installed: &Path, candidate: &Path) -> ResultType<
+@@ -1304,7 +1162,13 @@ fn verify_update_app_identity(installed: &Path, candidate: &Path) -> ResultType<
  /// Must be called from a process running as root (e.g. the service binary).
  pub fn update_from_dmg_as_root(dmg_path: &str, expected_version: &str) -> ResultType<()> {
      let app_name = crate::get_app_name();
@@ -495,7 +495,7 @@ index 5eaeabea1..e6f58c0fe 100644
      let app_bundle = format!("/Applications/{}.app", app_name);
      let tmp_dir_output = std::process::Command::new("/usr/bin/mktemp")
          .args(&["-d", "/tmp/.rustdeskupdate-root-XXXXXX"])
-@@ -1265,7 +1129,6 @@ pub fn update_from_dmg_as_root(dmg_path: &str, expected_version: &str) -> Result
+@@ -1333,7 +1197,6 @@ pub fn update_from_dmg_as_root(dmg_path: &str, expected_version: &str) -> Result
      let src_app = format!("{}/{}.app", tmp_dir, app_name);
      log::info!("[root-update] DMG extracted to {}", tmp_dir);
      validate_update_tree(Path::new(&src_app), None)?;
@@ -503,7 +503,7 @@ index 5eaeabea1..e6f58c0fe 100644
  
      // Bind the downloaded asset to the version returned by the update
      // service before changing plists or executing anything from the staged
-@@ -1924,23 +1787,127 @@ rm -rf {tmp_dir}
+@@ -1992,23 +1855,127 @@ rm -rf {tmp_dir}
      Ok(())
  }
  
@@ -640,7 +640,7 @@ index 5eaeabea1..e6f58c0fe 100644
  }
  
  pub fn get_double_click_time() -> u32 {
-@@ -2139,7 +2106,7 @@ impl WakeLock {
+@@ -2207,7 +2174,7 @@ impl WakeLock {
      }
  }
  
@@ -649,11 +649,10 @@ index 5eaeabea1..e6f58c0fe 100644
      unsafe {
          let bundle: id = msg_send![class!(NSBundle), mainBundle];
          if bundle.is_null() {
-@@ -2191,82 +2158,3 @@ mod network_error_tests {
-         }
+@@ -2260,85 +2227,6 @@ mod network_error_tests {
      }
  }
--
+ 
 -#[cfg(test)]
 -mod update_tests {
 -    use super::*;
@@ -732,6 +731,10 @@ index 5eaeabea1..e6f58c0fe 100644
 -        std::fs::remove_dir_all(test_dir).unwrap();
 -    }
 -}
+-
+ #[cfg(test)]
+ mod console_user_tests {
+     use super::user_behind_root_owner;
 diff --git a/src/platform/privileges_scripts/agent.plist b/src/platform/privileges_scripts/agent.plist
 index b2221366f..749d256c4 100644
 --- a/src/platform/privileges_scripts/agent.plist

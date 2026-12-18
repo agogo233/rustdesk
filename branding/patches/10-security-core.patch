@@ -1,8 +1,8 @@
 diff --git a/libs/base/src/config/keys.rs b/libs/base/src/config/keys.rs
-index 6f7991114..85e043109 100644
+index 1d4c0a20b..b7c78f707 100644
 --- a/libs/base/src/config/keys.rs
 +++ b/libs/base/src/config/keys.rs
-@@ -144,7 +144,8 @@ pub const OPTION_ALLOW_LOGON_SCREEN_PASSWORD: &str = "allow-logon-screen-passwor
+@@ -165,7 +165,8 @@ pub const OPTION_ALLOW_LOGON_SCREEN_PASSWORD: &str = "allow-logon-screen-passwor
  pub const OPTION_ALLOW_DEEP_LINK_PASSWORD: &str = "allow-deep-link-password";
  pub const OPTION_ALLOW_DEEP_LINK_SERVER_SETTINGS: &str = "allow-deep-link-server-settings";
  pub const OPTION_ONE_WAY_FILE_TRANSFER: &str = "one-way-file-transfer";
@@ -12,7 +12,7 @@ index 6f7991114..85e043109 100644
  pub const OPTION_USE_RAW_TCP_FOR_API: &str = "use-raw-tcp-for-api";
  pub const OPTION_HIDE_POWERED_BY_ME: &str = "hide-powered-by-me";
  pub const OPTION_MAIN_WINDOW_ALWAYS_ON_TOP: &str = "main-window-always-on-top";
-@@ -361,7 +362,7 @@ pub const KEYS_BUILDIN_SETTINGS: &[&str] = &[
+@@ -403,7 +404,7 @@ pub const KEYS_BUILDIN_SETTINGS: &[&str] = &[
      OPTION_ALLOW_DEEP_LINK_PASSWORD,
      OPTION_ALLOW_DEEP_LINK_SERVER_SETTINGS,
      OPTION_ONE_WAY_FILE_TRANSFER,
@@ -22,7 +22,7 @@ index 6f7991114..85e043109 100644
      OPTION_REGISTER_DEVICE,
      OPTION_HIDE_POWERED_BY_ME,
 diff --git a/src/common.rs b/src/common.rs
-index 21180da71..866b5eb99 100644
+index 62a133d35..98f2ae4ff 100644
 --- a/src/common.rs
 +++ b/src/common.rs
 @@ -37,7 +37,7 @@ use hbb_common::{
@@ -34,7 +34,7 @@ index 21180da71..866b5eb99 100644
  };
  
  #[derive(Debug, Eq, PartialEq)]
-@@ -770,6 +770,13 @@ async fn test_nat_type_() -> ResultType<bool> {
+@@ -779,6 +779,13 @@ async fn test_nat_type_() -> ResultType<bool> {
                  } else {
                      port2 = tnr.port;
                  }
@@ -48,7 +48,7 @@ index 21180da71..866b5eb99 100644
              }
          } else {
              break;
-@@ -1058,168 +1065,14 @@ pub fn is_modifier(evt: &KeyEvent) -> bool {
+@@ -1067,168 +1074,14 @@ pub fn is_modifier(evt: &KeyEvent) -> bool {
  }
  
  pub fn check_software_update() {
@@ -221,7 +221,7 @@ index 21180da71..866b5eb99 100644
  }
  
  #[inline]
-@@ -1276,10 +1129,10 @@ pub fn get_api_server(api: String, custom: String) -> String {
+@@ -1285,10 +1138,10 @@ pub fn get_api_server(api: String, custom: String) -> String {
          res.pop();
      }
      if res.starts_with("https")
@@ -235,7 +235,7 @@ index 21180da71..866b5eb99 100644
      }
      res
  }
-@@ -2506,6 +2359,39 @@ pub fn mydesk_interval(i: Interval) -> ThrottledInterval {
+@@ -2515,6 +2368,39 @@ pub fn mydesk_interval(i: Interval) -> ThrottledInterval {
      ThrottledInterval::new(i)
  }
  
@@ -275,7 +275,7 @@ index 21180da71..866b5eb99 100644
  pub fn load_custom_client() {
      #[cfg(debug_assertions)]
      if let Ok(data) = std::fs::read_to_string("./custom.txt") {
-@@ -2514,6 +2400,7 @@ pub fn load_custom_client() {
+@@ -2523,6 +2409,7 @@ pub fn load_custom_client() {
      }
      let Some(path) = std::env::current_exe().map_or(None, |x| x.parent().map(|x| x.to_path_buf()))
      else {
@@ -283,7 +283,7 @@ index 21180da71..866b5eb99 100644
          return;
      };
      #[cfg(target_os = "macos")]
-@@ -2522,9 +2409,12 @@ pub fn load_custom_client() {
+@@ -2531,9 +2418,12 @@ pub fn load_custom_client() {
      if path.is_file() {
          let Ok(data) = std::fs::read_to_string(&path) else {
              log::error!("Failed to read custom client config");
@@ -296,7 +296,7 @@ index 21180da71..866b5eb99 100644
      }
  }
  
-@@ -2675,6 +2565,9 @@ pub fn read_custom_client(config: &str) {
+@@ -2684,6 +2574,9 @@ pub fn read_custom_client(config: &str) {
                  .insert(k, v.to_owned());
          };
      }
@@ -306,7 +306,7 @@ index 21180da71..866b5eb99 100644
  }
  
  #[inline]
-@@ -3101,6 +2994,7 @@ mod tests {
+@@ -3110,6 +3003,7 @@ mod tests {
          self,
          time::{interval, interval_at, sleep, Duration, Instant, Interval},
      };
@@ -314,7 +314,7 @@ index 21180da71..866b5eb99 100644
  
      #[test]
      fn relay_uuid_rejects_control_bytes_but_not_other_id_formats() {
-@@ -3118,42 +3012,6 @@ mod tests {
+@@ -3127,42 +3021,6 @@ mod tests {
          }
      }
  
@@ -357,7 +357,7 @@ index 21180da71..866b5eb99 100644
      #[test]
      fn a_cursor_content_id_fits_a_web_client_number() {
          const MAX_SAFE_INTEGER: u64 = (1 << 53) - 1;
-@@ -3164,6 +3022,16 @@ mod tests {
+@@ -3173,6 +3031,16 @@ mod tests {
          }
      }
  
@@ -374,7 +374,7 @@ index 21180da71..866b5eb99 100644
      fn interval_maker() -> Interval {
          interval(Duration::from_secs(1))
      }
-@@ -3230,6 +3098,55 @@ mod tests {
+@@ -3239,6 +3107,55 @@ mod tests {
          }
      }
  
@@ -430,7 +430,7 @@ index 21180da71..866b5eb99 100644
      // ThrottledInterval tick less times than tokio interval, if there're sleeps.
      // The clock is paused, so a stalled runner cannot make two ticks look close together.
      #[allow(non_snake_case)]
-@@ -3264,6 +3181,66 @@ mod tests {
+@@ -3273,6 +3190,66 @@ mod tests {
          }
      }
  
@@ -497,7 +497,7 @@ index 21180da71..866b5eb99 100644
      #[test]
      fn test_is_public_matches_rustdesk_root_domain() {
          assert!(is_public("rustdesk.com/"));
-@@ -3278,7 +3255,7 @@ mod tests {
+@@ -3287,7 +3264,7 @@ mod tests {
      fn test_api_server_from_bare_ipv6_rendezvous_server() {
          assert_eq!(
              get_api_server_("".to_owned(), "2001:db8::1".to_owned()),
@@ -506,7 +506,7 @@ index 21180da71..866b5eb99 100644
          );
      }
  
-@@ -3289,7 +3266,7 @@ mod tests {
+@@ -3298,7 +3275,7 @@ mod tests {
              "https://admin.example.com"
          ));
          assert!(should_use_tcp_proxy_for_api_url(
@@ -515,7 +515,7 @@ index 21180da71..866b5eb99 100644
              "https://admin.example.com"
          ));
          assert!(!should_use_tcp_proxy_for_api_url(
-@@ -3310,6 +3287,112 @@ mod tests {
+@@ -3319,6 +3296,112 @@ mod tests {
          ));
      }
  
@@ -628,7 +628,7 @@ index 21180da71..866b5eb99 100644
      #[test]
      fn test_parse_simple_header_preserves_non_content_type_header() {
          let headers = parse_simple_header("Authorization: Bearer token");
-@@ -3334,6 +3417,22 @@ mod tests {
+@@ -3343,6 +3426,22 @@ mod tests {
          );
      }
  
@@ -651,7 +651,7 @@ index 21180da71..866b5eb99 100644
      #[test]
      fn test_http_proxy_response_to_json() {
          let mut resp = HttpProxyResponse {
-@@ -3362,6 +3461,38 @@ mod tests {
+@@ -3371,6 +3470,38 @@ mod tests {
          assert!(err.contains("TCP proxy error: dial failed"));
      }
  
@@ -690,7 +690,7 @@ index 21180da71..866b5eb99 100644
      /// A stand-in rendezvous server on loopback: accepts one connection and hands it to `serve`.
      async fn rendezvous_stub<F, Fut>(serve: F) -> String
      where
-@@ -3432,6 +3563,105 @@ mod tests {
+@@ -3441,6 +3572,105 @@ mod tests {
          assert!(!conn.is_secured());
      }
  
@@ -796,7 +796,7 @@ index 21180da71..866b5eb99 100644
      #[tokio::test]
      async fn test_secure_tcp_legacy_and_signed_servers_exchange_application_data() {
          for (advertised, signed) in [(0, false), (1, true), (3, true)] {
-@@ -3646,4 +3876,11 @@ mod tests {
+@@ -3655,4 +3885,11 @@ mod tests {
          // non-WebRTC handshakes.
          assert_eq!(decode_id_pk(&signed, &pk).unwrap(), (id, their_pk));
      }
@@ -809,10 +809,10 @@ index 21180da71..866b5eb99 100644
 +    }
  }
 diff --git a/src/ipc/auth.rs b/src/ipc/auth.rs
-index 61ca67170..2816f3eb0 100644
+index eb85b800d..2a08394db 100644
 --- a/src/ipc/auth.rs
 +++ b/src/ipc/auth.rs
-@@ -928,6 +928,37 @@ mod tests {
+@@ -995,6 +995,37 @@ mod tests {
          ));
      }
  
@@ -850,7 +850,7 @@ index 61ca67170..2816f3eb0 100644
      #[cfg(all(windows, not(feature = "flutter")))]
      struct TempDirGuard(std::path::PathBuf);
  
-@@ -963,4 +994,44 @@ mod tests {
+@@ -1030,4 +1061,44 @@ mod tests {
              "helper trust check must reject path-match-only binaries with mismatched content"
          );
      }
@@ -949,10 +949,10 @@ index acc7fd446..d8ad5134f 100644
 +    }
  }
 diff --git a/src/rendezvous_mediator.rs b/src/rendezvous_mediator.rs
-index ce7d549d0..86333675b 100644
+index 9e35db2c5..1f85d4858 100644
 --- a/src/rendezvous_mediator.rs
 +++ b/src/rendezvous_mediator.rs
-@@ -317,10 +317,7 @@ impl RendezvousMediator {
+@@ -320,10 +320,7 @@ impl RendezvousMediator {
              }
          }
          crate::hbbs_http::sync::start();
@@ -978,10 +978,10 @@ index aff09f6d4..f2a6a375a 100644
  use dbus::blocking::Connection;
  use dbus_crossroads::{Crossroads, IfaceBuilder};
 diff --git a/src/ui_cm_interface.rs b/src/ui_cm_interface.rs
-index c333fb79a..152dc87b0 100644
+index cda2e5f59..74726d5ac 100644
 --- a/src/ui_cm_interface.rs
 +++ b/src/ui_cm_interface.rs
-@@ -1911,4 +1911,46 @@ mod tests {
+@@ -2026,4 +2026,46 @@ mod tests {
              }
          });
      }
@@ -1029,10 +1029,10 @@ index c333fb79a..152dc87b0 100644
 +    }
  }
 diff --git a/src/ui_interface.rs b/src/ui_interface.rs
-index a547fa48e..5c48ed5b7 100644
+index 33231d7f0..98b357612 100644
 --- a/src/ui_interface.rs
 +++ b/src/ui_interface.rs
-@@ -1621,11 +1621,13 @@ async fn check_id(
+@@ -1631,11 +1631,13 @@ async fn check_id(
      )
      .await
      {

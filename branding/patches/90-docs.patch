@@ -1,5 +1,20 @@
+diff --git a/.github/pull_request_template.md b/.github/pull_request_template.md
+index c97260f0c..73a59c4d4 100644
+--- a/.github/pull_request_template.md
++++ b/.github/pull_request_template.md
+@@ -45,8 +45,8 @@ https://github.com/rustdesk/rustdesk/blob/master/AGENTS.md#end-to-end-tests-on-a
+   there, and delete the branch afterwards.
+ - Test this PR's CI artifact, or a build made in the workflow.
+ - A direct connection between two peers on the same runner needs no server: before
+-  the first start of the controlled peer, write `password` in its RustDesk.toml and
+-  `direct-server = 'Y'`, `custom-rendezvous-server = '127.0.0.1'` in its RustDesk2.toml,
++  the first start of the controlled peer, write `password` in its MyDesk.toml and
++  `direct-server = 'Y'`, `custom-rendezvous-server = '127.0.0.1'` in its MyDesk2.toml,
+   start it, then connect to 127.0.0.1:21118 with `--connect ... --password <pw>`. An
+   Android emulator connects to a peer on its runner at 10.0.2.2:21118.
+ - If this PR changes what one peer sends to another (protocol fields, clipboard data,
 diff --git a/.gitignore b/.gitignore
-index 5a387a775..7950bd69f 100644
+index 137a584b4..84c40a3c9 100644
 --- a/.gitignore
 +++ b/.gitignore
 @@ -22,7 +22,7 @@ sciter.dll
@@ -21,7 +36,7 @@ index 5a387a775..7950bd69f 100644
  /third_party/libdrmtap/
  # Local git worktrees
 diff --git a/AGENTS.md b/AGENTS.md
-index f05ee611c..98b82b43a 100644
+index 8a1c0a699..99632077f 100644
 --- a/AGENTS.md
 +++ b/AGENTS.md
 @@ -8,7 +8,7 @@
@@ -33,7 +48,7 @@ index f05ee611c..98b82b43a 100644
  * `libs/base/` (crate `base`) client-only: option keys, message proto, file transfer, platform code
  * `libs/scrap/` screen capture
  * `libs/enigo/` input control
-@@ -231,6 +231,34 @@ Then translate that source into the file's target language (infer the language f
+@@ -252,6 +252,34 @@ Then translate that source into the file's target language (infer the language f
  * Do not translate brand or technical tokens: `RustDesk`, `Socks5`, `TLS`, `UAC`, `Wayland`, `X11`, `TCP`, `UDP`, `2FA`, `RDP`, `D3D`, etc.
  * Copy URL values (e.g. `doc_*` keys) verbatim from `en.rs`.
  
@@ -69,7 +84,7 @@ index f05ee611c..98b82b43a 100644
  
  * New English-text keys use sentence case, not Title Case: `Use ID whitelisting`, **not** `Use ID Whitelisting`. Acronyms (ID, IP, 2FA…) stay uppercase. Legacy Title-Case keys (e.g. `Use IP Whitelisting`) stay as-is — do not rename them.
 diff --git a/README.md b/README.md
-index a5f31dd20..b134784a8 100644
+index f1bcd87af..2fba1e51a 100644
 --- a/README.md
 +++ b/README.md
 @@ -31,7 +31,7 @@ RustDesk welcomes contribution from everyone. See [CONTRIBUTING.md](docs/CONTRIB
@@ -82,7 +97,7 @@ index a5f31dd20..b134784a8 100644
      alt="Get it on Flathub"
      height="80">](https://flathub.org/apps/com.rustdesk.RustDesk)
 diff --git a/docs/README-DE.md b/docs/README-DE.md
-index 9f31785d8..968634cc3 100644
+index 0f05fe373..ab8e144e3 100644
 --- a/docs/README-DE.md
 +++ b/docs/README-DE.md
 @@ -31,7 +31,7 @@ RustDesk heißt jegliche Mitarbeit willkommen. Schauen Sie sich [CONTRIBUTING-DE
@@ -202,7 +217,7 @@ index be54fa821..267693462 100644
  ## Afhankelijkheden
  
 diff --git a/docs/README-NO.md b/docs/README-NO.md
-index a12ee6a30..2771dcb42 100644
+index ad4ae900a..bb92cb5aa 100644
 --- a/docs/README-NO.md
 +++ b/docs/README-NO.md
 @@ -27,7 +27,7 @@ RustDesk er velkommen for bidrag fra alle. Se [CONTRIBUTING.md](CONTRIBUTING-NO.
@@ -228,7 +243,7 @@ index 9b27e40b8..7ac476a2b 100644
  ## Zależności
  
 diff --git a/docs/README-PTBR.md b/docs/README-PTBR.md
-index 4431d2bd6..cdbe108f7 100644
+index ce115fae3..da142e0a8 100644
 --- a/docs/README-PTBR.md
 +++ b/docs/README-PTBR.md
 @@ -31,7 +31,7 @@ O MyDesk acolhe a contribuição de todos. Veja [CONTRIBUTING.md](CONTRIBUTING.m
@@ -267,7 +282,7 @@ index 818bc1d16..9339cdcb5 100644
      alt="Get it on Flathub"
      height="80">](https://flathub.org/apps/com.rustdesk.RustDesk)
 diff --git a/docs/README-TR.md b/docs/README-TR.md
-index e21417124..aa0a4f604 100644
+index 3407f8e99..050771855 100644
 --- a/docs/README-TR.md
 +++ b/docs/README-TR.md
 @@ -33,7 +33,7 @@ RustDesk, herkesin katkısına açıktır. Başlamak için [CONTRIBUTING.md](CON

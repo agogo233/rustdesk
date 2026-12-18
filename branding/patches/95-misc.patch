@@ -1,5 +1,5 @@
 diff --git a/Cargo.lock b/Cargo.lock
-index 171a40012..4ebdff704 100644
+index 2efb3a4c1..cc59e06c5 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
 @@ -6881,6 +6881,7 @@ version = "0.12.28"
@@ -19,11 +19,11 @@ index 171a40012..4ebdff704 100644
   "tower-http",
   "tower-service",
 diff --git a/Cargo.toml b/Cargo.toml
-index 021f6d279..84e228c90 100644
+index afdfbb112..eb26dc7f7 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -259,7 +259,7 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "49c89bd8d
- webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "49c89bd8d30e6e62e4c1a96cee38fdc11f79ef63" }
+@@ -264,7 +264,7 @@ webrtc-util = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8
+ webrtc-sctp = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
  
  [package.metadata.winres]
 -LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
@@ -31,7 +31,7 @@ index 021f6d279..84e228c90 100644
  ProductName = "MyDesk"
  FileDescription = "MyDesk Remote Desktop"
  OriginalFilename = "mydesk.exe"
-@@ -280,7 +280,7 @@ tokio = { version = "1.44", features = ["test-util"] }
+@@ -285,7 +285,7 @@ tokio = { version = "1.44", features = ["test-util"] }
  
  [package.metadata.bundle]
  name = "MyDesk"
@@ -76,7 +76,7 @@ index 6778a08f8..62309670f 100644
 +    }
 +}
 diff --git a/src/flutter_ffi.rs b/src/flutter_ffi.rs
-index dd4821387..5ee563212 100644
+index c31dba8c0..11ffbc298 100644
 --- a/src/flutter_ffi.rs
 +++ b/src/flutter_ffi.rs
 @@ -27,11 +27,12 @@ use base::{
@@ -93,7 +93,7 @@ index dd4821387..5ee563212 100644
  };
  
  pub type SessionID = uuid::Uuid;
-@@ -1238,6 +1239,10 @@ pub fn main_http_request(url: String, method: String, body: Option<String>, head
+@@ -1239,6 +1240,10 @@ pub fn main_http_request(url: String, method: String, body: Option<String>, head
  }
  
  pub fn main_get_local_option(key: String) -> SyncReturn<String> {
@@ -104,7 +104,7 @@ index dd4821387..5ee563212 100644
      SyncReturn(get_local_option(key))
  }
  
-@@ -1281,6 +1286,11 @@ pub fn main_set_env(key: String, value: Option<String>) -> SyncReturn<()> {
+@@ -1282,6 +1287,11 @@ pub fn main_set_env(key: String, value: Option<String>) -> SyncReturn<()> {
  pub fn main_set_local_option(key: String, value: String) {
      let is_texture_render_key = key.eq(keys::OPTION_TEXTURE_RENDER);
      let is_d3d_render_key = key.eq(keys::OPTION_ALLOW_D3D_RENDER);
@@ -116,7 +116,7 @@ index dd4821387..5ee563212 100644
      set_local_option(key, value.clone());
      let is_render_target =
          |session: &crate::flutter::FlutterSession| session.is_default() || session.is_view_camera();
-@@ -2810,12 +2820,36 @@ pub fn main_get_common(key: String) -> String {
+@@ -2819,12 +2829,36 @@ pub fn main_get_common(key: String) -> String {
                      format!("error:{}", e)
                  }
              }
@@ -158,7 +158,7 @@ index dd4821387..5ee563212 100644
                  };
              }
              #[cfg(not(any(target_os = "windows", target_os = "macos")))]
-@@ -2847,27 +2881,6 @@ pub fn main_get_common_sync(key: String) -> SyncReturn<String> {
+@@ -2856,27 +2890,6 @@ pub fn main_get_common_sync(key: String) -> SyncReturn<String> {
      SyncReturn(main_get_common(key))
  }
  
@@ -186,7 +186,7 @@ index dd4821387..5ee563212 100644
  pub fn main_set_common(_key: String, _value: String) {
      #[cfg(target_os = "windows")]
      if _key == "install-printer" && crate::platform::is_win_10_or_greater() {
-@@ -2903,94 +2916,96 @@ pub fn main_set_common(_key: String, _value: String) {
+@@ -2912,94 +2925,96 @@ pub fn main_set_common(_key: String, _value: String) {
      }
      #[cfg(any(target_os = "windows", target_os = "macos"))]
      {
@@ -370,10 +370,10 @@ index 929c427e5..472c69de6 100644
                  && !name.starts_with("upgrade_mydesk_server_pro")
                  && name != "powered_by_me"
 diff --git a/src/platform/linux.rs b/src/platform/linux.rs
-index 78314647c..6b7dd8a33 100644
+index 697cd8fc9..d4d362123 100644
 --- a/src/platform/linux.rs
 +++ b/src/platform/linux.rs
-@@ -411,7 +411,10 @@ pub fn is_login_screen_wayland() -> bool {
+@@ -414,7 +414,10 @@ pub fn is_login_screen_wayland() -> bool {
  /// does, so the login gate does not refuse a greeter the service serves over X11.
  #[cfg(feature = "drm")]
  fn is_wayland_tty_greeter(sid: &str, uid: &str) -> bool {
@@ -385,7 +385,7 @@ index 78314647c..6b7dd8a33 100644
          && has_wayland_socket(uid)
          && is_tty_greeter_session(sid)
  }
-@@ -530,9 +533,12 @@ pub fn drm_capture_enabled() -> bool {
+@@ -533,9 +536,12 @@ pub fn drm_capture_enabled() -> bool {
  /// forwards it to the per-user server on purpose: the greeter correction may only fix an
  /// AUTO-detected answer, never argue with the operator — a half-applied override would leave
  /// `get_display_server()` and the DRM routing gates disagreeing with each other.
@@ -399,7 +399,7 @@ index 78314647c..6b7dd8a33 100644
  }
  
  /// X11 as far as the DRM path is concerned: a Wayland greeter is not, unless the operator
-@@ -1111,6 +1117,7 @@ fn try_start_server_(desktop: Option<&Desktop>) -> ResultType<Option<Child>> {
+@@ -1198,6 +1204,7 @@ fn try_start_server_(desktop: Option<&Desktop>) -> ResultType<Option<Child>> {
              }
              if let Ok(forced_display_server) =
                  std::env::var("MYDESK_FORCED_DISPLAY_SERVER")
@@ -407,7 +407,7 @@ index 78314647c..6b7dd8a33 100644
              {
                  if !forced_display_server.is_empty() {
                      envs.push((
-@@ -2459,7 +2466,9 @@ mod desktop {
+@@ -2744,7 +2751,9 @@ mod desktop {
          fn adopt_wayland_tty_greeter(&mut self) {
              if self.tty_greeter
                  && !self.is_wayland()
@@ -441,7 +441,7 @@ index 1c7956796..d16c54438 100644
      msgbox(type_str, translate('Direct IP Access Settings'), <div .form .set-password>
              <div><span style={"width: 60px;" + greyStyle}>{translate('Port')}:</span>{port}</div>
 diff --git a/src/virtual_display_manager.rs b/src/virtual_display_manager.rs
-index 92141e2d0..d252ee56a 100644
+index 713002e78..e6979f949 100644
 --- a/src/virtual_display_manager.rs
 +++ b/src/virtual_display_manager.rs
 @@ -3,7 +3,7 @@ use hbb_common::{bail, ResultType};

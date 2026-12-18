@@ -144,7 +144,7 @@ index 18475f6a0..a8e861ead 100644
      LPCWCH RD_DEFAULT_APP_NAME = L"RustDesk";
      LPCWCH XCV_MONITOR_LOCAL_PORT = L",XcvMonitor Local Port";
 diff --git a/res/msi/Package/Components/MyDesk.wxs b/res/msi/Package/Components/MyDesk.wxs
-index 19c20cb95..56cb26427 100644
+index eca7d36e9..d2d71cfe7 100644
 --- a/res/msi/Package/Components/MyDesk.wxs
 +++ b/res/msi/Package/Components/MyDesk.wxs
 @@ -57,8 +57,8 @@
@@ -326,7 +326,7 @@ index 1d6181f91..b78ce195b 100644
          f.write(license_content)
  
 diff --git a/src/platform/windows.rs b/src/platform/windows.rs
-index e7dfd8a75..5d461d854 100644
+index 6b279d751..ebd898132 100644
 --- a/src/platform/windows.rs
 +++ b/src/platform/windows.rs
 @@ -1,4 +1,4 @@
@@ -395,7 +395,7 @@ index e7dfd8a75..5d461d854 100644
          "desktopicon startmenu printer"
      } else {
          "desktopicon startmenu"
-@@ -1743,9 +1748,11 @@ if exist \"{tmp_path}\\{app_name} Tray.lnk\" del /f /q \"{tmp_path}\\{app_name}
+@@ -1778,9 +1783,11 @@ if exist \"{tmp_path}\\{app_name} Tray.lnk\" del /f /q \"{tmp_path}\\{app_name}
      let tray_shortcuts = if config::is_outgoing_only() {
          "".to_owned()
      } else {
@@ -407,7 +407,7 @@ index e7dfd8a75..5d461d854 100644
  ")
      };
  
-@@ -1999,6 +2006,167 @@ pub fn is_installed() -> bool {
+@@ -2034,6 +2041,167 @@ pub fn is_installed() -> bool {
      std::fs::metadata(exe).is_ok()
  }
  
@@ -575,7 +575,7 @@ index e7dfd8a75..5d461d854 100644
  pub fn get_reg(name: &str) -> String {
      let (subkey, _, _, _) = get_install_info();
      get_reg_of(&subkey, name)
-@@ -2219,7 +2387,7 @@ pub fn bootstrap() -> bool {
+@@ -2254,7 +2422,7 @@ pub fn bootstrap() -> bool {
      }
      #[cfg(not(debug_assertions))]
      {
@@ -584,7 +584,7 @@ index e7dfd8a75..5d461d854 100644
          // Only call set_safe_load_dll() on Windows 10 or greater
          if is_win_10_or_greater() {
              set_safe_load_dll()
-@@ -3419,15 +3587,19 @@ fn get_install_service_commands(path: &str, exe: &str) -> ResultType<InstallComm
+@@ -3454,15 +3622,19 @@ fn get_install_service_commands(path: &str, exe: &str) -> ResultType<InstallComm
      if let Some(icon) = shortcut_icon_location.as_deref() {
          validate_install_value(icon)?;
      }
@@ -606,7 +606,7 @@ index e7dfd8a75..5d461d854 100644
  {import_config}
  {create_service}
      ",
-@@ -3974,6 +4146,33 @@ pub fn handle_custom_client_staging_dir_before_update(
+@@ -4013,6 +4185,33 @@ pub fn handle_custom_client_staging_dir_before_update(
      Ok(())
  }
  
@@ -640,7 +640,7 @@ index e7dfd8a75..5d461d854 100644
  // Don't launch tray app when running with `\qn`.
  // 1. Because `/qn` requires administrator permission and the tray app should be launched with user permission.
  //   Or launching the main window from the tray app will cause the main window to be launched with administrator permission.
-@@ -3984,8 +4183,12 @@ pub fn handle_custom_client_staging_dir_before_update(
+@@ -4023,8 +4222,12 @@ pub fn handle_custom_client_staging_dir_before_update(
  //    3. Restore the tray app sessions.
  //    `1` and `3` must be done in custom actions.
  //    We need also to handle the command line parsing to find the tray processes.
@@ -655,7 +655,7 @@ index e7dfd8a75..5d461d854 100644
  }
  
  fn native_after_install_commands(
-@@ -4133,10 +4336,9 @@ pub fn try_remove_temp_update_files() {
+@@ -4172,10 +4375,9 @@ pub fn try_remove_temp_update_files() {
          if let Ok(entry) = entry {
              let path = entry.path();
              if let Some(file_name) = path.file_name().and_then(|n| n.to_str()) {
@@ -669,7 +669,7 @@ index e7dfd8a75..5d461d854 100644
                  {
                      // Skip files modified within the last hour to avoid deleting files being downloaded
                      if let Ok(metadata) = std::fs::metadata(&path) {
-@@ -4331,6 +4533,14 @@ pub fn is_x64() -> bool {
+@@ -4393,6 +4595,14 @@ pub fn is_x64() -> bool {
      unsafe { sys_info.u.s().wProcessorArchitecture == PROCESSOR_ARCHITECTURE_AMD64 }
  }
  
@@ -684,7 +684,7 @@ index e7dfd8a75..5d461d854 100644
  pub fn try_kill_mydesk_main_window_process() -> ResultType<()> {
      // Kill mydesk.exe without extra arg, should only be called by --server
      // We can find the exact process which occupies the ipc, see more from https://github.com/winsiderss/systeminformer
-@@ -4893,6 +5103,110 @@ pub(super) fn get_pids_with_first_arg_by_wmic<S1: AsRef<str>, S2: AsRef<str>>(
+@@ -5010,6 +5220,110 @@ pub(super) fn get_pids_with_first_arg_by_wmic<S1: AsRef<str>, S2: AsRef<str>>(
  mod tests {
      use super::*;
  

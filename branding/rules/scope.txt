@@ -270,3 +270,4 @@ src/virtual_display_manager.rs
 src/whiteboard/linux.rs
 src/whiteboard/macos.rs
 src/whiteboard/windows.rs
+docs/README-BN.md

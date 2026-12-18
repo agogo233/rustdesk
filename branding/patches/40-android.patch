@@ -167,7 +167,7 @@ index 908428ff0..772e3c5cc 100644
  import android.annotation.SuppressLint
  import android.app.PendingIntent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
-index f85f5436b..3bf3a02e8 100644
+index 9d81d0a0f..7ac21ece8 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 @@ -1,4 +1,4 @@
@@ -186,7 +186,7 @@ index f85f5436b..3bf3a02e8 100644
              textToCommit = keyEvent.getSeq()
          } else if (keyboardMode == KeyboardMode.Legacy) {
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
-index 06ecd1d50..4ab736c89 100644
+index 8946e8ca8..975032cef 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
 @@ -1,4 +1,4 @@
@@ -206,7 +206,7 @@ index 7ee8be2af..b6d75005f 100644
  import android.app.Application
  import android.util.Log
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
-index 222ee63c0..66765949c 100644
+index 3979e1fd1..736a34604 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
 @@ -1,4 +1,4 @@
@@ -218,7 +218,7 @@ index 222ee63c0..66765949c 100644
 @@ -646,7 +646,7 @@ class MainService : Service() {
              virtualDisplay?.release()
          }
-         // suface needs to be release after `imageReader.close()` to imageReader access released surface
+         // surface needs to be release after `imageReader.close()` to imageReader access released surface
 -        // https://github.com/mydesk/mydesk/issues/4118#issuecomment-1515666629
 +        // https://github.com/rustdesk/rustdesk/issues/4118#issuecomment-1515666629
          imageReader?.close()
@@ -227,7 +227,7 @@ index 222ee63c0..66765949c 100644
 @@ -659,7 +659,7 @@ class MainService : Service() {
          }
          videoEncoder = null
-         // suface needs to be release after `imageReader.close()` to imageReader access released surface
+         // surface needs to be release after `imageReader.close()` to imageReader access released surface
 -        // https://github.com/mydesk/mydesk/issues/4118#issuecomment-1515666629
 +        // https://github.com/rustdesk/rustdesk/issues/4118#issuecomment-1515666629
          surface?.release()

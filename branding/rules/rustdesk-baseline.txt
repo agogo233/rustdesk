@@ -1415,3 +1415,42 @@ src/updater.rs	            "https://github.com/rustdesk/rustdesk/releases/downlo
 src/updater.rs	            "https://github.com/rustdesk/rustdesk/releases/download/1/rustdesk.exe#download",
 src/virtual_display_manager.rs	//  https://github.com/rustdesk-org/RustDeskIddDriver/blob/b370aad3f50028b039aad211df60c8051c4a64d6/RustDeskIddDriver/RustDeskIddDriver.inf#LL73C1-L73C40
 src/virtual_display_manager.rs	pub const MYDESK_IDD_DEVICE_STRING: &'static str = "RustDeskIddDriver Device\0";
+docs/README-BN.md	  <img src="../res/logo-header.svg" alt="RustDesk — আপনার রিমোট ডেস্কটপ"><br>
+docs/README-BN.md	  <b>এই README, <a href="https://github.com/rustdesk/rustdesk/tree/master/src/lang">RustDesk-এর ইউজার ইন্টারফেস</a> এবং <a href="https://github.com/rustdesk/doc.rustdesk.com">ডকুমেন্টেশন</a> আপনার মাতৃভাষায় অনুবাদ করতে আমাদের সাহায্য করুন।</b>
+docs/README-BN.md	> RustDesk-এর ডেভেলপাররা এই সফটওয়্যারের কোনো অনৈতিক বা বেআইনি ব্যবহার অনুমোদন বা সমর্থন করেন না। অনুমতি ছাড়া অন্যের কম্পিউটারে প্রবেশ, নিয়ন্ত্রণ গ্রহণ কিংবা ব্যক্তিগত গোপনীয়তা লঙ্ঘন করা আমাদের নির্দেশিকার সম্পূর্ণ পরিপন্থী। এই অ্যাপ্লিকেশনের কোনো অপব্যবহারের জন্য এর নির্মাতারা দায়ী নন।
+docs/README-BN.md	[![RustDesk Server Pro](https://img.shields.io/badge/RustDesk%20Server%20Pro-Advanced%20Features-blue)](https://rustdesk.com/pricing.html)
+docs/README-BN.md	RustDesk হলো Rust প্রোগ্রামিং ভাষায় তৈরি একটি রিমোট ডেস্কটপ সফটওয়্যার। কোনো অতিরিক্ত কনফিগারেশন ছাড়াই এটি সরাসরি ব্যবহার করা যায়। আপনার তথ্যের সম্পূর্ণ নিয়ন্ত্রণ আপনার নিজের হাতেই থাকে, যা আপনাকে তথ্যের নিরাপত্তা বজায় রাখতে সাহায্য করে।
+docs/README-BN.md	![RustDesk-এর ইউজার ইন্টারফেস](https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png)
+docs/README-BN.md	RustDesk-এ সবার অংশগ্রহণ একান্ত কাম্য। কীভাবে অংশগ্রহণ করবেন, তা জানতে [CONTRIBUTING.md](CONTRIBUTING.md) দেখুন।
+docs/README-BN.md	    height="80">](https://flathub.org/apps/com.rustdesk.RustDesk)
+docs/README-BN.md	কমান্ডগুলো অবশ্যই RustDesk রিপোজিটরির মূল ডিরেক্টরি থেকে চালাতে হবে। অন্যথায় অ্যাপ্লিকেশনটি প্রয়োজনীয় রিসোর্স খুঁজে নাও পেতে পারে।
+docs/README-BN.md	আমাদের সঙ্গে যোগাযোগ করুন: [Discord](https://discord.gg/nDceKgxnkV) | [Twitter](https://twitter.com/rustdesk) | [Reddit](https://www.reddit.com/r/rustdesk) | [YouTube](https://www.youtube.com/@rustdesk)
+docs/README-BN.md	আপনি আমাদের Rendezvous ও Relay সার্ভার ব্যবহার করতে পারেন, [নিজের সার্ভার স্থাপন করতে পারেন](https://rustdesk.com/server) অথবা [নিজেই Rendezvous ও Relay সার্ভার তৈরি করতে পারেন](https://github.com/rustdesk/rustdesk-server-demo)।
+docs/README-BN.md	[**সচরাচর জিজ্ঞাসিত প্রশ্ন (FAQ)**](https://github.com/rustdesk/rustdesk/wiki/FAQ)
+docs/README-BN.md	[**বাইনারি ডাউনলোড (Binary Download)**](https://github.com/rustdesk/rustdesk/releases)
+docs/README-BN.md	[**নাইটলি বিল্ড (Nightly Build)**](https://github.com/rustdesk/rustdesk/releases/tag/nightly)
+docs/README-BN.md	Flutter সংস্করণ বিল্ড করার জন্য আমাদের [CI ওয়ার্কফ্লো](https://github.com/rustdesk/rustdesk/blob/master/.github/workflows/flutter-build.yml) দেখুন।
+docs/README-BN.md	## [বিল্ড](https://rustdesk.com/docs/en/dev/build/)
+docs/README-BN.md	- **[libs/hbb_common](https://github.com/rustdesk/hbb_common)**: কনফিগারেশন, TCP/UDP র‍্যাপার এবং সার্ভারের সঙ্গে যৌথভাবে ব্যবহৃত অন্যান্য ইউটিলিটি ফাংশন।
+docs/README-BN.md	- **[libs/base](https://github.com/rustdesk/rustdesk/tree/master/libs/base)**: Protocol Buffers (Protobuf), ফাইল স্থানান্তরের জন্য ফাইল সিস্টেম ফাংশন, কিবোর্ড এবং প্ল্যাটফর্ম-সংক্রান্ত কোড, যা শুধু এই অ্যাপ্লিকেশনে ব্যবহৃত হয়।
+docs/README-BN.md	- **[libs/scrap](https://github.com/rustdesk/rustdesk/tree/master/libs/scrap)**: স্ক্রিন ক্যাপচার এবং ভিডিও কোডেক।
+docs/README-BN.md	- **[libs/enigo](https://github.com/rustdesk/rustdesk/tree/master/libs/enigo)**: অপারেটিং সিস্টেম অনুযায়ী কিবোর্ড ও মাউস নিয়ন্ত্রণ।
+docs/README-BN.md	- **[libs/clipboard](https://github.com/rustdesk/rustdesk/tree/master/libs/clipboard)**: Windows, Linux এবং macOS-এ ফাইল কপি ও পেস্ট করার ব্যবস্থা।
+docs/README-BN.md	- **[src/ui](https://github.com/rustdesk/rustdesk/tree/master/src/ui)**: পুরোনো Sciter ইউজার ইন্টারফেস, যার ব্যবহার বর্তমানে নিরুৎসাহিত করা হয়।
+docs/README-BN.md	- **[src/server](https://github.com/rustdesk/rustdesk/tree/master/src/server)**: অডিও, ক্লিপবোর্ড, ইনপুট, ভিডিও পরিষেবা এবং নেটওয়ার্ক সংযোগ।
+docs/README-BN.md	- **[src/client.rs](https://github.com/rustdesk/rustdesk/tree/master/src/client.rs)**: পিয়ার সংযোগ স্থাপন শুরু করে।
+docs/README-BN.md	- **[src/rendezvous_mediator.rs](https://github.com/rustdesk/rustdesk/tree/master/src/rendezvous_mediator.rs)**: [rustdesk-server](https://github.com/rustdesk/rustdesk-server)-এর সঙ্গে যোগাযোগ করে এবং সরাসরি TCP Hole Punching অথবা Relay সংযোগের জন্য অপেক্ষা করে।
+docs/README-BN.md	- **[src/platform](https://github.com/rustdesk/rustdesk/tree/master/src/platform)**: বিভিন্ন প্ল্যাটফর্মের জন্য নির্দিষ্ট কোড।
+docs/README-BN.md	- **[flutter](https://github.com/rustdesk/rustdesk/tree/master/flutter)**: ডেস্কটপ ও মোবাইল অ্যাপ্লিকেশনের Flutter কোড।
+docs/README-BN.md	![সংযোগ ব্যবস্থাপক (Connection Manager)](https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651)
+docs/README-BN.md	![Windows কম্পিউটারের সঙ্গে সংযুক্ত অবস্থায়](https://github.com/rustdesk/rustdesk/assets/28412477/9baa91e9-3362-4d06-aa1a-7518edcbd7ea)
+docs/README-BN.md	![ফাইল স্থানান্তর (File Transfer)](https://github.com/rustdesk/rustdesk/assets/28412477/39511ad3-aa9a-4f8c-8947-1cce286a46ad)
+docs/README-BN.md	![TCP টানেলিং (TCP Tunneling)](https://github.com/rustdesk/rustdesk/assets/28412477/78e8708f-e87e-4570-8373-1360033ea6c5)
+docs/README-BN.md	git clone --recurse-submodules https://github.com/rustdesk/rustdesk
+docs/README-BN.md	cd rustdesk
+docs/README-BN.md	git clone https://github.com/rustdesk/rustdesk
+docs/README-BN.md	cd rustdesk
+docs/README-BN.md	docker build -t "rustdesk-builder" .
+docs/README-BN.md	docker run --rm -it -v $PWD:/home/user/rustdesk -v rustdesk-git-cache:/home/user/.cargo/git -v rustdesk-registry-cache:/home/user/.cargo/registry -e PUID="$(id -u)" -e PGID="$(id -g)" rustdesk-builder
+docs/README-BN.md	target/debug/rustdesk
+docs/README-BN.md	target/release/rustdesk

@@ -1,8 +1,8 @@
 diff --git a/build.py b/build.py
-index f70e1ad67..011bed494 100755
+index f816a0a1e..618e26aa4 100755
 --- a/build.py
 +++ b/build.py
-@@ -936,9 +936,7 @@ def build_flutter_dmg(version, features):
+@@ -835,9 +835,7 @@ def build_flutter_dmg(version, features):
          # set minimum osx build target, now is 10.14, which is the same as the flutter xcode project
          system2(
              f'MACOSX_DEPLOYMENT_TARGET=10.14 cargo build --locked --features {features} --release')
@@ -13,7 +13,7 @@ index f70e1ad67..011bed494 100755
      os.chdir('flutter')
      # cargo builds a single-arch dylib for the host; restrict Xcode to the same arch
      # so the universal-by-default ARCHS_STANDARD doesn't try to link a missing slice.
-@@ -1045,18 +1043,9 @@ def main():
+@@ -947,18 +945,9 @@ def main():
              return
          system2('cargo build --locked --release --features ' + features)
          # system2('upx.exe target/release/mydesk.exe')
@@ -148,7 +148,7 @@ index 9a6dba41c..64efaf5b9 100644
  // The copyright displayed in application information
  PRODUCT_COPYRIGHT = Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved.
 diff --git a/flutter/macos/Runner/Info.plist b/flutter/macos/Runner/Info.plist
-index eb162949b..bd17a4c2e 100644
+index 76dca3080..e986881fe 100644
 --- a/flutter/macos/Runner/Info.plist
 +++ b/flutter/macos/Runner/Info.plist
 @@ -26,7 +26,7 @@
@@ -161,7 +161,7 @@ index eb162949b..bd17a4c2e 100644
  			<array>
  				<string>mydesk</string>
 diff --git a/libs/portable/Cargo.toml b/libs/portable/Cargo.toml
-index e77fcb2e5..618645e3f 100644
+index 05c27bf9e..20026bd14 100644
 --- a/libs/portable/Cargo.toml
 +++ b/libs/portable/Cargo.toml
 @@ -20,14 +20,13 @@ windows = { version = "0.61", features = [

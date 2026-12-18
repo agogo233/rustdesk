@@ -1,5 +1,5 @@
 diff --git a/src/lang/ar.rs b/src/lang/ar.rs
-index 58b582607..7a7c45556 100644
+index 4cad6c4fd..bc33892fe 100644
 --- a/src/lang/ar.rs
 +++ b/src/lang/ar.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -1673,7 +1673,7 @@ index 58b582607..7a7c45556 100644
          ("api_server_connection_tip", "يستخدم خادمك المخصص HTTP غير المشفر. تواصل مع المسؤول لتفعيل HTTPS."),
          ("api_server_empty_tip", "عندما يكون «خادم API» فارغًا، يستخدم خادمك المخصص HTTP افتراضيًا. تواصل مع المسؤول لتفعيل HTTPS."),
          ("RustDesk storage", "تخزين MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "المجلد المحدد ليس فارغًا. قد يؤدي التثبيت إلى حذف البيانات الموجودة. يُنصح باختيار مجلد آخر."),
          ("Request approval", "طلب الموافقة"),
          ("Forever", "إلى الأبد"),
@@ -1690,11 +1690,13 @@ index 58b582607..7a7c45556 100644
          ("Keyboard mode", "وضع لوحة المفاتيح"),
          ("Enable Unicode input", "تفعيل إدخال Unicode"),
          ("unicode-input-tip", "التقاط نص Unicode الذي ترسله أدوات مثل KeePassXC Auto-Type. يتطلب استخدام مصدر الإدخال 1."),
++
+         ("Remote terminal access requires an active desktop session", "يتطلب الوصول إلى الطرفية عن بُعد جلسة سطح مكتب نشطة"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/az.rs b/src/lang/az.rs
-index 30ce96d9c..b216dc283 100644
+index 3bb98854a..471eec085 100644
 --- a/src/lang/az.rs
 +++ b/src/lang/az.rs
 @@ -2,816 +2,1626 @@ lazy_static::lazy_static! {
@@ -3382,7 +3384,7 @@ index 30ce96d9c..b216dc283 100644
          ("Keyboard mode", "Klaviatura rejimi"),
          ("Enable Unicode input", "Unicode girişini aktivləşdir"),
 diff --git a/src/lang/be.rs b/src/lang/be.rs
-index 33ded8dd1..23f3289ea 100644
+index 25968afea..24f65e094 100644
 --- a/src/lang/be.rs
 +++ b/src/lang/be.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -5056,7 +5058,7 @@ index 33ded8dd1..23f3289ea 100644
          ("api_server_connection_tip", "Ваш уласны сервер выкарыстоўвае незашыфраваны HTTP. Звярніцеся да адміністратара, каб уключыць HTTPS."),
          ("api_server_empty_tip", "Калі поле «Сервер API» пустое, ваш уласны сервер па змаўчанні выкарыстоўвае HTTP. Звярніцеся да адміністратара, каб уключыць HTTPS."),
          ("RustDesk storage", "Сховішча MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Выбраная папка не пустая. Усталёўванне можа выдаліць наяўныя даныя. Лепш выберыце іншую папку."),
          ("Request approval", "Запытаць дазвол"),
          ("Forever", "Назаўсёды"),
@@ -5073,11 +5075,13 @@ index 33ded8dd1..23f3289ea 100644
          ("Keyboard mode", "Рэжым клавіятуры"),
          ("Enable Unicode input", "Уключыць увод Unicode"),
          ("unicode-input-tip", "Захопліваць тэкст Unicode, які дасылаюць інструменты накшталт KeePassXC Auto-Type. Патрабуецца крыніца ўводу 1."),
++
+         ("Remote terminal access requires an active desktop session", "Для аддаленага доступу да тэрмінала патрэбны актыўны сеанс працоўнага стала"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/bg.rs b/src/lang/bg.rs
-index 025a847d9..97a76f20f 100644
+index 72a55a607..c58db9cc2 100644
 --- a/src/lang/bg.rs
 +++ b/src/lang/bg.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -6751,7 +6755,7 @@ index 025a847d9..97a76f20f 100644
          ("api_server_connection_tip", "Вашият собствен сървър използва некриптиран HTTP. Свържете се с администратора си, за да включи HTTPS."),
          ("api_server_empty_tip", "Когато полето „API сървър“ е празно, вашият собствен сървър по подразбиране използва HTTP. Свържете се с администратора си, за да включи HTTPS."),
          ("RustDesk storage", "Хранилище на MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Избраната папка не е празна. Инсталацията може да изтрие съществуващите данни. Препоръчително е да изберете друга папка."),
          ("Request approval", "Поискай одобрение"),
          ("Forever", "Завинаги"),
@@ -6768,11 +6772,13 @@ index 025a847d9..97a76f20f 100644
          ("Keyboard mode", "Режим на клавиатурата"),
          ("Enable Unicode input", "Разрешаване на въвеждане на Unicode"),
          ("unicode-input-tip", "Прихващане на Unicode текст, изпратен от инструменти като KeePassXC Auto-Type. Изисква източник на въвеждане 1."),
++
+         ("Remote terminal access requires an active desktop session", "За отдалечен достъп до терминала е необходима активна сесия на работния плот"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ca.rs b/src/lang/ca.rs
-index 8beedbb37..5712321dd 100644
+index d1c35f01d..08ab54c1a 100644
 --- a/src/lang/ca.rs
 +++ b/src/lang/ca.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -8463,7 +8469,7 @@ index 8beedbb37..5712321dd 100644
          ("Keyboard mode", "Mode de teclat"),
          ("Enable Unicode input", "Habilita l'entrada Unicode"),
 diff --git a/src/lang/cn.rs b/src/lang/cn.rs
-index e5d0a6c28..cc0d64929 100644
+index d136db373..34e2dc70f 100644
 --- a/src/lang/cn.rs
 +++ b/src/lang/cn.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -10102,7 +10108,7 @@ index e5d0a6c28..cc0d64929 100644
          ("api_server_connection_tip", "自定义服务器正在使用未加密的 HTTP。请联系管理员启用 HTTPS。"),
          ("api_server_empty_tip", "API 服务器留空时，自定义服务器默认使用 HTTP。请联系管理员启用 HTTPS。"),
          ("RustDesk storage", "MyDesk 存储空间"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "所选文件夹不为空。安装可能删除现有数据。建议选择其他文件夹。"),
          ("Request approval", "请求批准"),
          ("Forever", "永久"),
@@ -10119,11 +10125,13 @@ index e5d0a6c28..cc0d64929 100644
          ("Keyboard mode", "键盘模式"),
          ("Enable Unicode input", "启用 Unicode 输入"),
          ("unicode-input-tip", "捕获 KeePassXC 自动输入等工具发送的 Unicode 文本。需要使用输入源 1。"),
++
+         ("Remote terminal access requires an active desktop session", "访问远程终端需要一个活动的桌面会话"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/cs.rs b/src/lang/cs.rs
-index 9e920a3c1..ce721c33d 100644
+index 06695522f..899e566c1 100644
 --- a/src/lang/cs.rs
 +++ b/src/lang/cs.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -11797,7 +11805,7 @@ index 9e920a3c1..ce721c33d 100644
          ("api_server_connection_tip", "Váš vlastní server používá nešifrovaný HTTP. Pro povolení HTTPS kontaktujte svého správce."),
          ("api_server_empty_tip", "Pokud je API Server prázdný, váš vlastní server ve výchozím nastavení používá HTTP. Pro povolení HTTPS kontaktujte svého správce."),
          ("RustDesk storage", "Úložiště MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Vybraná složka není prázdná. Instalace může odstranit existující data. Zvažte výběr jiné složky."),
          ("Request approval", "Požádat o schválení"),
          ("Forever", "Navždy"),
@@ -11814,11 +11822,13 @@ index 9e920a3c1..ce721c33d 100644
          ("Keyboard mode", "Režim klávesnice"),
          ("Enable Unicode input", "Povolit vstup Unicode"),
          ("unicode-input-tip", "Zachytávat text Unicode odesílaný nástroji, jako je KeePassXC Auto-Type. Vyžaduje zdroj vstupu 1."),
++
+         ("Remote terminal access requires an active desktop session", "Pro vzdálený přístup k terminálu je potřeba aktivní relace pracovní plochy"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/da.rs b/src/lang/da.rs
-index 9906ae14b..943eeed7c 100644
+index 16a98173b..d0f06a8ad 100644
 --- a/src/lang/da.rs
 +++ b/src/lang/da.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -13510,7 +13520,7 @@ index 9906ae14b..943eeed7c 100644
          ("api_server_connection_tip", "Din brugerdefinerede server bruger ukrypteret HTTP. Kontakt din administrator for at aktivere HTTPS."),
          ("api_server_empty_tip", "Når API Server er tom, bruger din brugerdefinerede server HTTP som standard. Kontakt din administrator for at aktivere HTTPS."),
          ("RustDesk storage", "MyDesk-lager"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valgte mappe er ikke tom. Installationen kan slette eksisterende data. Overvej at vælge en anden mappe."),
          ("Request approval", "Anmod om godkendelse"),
          ("Forever", "For evigt"),
@@ -13527,11 +13537,13 @@ index 9906ae14b..943eeed7c 100644
          ("Keyboard mode", "Tastaturtilstand"),
          ("Enable Unicode input", "Aktivér Unicode-input"),
          ("unicode-input-tip", "Opfang Unicode-tekst sendt af værktøjer som KeePassXC Auto-Type. Kræver inputkilde 1."),
++
+         ("Remote terminal access requires an active desktop session", "Fjernadgang til terminalen kræver en aktiv skrivebordssession"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/de.rs b/src/lang/de.rs
-index 246f51e89..296007040 100644
+index 0f9637746..d663e4ece 100644
 --- a/src/lang/de.rs
 +++ b/src/lang/de.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -15205,7 +15217,7 @@ index 246f51e89..296007040 100644
          ("api_server_connection_tip", "Ihr benutzerdefinierter Server verwendet unverschlüsseltes HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
          ("api_server_empty_tip", "Wenn der API-Server leer ist, verwendet Ihr benutzerdefinierter Server standardmäßig HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
          ("RustDesk storage", "MyDesk-Speicher"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Der ausgewählte Ordner ist nicht leer. Bei der Installation können vorhandene Daten gelöscht werden. Erwägen Sie, einen anderen Ordner auszuwählen."),
          ("Request approval", "Genehmigung anfordern"),
          ("Forever", "Für immer"),
@@ -15222,11 +15234,13 @@ index 246f51e89..296007040 100644
          ("Keyboard mode", "Tastaturmodus"),
          ("Enable Unicode input", "Unicode-Eingabe aktivieren"),
          ("unicode-input-tip", "Unicode-Text erfassen, der von Werkzeugen wie KeePassXC Auto-Type gesendet wird. Erfordert Eingabequelle 1."),
++
+         ("Remote terminal access requires an active desktop session", "Der Fernzugriff auf das Terminal erfordert eine aktive Desktop-Sitzung"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/el.rs b/src/lang/el.rs
-index 6337ca2d4..469a1f85b 100644
+index bc962c7f9..78ebbe304 100644
 --- a/src/lang/el.rs
 +++ b/src/lang/el.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -16900,7 +16914,7 @@ index 6337ca2d4..469a1f85b 100644
          ("api_server_connection_tip", "Ο προσαρμοσμένος διακομιστής σας χρησιμοποιεί μη κρυπτογραφημένο HTTP. Επικοινωνήστε με τον διαχειριστή σας για να ενεργοποιήσει το HTTPS."),
          ("api_server_empty_tip", "Όταν το πεδίο «Διακομιστής API» είναι κενό, ο προσαρμοσμένος διακομιστής σας χρησιμοποιεί από προεπιλογή HTTP. Επικοινωνήστε με τον διαχειριστή σας για να ενεργοποιήσει το HTTPS."),
          ("RustDesk storage", "Χώρος αποθήκευσης MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Ο επιλεγμένος φάκελος δεν είναι κενός. Η εγκατάσταση ενδέχεται να διαγράψει υπάρχοντα δεδομένα. Εξετάστε το ενδεχόμενο να επιλέξετε διαφορετικό φάκελο."),
          ("Request approval", "Αίτημα έγκρισης"),
          ("Forever", "Για πάντα"),
@@ -16917,6 +16931,8 @@ index 6337ca2d4..469a1f85b 100644
          ("Keyboard mode", "Λειτουργία πληκτρολογίου"),
          ("Enable Unicode input", "Ενεργοποίηση εισαγωγής Unicode"),
          ("unicode-input-tip", "Λήψη κειμένου Unicode που αποστέλλεται από εργαλεία όπως το KeePassXC Auto-Type. Απαιτείται η πηγή εισόδου 1."),
++
+         ("Remote terminal access requires an active desktop session", "Η απομακρυσμένη πρόσβαση στο τερματικό απαιτεί ενεργή συνεδρία επιφάνειας εργασίας"),
      ].iter().cloned().collect();
  }
 +
@@ -16986,7 +17002,7 @@ index d28ee4cc2..33cf366e7 100644
  }
 +
 diff --git a/src/lang/eo.rs b/src/lang/eo.rs
-index e9c7ce456..869d20070 100644
+index 8e9e58fcd..5c129149b 100644
 --- a/src/lang/eo.rs
 +++ b/src/lang/eo.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -18660,7 +18676,7 @@ index e9c7ce456..869d20070 100644
          ("api_server_connection_tip", "Via propra servilo uzas neĉifritan HTTP. Kontaktu vian administranton por ebligi HTTPS."),
          ("api_server_empty_tip", "Kiam \"Servilo de API\" estas malplena, via propra servilo implicite uzas HTTP. Kontaktu vian administranton por ebligi HTTPS."),
          ("RustDesk storage", "Konservejo de MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "La elektita dosierujo ne estas malplena. La instalado povas forigi ekzistantajn datumojn. Konsideru elekti alian dosierujon."),
          ("Request approval", "Peti aprobon"),
          ("Forever", "Por ĉiam"),
@@ -18677,14 +18693,16 @@ index e9c7ce456..869d20070 100644
          ("Keyboard mode", "Klavara reĝimo"),
          ("Enable Unicode input", "Ebligi Unicode-enigon"),
          ("unicode-input-tip", "Kapti Unicode-tekston senditan de iloj kiel KeePassXC Auto-Type. Postulas enigfonton 1."),
++
+         ("Remote terminal access requires an active desktop session", "Fora aliro al la terminalo postulas aktivan labortablan seancon"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/es.rs b/src/lang/es.rs
-index ec9ab9844..118a85f27 100644
+index 59a198dcd..b652064a0 100644
 --- a/src/lang/es.rs
 +++ b/src/lang/es.rs
-@@ -2,836 +2,1677 @@ lazy_static::lazy_static! {
+@@ -2,837 +2,1678 @@ lazy_static::lazy_static! {
  pub static ref T: std::collections::HashMap<&'static str, &'static str> =
      [
          ("Status", "Estado"),
@@ -20397,12 +20415,13 @@ index ec9ab9844..118a85f27 100644
          ("Enable Unicode input", "Habilitar la entrada Unicode"),
 +
          ("unicode-input-tip", "Captura texto Unicode enviado por herramientas como KeePassXC Auto-Type. Requiere la fuente de entrada 1."),
+         ("Remote terminal access requires an active desktop session", "Para acceder al terminal de forma remota se necesita una sesión de escritorio activa"),
 +
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/et.rs b/src/lang/et.rs
-index 872a2dcbe..ca1a9afc3 100644
+index 410261165..2ca95a2b2 100644
 --- a/src/lang/et.rs
 +++ b/src/lang/et.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -22076,7 +22095,7 @@ index 872a2dcbe..ca1a9afc3 100644
          ("api_server_connection_tip", "Sinu kohandatud server kasutab krüpteerimata HTTP-d. HTTPS-i lubamiseks võta ühendust administraatoriga."),
          ("api_server_empty_tip", "Kui väli „Rakendusliidese server“ on tühi, kasutab sinu kohandatud server vaikimisi HTTP-d. HTTPS-i lubamiseks võta ühendust administraatoriga."),
          ("RustDesk storage", "MyDeski salvestusruum"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Valitud kaust ei ole tühi. Paigaldamine võib olemasolevad andmed kustutada. Kaalu teise kausta valimist."),
          ("Request approval", "Küsi heakskiitu"),
          ("Forever", "Igavesti"),
@@ -22093,11 +22112,13 @@ index 872a2dcbe..ca1a9afc3 100644
          ("Keyboard mode", "Klaviatuurirežiim"),
          ("Enable Unicode input", "Luba Unicode'i sisestus"),
          ("unicode-input-tip", "Püüa kinni selliste tööriistade nagu KeePassXC Auto-Type saadetud Unicode'i tekst. Nõuab sisendallikat 1."),
++
+         ("Remote terminal access requires an active desktop session", "Kaugjuurdepääs terminalile nõuab aktiivset töölauaseanssi"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/eu.rs b/src/lang/eu.rs
-index 7cfa2ce40..b0e2368ab 100644
+index da8c3c107..2e12fa573 100644
 --- a/src/lang/eu.rs
 +++ b/src/lang/eu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -23771,7 +23792,7 @@ index 7cfa2ce40..b0e2368ab 100644
          ("api_server_connection_tip", "Zure zerbitzari pertsonalizatuak zifratu gabeko HTTP erabiltzen du. Jarri harremanetan administratzailearekin HTTPS gaitzeko."),
          ("api_server_empty_tip", "API zerbitzaria hutsik badago, zure zerbitzari pertsonalizatuak HTTP erabiltzen du lehenespenez. Jarri harremanetan administratzailearekin HTTPS gaitzeko."),
          ("RustDesk storage", "MyDesk biltegiratzea"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Hautatutako karpeta ez dago hutsik. Instalazioak lehendik dauden datuak ezaba ditzake. Beste karpeta bat aukeratzea gomendatzen da."),
          ("Request approval", "Eskatu onespena"),
          ("Forever", "Betiko"),
@@ -23788,11 +23809,13 @@ index 7cfa2ce40..b0e2368ab 100644
          ("Keyboard mode", "Teklatuaren modua"),
          ("Enable Unicode input", "Gaitu Unicode sarrera"),
          ("unicode-input-tip", "Atzeman KeePassXC Auto-Type bezalako tresnek bidalitako Unicode testua. 1. sarrera-iturria behar du."),
++
+         ("Remote terminal access requires an active desktop session", "Terminalera urrunetik sartzeko, mahaigaineko saio aktibo bat behar da"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/fa.rs b/src/lang/fa.rs
-index 16fd036ba..f8d60c400 100644
+index c722033eb..124acbd36 100644
 --- a/src/lang/fa.rs
 +++ b/src/lang/fa.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -25456,7 +25479,7 @@ index 16fd036ba..f8d60c400 100644
          ("api_server_connection_tip", "سرور سفارشی شما از HTTP رمزنگاری‌نشده استفاده می‌کند. برای فعال‌سازی HTTPS با مدیر سیستم خود تماس بگیرید."),
          ("api_server_empty_tip", "وقتی «سرور API» خالی باشد، سرور سفارشی شما به‌طور پیش‌فرض از HTTP استفاده می‌کند. برای فعال‌سازی HTTPS با مدیر سیستم خود تماس بگیرید."),
          ("RustDesk storage", "حافظه MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "پوشه انتخاب‌شده خالی نیست. نصب ممکن است داده‌های موجود را حذف کند. بهتر است پوشه دیگری انتخاب کنید."),
          ("Request approval", "درخواست تأیید"),
          ("Forever", "برای همیشه"),
@@ -25473,11 +25496,13 @@ index 16fd036ba..f8d60c400 100644
          ("Keyboard mode", "حالت صفحه کلید"),
          ("Enable Unicode input", "فعال‌سازی ورودی Unicode"),
          ("unicode-input-tip", "متن Unicode ارسال‌شده توسط ابزارهایی مانند KeePassXC Auto-Type را دریافت می‌کند. به منبع ورودی 1 نیاز دارد."),
++
+         ("Remote terminal access requires an active desktop session", "دسترسی از راه دور به ترمینال به یک نشست فعال دسکتاپ نیاز دارد"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/fi.rs b/src/lang/fi.rs
-index 4651b3221..9c87ee1e3 100644
+index 327870174..0938b4979 100644
 --- a/src/lang/fi.rs
 +++ b/src/lang/fi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -27168,7 +27193,7 @@ index 4651b3221..9c87ee1e3 100644
          ("Keyboard mode", "Näppäimistötila"),
          ("Enable Unicode input", "Ota Unicode-syöte käyttöön"),
 diff --git a/src/lang/fr.rs b/src/lang/fr.rs
-index b2b0a6e40..891d5ed91 100644
+index 0dd2e8ad9..14d218d0d 100644
 --- a/src/lang/fr.rs
 +++ b/src/lang/fr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -28859,7 +28884,7 @@ index b2b0a6e40..891d5ed91 100644
          ("Keyboard mode", "Mode du clavier"),
          ("Enable Unicode input", "Activer la saisie Unicode"),
 diff --git a/src/lang/ge.rs b/src/lang/ge.rs
-index 570ea09a0..877ac3543 100644
+index 575b9ee5b..5eba7a63b 100644
 --- a/src/lang/ge.rs
 +++ b/src/lang/ge.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -30533,7 +30558,7 @@ index 570ea09a0..877ac3543 100644
          ("api_server_connection_tip", "თქვენი მორგებული სერვერი იყენებს დაუშიფრავ HTTP-ს. HTTPS-ის ჩასართავად დაუკავშირდით თქვენს ადმინისტრატორს."),
          ("api_server_empty_tip", "როცა „API სერვერი“ ცარიელია, თქვენი მორგებული სერვერი ნაგულისხმევად იყენებს HTTP-ს. HTTPS-ის ჩასართავად დაუკავშირდით თქვენს ადმინისტრატორს."),
          ("RustDesk storage", "MyDesk-ის საცავი"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "არჩეული საქაღალდე ცარიელი არ არის. ინსტალაციამ შეიძლება წაშალოს არსებული მონაცემები. რეკომენდებულია სხვა საქაღალდის არჩევა."),
          ("Request approval", "დამტკიცების მოთხოვნა"),
          ("Forever", "სამუდამოდ"),
@@ -30550,11 +30575,13 @@ index 570ea09a0..877ac3543 100644
          ("Keyboard mode", "კლავიატურის რეჟიმი"),
          ("Enable Unicode input", "Unicode შეყვანის ჩართვა"),
          ("unicode-input-tip", "Unicode ტექსტის მიღება, რომელსაც აგზავნიან ისეთი ხელსაწყოები, როგორიცაა KeePassXC Auto-Type. საჭიროა შეყვანის წყარო 1."),
++
+         ("Remote terminal access requires an active desktop session", "ტერმინალზე დისტანციური წვდომისთვის საჭიროა სამუშაო მაგიდის აქტიური სესია"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/gl.rs b/src/lang/gl.rs
-index d62a6c2a4..f1e2ed0cc 100644
+index b4bab7490..fe15e802b 100644
 --- a/src/lang/gl.rs
 +++ b/src/lang/gl.rs
 @@ -2,816 +2,1626 @@ lazy_static::lazy_static! {
@@ -32234,7 +32261,7 @@ index d62a6c2a4..f1e2ed0cc 100644
          ("Keyboard mode", "Modo de teclado"),
          ("Enable Unicode input", "Activar a entrada Unicode"),
 diff --git a/src/lang/gu.rs b/src/lang/gu.rs
-index b94cb6028..1a6505708 100644
+index 5d157dc37..32e2a75ea 100644
 --- a/src/lang/gu.rs
 +++ b/src/lang/gu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -33925,7 +33952,7 @@ index b94cb6028..1a6505708 100644
          ("Keyboard mode", "કીબોર્ડ મોડ"),
          ("Enable Unicode input", "Unicode ઇનપુટ સક્ષમ કરો"),
 diff --git a/src/lang/he.rs b/src/lang/he.rs
-index 5894554a8..16cb6a9b4 100644
+index d6418c65d..63ee7212e 100644
 --- a/src/lang/he.rs
 +++ b/src/lang/he.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -35606,7 +35633,7 @@ index 5894554a8..16cb6a9b4 100644
          ("api_server_connection_tip", "השרת המותאם אישית שלך משתמש ב-HTTP לא מוצפן. פנה למנהל המערכת שלך כדי להפעיל HTTPS."),
          ("api_server_empty_tip", "כשהשדה \"שרת API\" ריק, השרת המותאם אישית שלך משתמש ב-HTTP כברירת מחדל. פנה למנהל המערכת שלך כדי להפעיל HTTPS."),
          ("RustDesk storage", "אחסון MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "התיקייה שנבחרה אינה ריקה. ההתקנה עלולה למחוק נתונים קיימים. מומלץ לבחור תיקייה אחרת."),
          ("Request approval", "בקש אישור"),
          ("Forever", "לתמיד"),
@@ -35623,11 +35650,13 @@ index 5894554a8..16cb6a9b4 100644
          ("Keyboard mode", "מצב מקלדת"),
          ("Enable Unicode input", "אפשר קלט Unicode"),
          ("unicode-input-tip", "לכידת טקסט Unicode שנשלח מכלים כגון KeePassXC Auto-Type. נדרש מקור קלט 1."),
++
+         ("Remote terminal access requires an active desktop session", "כדי לגשת למסוף מרחוק נדרשת הפעלת שולחן עבודה פעילה"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/hi.rs b/src/lang/hi.rs
-index 5de2a99c7..670cc5cd7 100644
+index 128e1d79b..a142c652e 100644
 --- a/src/lang/hi.rs
 +++ b/src/lang/hi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -37318,7 +37347,7 @@ index 5de2a99c7..670cc5cd7 100644
          ("Keyboard mode", "कीबोर्ड मोड"),
          ("Enable Unicode input", "Unicode इनपुट सक्षम करें"),
 diff --git a/src/lang/hr.rs b/src/lang/hr.rs
-index 43d6f0de7..29262ae17 100644
+index 1b13f36b7..2c6131b33 100644
 --- a/src/lang/hr.rs
 +++ b/src/lang/hr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -38992,7 +39021,7 @@ index 43d6f0de7..29262ae17 100644
          ("api_server_connection_tip", "Vaš prilagođeni poslužitelj koristi nešifrirani HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
          ("api_server_empty_tip", "Kada je API poslužitelj prazan, vaš prilagođeni poslužitelj prema zadanim postavkama koristi HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
          ("RustDesk storage", "MyDesk pohrana"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Odabrana mapa nije prazna. Instalacija može izbrisati postojeće podatke. Razmislite o odabiru druge mape."),
          ("Request approval", "Zatraži odobrenje"),
          ("Forever", "Zauvijek"),
@@ -39009,11 +39038,13 @@ index 43d6f0de7..29262ae17 100644
          ("Keyboard mode", "Način rada tipkovnice"),
          ("Enable Unicode input", "Omogući Unicode unos"),
          ("unicode-input-tip", "Hvatanje Unicode teksta koji šalju alati poput KeePassXC Auto-Type. Potreban je izvor unosa 1."),
++
+         ("Remote terminal access requires an active desktop session", "Za udaljeni pristup terminalu potrebna je aktivna sesija radne površine"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/hu.rs b/src/lang/hu.rs
-index 8698e2498..5f51c54bb 100644
+index 2bbd0481f..a49ac10bb 100644
 --- a/src/lang/hu.rs
 +++ b/src/lang/hu.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -40704,7 +40735,7 @@ index 8698e2498..5f51c54bb 100644
          ("Keyboard mode", "Billentyűzetmód"),
          ("Enable Unicode input", "Unicode-bevitel engedélyezése"),
 diff --git a/src/lang/id.rs b/src/lang/id.rs
-index 2d8eb1986..cf7585b78 100644
+index 5fcc32082..27865018e 100644
 --- a/src/lang/id.rs
 +++ b/src/lang/id.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -42395,7 +42426,7 @@ index 2d8eb1986..cf7585b78 100644
          ("api_server_connection_tip", "Server kustom Anda menggunakan HTTP tanpa enkripsi. Hubungi administrator Anda untuk mengaktifkan HTTPS."),
          ("api_server_empty_tip", "Jika Server API dikosongkan, server kustom Anda secara default menggunakan HTTP. Hubungi administrator Anda untuk mengaktifkan HTTPS."),
          ("RustDesk storage", "Penyimpanan MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Folder yang dipilih tidak kosong. Instalasi dapat menghapus data yang ada. Pertimbangkan untuk memilih folder lain."),
          ("Request approval", "Minta persetujuan"),
          ("Forever", "Selamanya"),
@@ -42412,14 +42443,16 @@ index 2d8eb1986..cf7585b78 100644
          ("Keyboard mode", "Mode papan ketik"),
          ("Enable Unicode input", "Aktifkan input Unicode"),
          ("unicode-input-tip", "Tangkap teks Unicode yang dikirim oleh alat seperti KeePassXC Auto-Type. Memerlukan sumber input 1."),
++
+         ("Remote terminal access requires an active desktop session", "Akses terminal jarak jauh memerlukan sesi desktop yang aktif"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/it.rs b/src/lang/it.rs
-index 8a62da033..befc0e050 100644
+index 5f09a0782..7a384cf52 100644
 --- a/src/lang/it.rs
 +++ b/src/lang/it.rs
-@@ -2,836 +2,1674 @@ lazy_static::lazy_static! {
+@@ -2,837 +2,1675 @@ lazy_static::lazy_static! {
  pub static ref T: std::collections::HashMap<&'static str, &'static str> =
      [
          ("Status", "Stato"),
@@ -44103,16 +44136,17 @@ index 8a62da033..befc0e050 100644
 +
          ("login-wayland-drm-tip", "Per accedere alla schermata di accesso Wayland, prova 'Cattura schermo DRM' o passa a X11."),
 +
-         ("Keyboard mode", ""),
+         ("Keyboard mode", "Modo tastiera"),
 +
-         ("Enable Unicode input", ""),
+         ("Enable Unicode input", "Abilita input Unicode"),
 +
-         ("unicode-input-tip", ""),
+         ("unicode-input-tip", "Cattura testo Unicode inviato da strumenti come KeePassXC Auto-Type. Richiede input sorgente 1."),
+         ("Remote terminal access requires an active desktop session", "L'accesso al terminale remoto richiede una sessione desktop attiva"),
 +
     ].iter().cloned().collect();
  }
 diff --git a/src/lang/ja.rs b/src/lang/ja.rs
-index 8ddbfa86c..4c3f8c4b4 100644
+index 0b3415718..af2c78e92 100644
 --- a/src/lang/ja.rs
 +++ b/src/lang/ja.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -45804,7 +45838,7 @@ index 8ddbfa86c..4c3f8c4b4 100644
          ("Keyboard mode", "キーボードモード"),
          ("Enable Unicode input", "Unicode 入力を有効にする"),
 diff --git a/src/lang/ko.rs b/src/lang/ko.rs
-index fcc853b4c..fd43ee809 100644
+index 3c872805b..653941b12 100644
 --- a/src/lang/ko.rs
 +++ b/src/lang/ko.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -47475,28 +47509,28 @@ index fcc853b4c..fd43ee809 100644
          ("api_server_connection_tip", "사용 중인 맞춤형 서버가 암호화되지 않은 HTTP를 사용합니다. HTTPS를 사용하도록 관리자에게 문의하세요."),
          ("api_server_empty_tip", "API 서버가 비어 있으면 사용자 지정 서버는 기본적으로 HTTP로 설정됩니다. HTTPS를 사용하도록 관리자에게 문의하세요."),
          ("RustDesk storage", "MyDesk 저장소"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "선택한 폴더가 비어 있지 않습니다. 설치 시 기존 데이터가 삭제될 수 있습니다. 다른 폴더를 선택하는 것이 좋습니다."),
          ("Request approval", "승인 요청"),
          ("Forever", "영구"),
 +
-         ("username-login-disabled-oidc-unavailable", "사용자 이름과 비밀번호를 통한 로그인이 비활성화되어 있으며 사용 가능한 OIDC 로그인 방법이 없습니다."),
-+
+         ("username-login-disabled-oidc-unavailable", "사용자 이름 및 비밀번호 로그인이 비활성화되었으며, OIDC 로그인 방법을 사용할 수 없습니다."),
          ("Use DRM screen capture", "DRM 화면 캡처 사용"),
 +
          ("drm-capture-tip", "MyDesk 서비스를 통해 그래픽 카드에서 직접 화면을 캡처하므로 로그인 화면을 포함해 Wayland 화면 공유 확인이 표시되지 않습니다. 모든 장치에서 작동하지 않을 수 있습니다. 연결 시 여전히 화면 공유를 요청하면 이 옵션을 끄거나 X11을 사용하세요. 이 설정을 변경하면 현재 세션의 연결이 끊어집니다."),
 +
-         ("wayland-drm-tip", "Wayland에서 무인 접근을 하려면 DRM 화면 캡처를 사용해 보고, 작동하지 않으면 X11을 사용하세요."),
-+
-         ("login-wayland-drm-tip", "Wayland 로그인 화면에 접근하려면 DRM 화면 캡처를 사용해 보거나 X11로 전환하세요."),
+         ("wayland-drm-tip", "Wayland에서 무인 액세스를 하려면 DRM 화면 캡처를 시도하거나 작동하지 않으면 X11을 사용하세요."),
+         ("login-wayland-drm-tip", "Wayland 로그인 화면에 액세스를 하려면 DRM 화면 캡처를 사용해 보거나 X11로 전환하세요."),
          ("Keyboard mode", "키보드 모드"),
-         ("Enable Unicode input", "Unicode 입력 활성화"),
+         ("Enable Unicode input", "Unicode 입력 사용함"),
          ("unicode-input-tip", "KeePassXC Auto-Type 같은 도구가 보내는 Unicode 텍스트를 캡처합니다. 입력 소스 1이 필요합니다."),
++
+         ("Remote terminal access requires an active desktop session", "터미널에 원격으로 접속하려면 활성 데스크톱 세션이 필요합니다"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/kz.rs b/src/lang/kz.rs
-index f19d942ee..ad51830cd 100644
+index e4058a485..d4191b209 100644
 --- a/src/lang/kz.rs
 +++ b/src/lang/kz.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -49170,7 +49204,7 @@ index f19d942ee..ad51830cd 100644
          ("api_server_connection_tip", "Сіздің жеке серберіңіз шифрланбаған HTTP қолданады. HTTPS қосу үшін әкімшіңізге хабарласыңыз."),
          ("api_server_empty_tip", "«API Сербері» бос болса, сіздің жеке серберіңіз әдепкі бойынша HTTP қолданады. HTTPS қосу үшін әкімшіңізге хабарласыңыз."),
          ("RustDesk storage", "MyDesk қоймасы"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Таңдалған бума бос емес. Орнату бар деректерді жоюы мүмкін. Басқа буманы таңдаған жөн."),
          ("Request approval", "Мақұлдауды сұрау"),
          ("Forever", "Мәңгі"),
@@ -49187,11 +49221,13 @@ index f19d942ee..ad51830cd 100644
          ("Keyboard mode", "Пернетақта режимі"),
          ("Enable Unicode input", "Unicode енгізуін қосу"),
          ("unicode-input-tip", "KeePassXC Auto-Type сияқты құралдар жіберген Unicode мәтінін қабылдау. Енгізу көзі 1 қажет."),
++
+         ("Remote terminal access requires an active desktop session", "Терминалға қашықтан қол жеткізу үшін белсенді жұмыс үстелі сеансы қажет"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/lt.rs b/src/lang/lt.rs
-index 03e63df5a..363418e66 100644
+index 33f1629ee..80ae58015 100644
 --- a/src/lang/lt.rs
 +++ b/src/lang/lt.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -50865,7 +50901,7 @@ index 03e63df5a..363418e66 100644
          ("api_server_connection_tip", "Jūsų pasirinktinis serveris naudoja nešifruotą HTTP. Susisiekite su administratoriumi, kad įjungtų HTTPS."),
          ("api_server_empty_tip", "Kai API serveris tuščias, jūsų pasirinktinis serveris pagal numatytuosius nustatymus naudoja HTTP. Susisiekite su administratoriumi, kad įjungtų HTTPS."),
          ("RustDesk storage", "MyDesk saugykla"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Pasirinktas aplankas nėra tuščias. Diegimas gali ištrinti esamus duomenis. Apsvarstykite galimybę pasirinkti kitą aplanką."),
          ("Request approval", "Prašyti patvirtinimo"),
          ("Forever", "Visam laikui"),
@@ -50882,11 +50918,13 @@ index 03e63df5a..363418e66 100644
          ("Keyboard mode", "Klaviatūros režimas"),
          ("Enable Unicode input", "Įgalinti Unicode įvestį"),
          ("unicode-input-tip", "Perimti Unicode tekstą, kurį siunčia tokie įrankiai kaip KeePassXC Auto-Type. Reikalingas įvesties šaltinis 1."),
++
+         ("Remote terminal access requires an active desktop session", "Nuotolinei prieigai prie terminalo reikia aktyvaus darbalaukio seanso"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/lv.rs b/src/lang/lv.rs
-index a5e89a26f..ae17ceb67 100644
+index 6de57dab3..1a66bfb99 100644
 --- a/src/lang/lv.rs
 +++ b/src/lang/lv.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -52560,7 +52598,7 @@ index a5e89a26f..ae17ceb67 100644
          ("api_server_connection_tip", "Jūsu pielāgotais serveris izmanto nešifrētu HTTP. Sazinieties ar administratoru, lai iespējotu HTTPS."),
          ("api_server_empty_tip", "Ja API serveris nav norādīts, jūsu pielāgotais serveris pēc noklusējuma izmanto HTTP. Sazinieties ar administratoru, lai iespējotu HTTPS."),
          ("RustDesk storage", "MyDesk krātuve"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Izvēlētā mape nav tukša. Instalēšana var izdzēst esošos datus. Apsveriet iespēju izvēlēties citu mapi."),
          ("Request approval", "Pieprasīt apstiprinājumu"),
          ("Forever", "Uz visiem laikiem"),
@@ -52577,11 +52615,13 @@ index a5e89a26f..ae17ceb67 100644
          ("Keyboard mode", "Tastatūras režīms"),
          ("Enable Unicode input", "Iespējot Unicode ievadi"),
          ("unicode-input-tip", "Pārtvert Unicode tekstu, ko nosūta tādi rīki kā KeePassXC Auto-Type. Nepieciešams ievades avots 1."),
++
+         ("Remote terminal access requires an active desktop session", "Lai attālināti piekļūtu terminālim, ir nepieciešama aktīva darbvirsmas sesija"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ml.rs b/src/lang/ml.rs
-index 4c7fcebed..7cfc95054 100644
+index 1f8a27fc3..32309fd6c 100644
 --- a/src/lang/ml.rs
 +++ b/src/lang/ml.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -54272,7 +54312,7 @@ index 4c7fcebed..7cfc95054 100644
          ("Keyboard mode", "കീബോർഡ് മോഡ്"),
          ("Enable Unicode input", "Unicode ഇൻപുട്ട് പ്രവർത്തനക്ഷമമാക്കുക"),
 diff --git a/src/lang/nb.rs b/src/lang/nb.rs
-index 9582e2469..7c97339c2 100644
+index 0c47134ba..fef3fc4a8 100644
 --- a/src/lang/nb.rs
 +++ b/src/lang/nb.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -55946,7 +55986,7 @@ index 9582e2469..7c97339c2 100644
          ("api_server_connection_tip", "Den egendefinerte serveren din bruker ukryptert HTTP. Kontakt administratoren din for å aktivere HTTPS."),
          ("api_server_empty_tip", "Når API Server er tom, bruker den egendefinerte serveren din HTTP som standard. Kontakt administratoren din for å aktivere HTTPS."),
          ("RustDesk storage", "MyDesk-lagring"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valgte mappen er ikke tom. Installasjonen kan slette eksisterende data. Vurder å velge en annen mappe."),
          ("Request approval", "Be om godkjenning"),
          ("Forever", "For alltid"),
@@ -55963,11 +56003,13 @@ index 9582e2469..7c97339c2 100644
          ("Keyboard mode", "Tastaturmodus"),
          ("Enable Unicode input", "Aktiver Unicode-inndata"),
          ("unicode-input-tip", "Fang opp Unicode-tekst som sendes av verktøy som KeePassXC Auto-Type. Krever inndatakilde 1."),
++
+         ("Remote terminal access requires an active desktop session", "Fjerntilgang til terminalen krever en aktiv skrivebordsøkt"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/nl.rs b/src/lang/nl.rs
-index 252f91c71..a4bdbb2b3 100644
+index 8135539ab..e28c61ef2 100644
 --- a/src/lang/nl.rs
 +++ b/src/lang/nl.rs
 @@ -2,783 +2,1567 @@ lazy_static::lazy_static! {
@@ -57785,7 +57827,7 @@ index 252f91c71..a4bdbb2b3 100644
          ("Keyboard mode", "Toetsenbordmodus"),
          ("Enable Unicode input", "Unicode-invoer inschakelen"),
 diff --git a/src/lang/pl.rs b/src/lang/pl.rs
-index f367637c3..7b251857a 100644
+index 34dbe9535..c737bceb4 100644
 --- a/src/lang/pl.rs
 +++ b/src/lang/pl.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -59456,7 +59498,7 @@ index f367637c3..7b251857a 100644
          ("api_server_connection_tip", "Twój własny serwer używa nieszyfrowanego protokołu HTTP. Skontaktuj się z administratorem, aby włączyć HTTPS."),
          ("api_server_empty_tip", "Gdy pole Serwer API jest puste, Twój własny serwer domyślnie używa HTTP. Skontaktuj się z administratorem, aby włączyć HTTPS."),
          ("RustDesk storage", "Pamięć MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Wybrany folder nie jest pusty. Instalacja może usunąć istniejące dane. Rozważ wybranie innego folderu."),
          ("Request approval", "Poproś o zatwierdzenie"),
          ("Forever", "Na zawsze"),
@@ -59473,11 +59515,13 @@ index f367637c3..7b251857a 100644
          ("Keyboard mode", "Tryb klawiatury"),
          ("Enable Unicode input", "Włącz wprowadzanie Unicode"),
          ("unicode-input-tip", "Przechwytuj tekst Unicode wysyłany przez narzędzia takie jak KeePassXC Auto-Type. Wymaga źródła wejścia 1."),
++
+         ("Remote terminal access requires an active desktop session", "Zdalny dostęp do terminala wymaga aktywnej sesji pulpitu"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/pt_BR.rs b/src/lang/pt_BR.rs
-index 3c0e76c6b..35cd30fd7 100644
+index 3b1c9e787..2185be053 100644
 --- a/src/lang/pt_BR.rs
 +++ b/src/lang/pt_BR.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -61118,7 +61162,7 @@ index 3c0e76c6b..35cd30fd7 100644
          ("api_server_connection_tip", "Seu servidor personalizado está usando HTTP sem criptografia. Entre em contato com o administrador para habilitar HTTPS."),
          ("api_server_empty_tip", "Campo Servidor de API vazio: o servidor personalizado usa HTTP por padrão. Entre em contato com o administrador para habilitar HTTPS."),
          ("RustDesk storage", "Armazenamento do MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "A pasta selecionada não está vazia. A instalação pode excluir dados existentes. Considere escolher outra pasta."),
          ("Request approval", "Solicitar aprovação"),
          ("Forever", "Permanentemente"),
@@ -61135,11 +61179,13 @@ index 3c0e76c6b..35cd30fd7 100644
          ("Keyboard mode", "Modo do teclado"),
          ("Enable Unicode input", "Habilitar entrada Unicode"),
          ("unicode-input-tip", "Captura texto Unicode enviado por ferramentas como o KeePassXC Auto-Type. Requer a fonte de entrada 1."),
++
+         ("Remote terminal access requires an active desktop session", "O acesso remoto ao terminal requer uma sessão ativa da área de trabalho"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/pt_PT.rs b/src/lang/pt_PT.rs
-index 8bdd6b47a..5a8ca2530 100644
+index 9aa8b01c5..4c242c27b 100644
 --- a/src/lang/pt_PT.rs
 +++ b/src/lang/pt_PT.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -62810,7 +62856,7 @@ index 8bdd6b47a..5a8ca2530 100644
          ("api_server_connection_tip", "O seu servidor personalizado utiliza HTTP não encriptado. Contacte o seu administrador para ativar o HTTPS."),
          ("api_server_empty_tip", "Com o servidor da API vazio, o seu servidor personalizado utiliza HTTP por predefinição. Contacte o seu administrador para ativar o HTTPS."),
          ("RustDesk storage", "Armazenamento do MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "A pasta selecionada não está vazia. A instalação pode eliminar dados existentes. Considere escolher outra pasta."),
          ("Request approval", "Solicitar aprovação"),
          ("Forever", "Para sempre"),
@@ -62827,11 +62873,13 @@ index 8bdd6b47a..5a8ca2530 100644
          ("Keyboard mode", "Modo do teclado"),
          ("Enable Unicode input", "Ativar entrada Unicode"),
          ("unicode-input-tip", "Captura texto Unicode enviado por ferramentas como o KeePassXC Auto-Type. Requer a fonte de entrada 1."),
++
+         ("Remote terminal access requires an active desktop session", "O acesso remoto ao terminal requer uma sessão ativa do ambiente de trabalho"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ro.rs b/src/lang/ro.rs
-index 0f33aec44..5d42cbed0 100644
+index 00d461abb..2d9681cad 100644
 --- a/src/lang/ro.rs
 +++ b/src/lang/ro.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -64505,7 +64553,7 @@ index 0f33aec44..5d42cbed0 100644
          ("api_server_connection_tip", "Serverul tău personalizat folosește HTTP necriptat. Contactează administratorul pentru a activa HTTPS."),
          ("api_server_empty_tip", "Dacă Server API este gol, serverul tău personalizat folosește implicit HTTP. Contactează administratorul pentru a activa HTTPS."),
          ("RustDesk storage", "Stocare MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Folderul selectat nu este gol. Instalarea poate șterge datele existente. Ia în considerare alegerea altui folder."),
          ("Request approval", "Solicită aprobarea"),
          ("Forever", "Pentru totdeauna"),
@@ -64522,11 +64570,13 @@ index 0f33aec44..5d42cbed0 100644
          ("Keyboard mode", "Mod tastatură"),
          ("Enable Unicode input", "Activează introducerea Unicode"),
          ("unicode-input-tip", "Capturează textul Unicode trimis de instrumente precum KeePassXC Auto-Type. Necesită sursa de intrare 1."),
++
+         ("Remote terminal access requires an active desktop session", "Accesul de la distanță la terminal necesită o sesiune desktop activă"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ru.rs b/src/lang/ru.rs
-index df65e5550..9b1114c66 100644
+index 6701e99f1..fe77000a5 100644
 --- a/src/lang/ru.rs
 +++ b/src/lang/ru.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -66166,7 +66216,7 @@ index df65e5550..9b1114c66 100644
          ("api_server_connection_tip", "Ваш собственный сервер использует незашифрованный HTTP. Обратитесь к администратору, чтобы включить HTTPS."),
          ("api_server_empty_tip", "Если поле «Сервер API» пустое, ваш собственный сервер по умолчанию использует HTTP. Обратитесь к администратору, чтобы включить HTTPS."),
          ("RustDesk storage", "Хранилище MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Выбранная папка не пуста. При установке существующие данные могут быть удалены. Рекомендуется выбрать другую папку."),
          ("Request approval", "Запросить одобрение"),
          ("Forever", "Навсегда"),
@@ -66183,11 +66233,13 @@ index df65e5550..9b1114c66 100644
          ("Keyboard mode", "Режим клавиатуры"),
          ("Enable Unicode input", "Включить ввод Unicode"),
          ("unicode-input-tip", "Перехватывать текст Unicode, отправляемый такими инструментами, как KeePassXC Auto-Type. Требуется источник ввода 1."),
++
+         ("Remote terminal access requires an active desktop session", "Для удалённого доступа к терминалу нужен активный сеанс рабочего стола"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sc.rs b/src/lang/sc.rs
-index 55fea7095..d4008341f 100644
+index c65f9e386..64e8a136c 100644
 --- a/src/lang/sc.rs
 +++ b/src/lang/sc.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -67877,7 +67929,7 @@ index 55fea7095..d4008341f 100644
          ("Keyboard mode", "Modalidade de tecladu"),
          ("Enable Unicode input", "Abìlita s'intrada Unicode"),
 diff --git a/src/lang/sk.rs b/src/lang/sk.rs
-index 95435dfa0..e816bb85f 100644
+index 585c7d55a..7022b3460 100644
 --- a/src/lang/sk.rs
 +++ b/src/lang/sk.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -69551,7 +69603,7 @@ index 95435dfa0..e816bb85f 100644
          ("api_server_connection_tip", "Váš vlastný server používa nešifrovaný HTTP. Ak chcete povoliť HTTPS, kontaktujte svojho správcu."),
          ("api_server_empty_tip", "Ak je API server prázdny, váš vlastný server predvolene používa HTTP. Ak chcete povoliť HTTPS, kontaktujte svojho správcu."),
          ("RustDesk storage", "Úložisko MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Vybraný priečinok nie je prázdny. Inštalácia môže odstrániť existujúce údaje. Zvážte výber iného priečinka."),
          ("Request approval", "Požiadať o schválenie"),
          ("Forever", "Navždy"),
@@ -69568,11 +69620,13 @@ index 95435dfa0..e816bb85f 100644
          ("Keyboard mode", "Režim klávesnice"),
          ("Enable Unicode input", "Povoliť vstup Unicode"),
          ("unicode-input-tip", "Zachytávať text Unicode odosielaný nástrojmi, ako je KeePassXC Auto-Type. Vyžaduje sa zdroj vstupu 1."),
++
+         ("Remote terminal access requires an active desktop session", "Vzdialený prístup k terminálu vyžaduje aktívnu reláciu pracovnej plochy"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sl.rs b/src/lang/sl.rs
-index 10edf4520..a814109b5 100644
+index b09b434f0..c08f81835 100644
 --- a/src/lang/sl.rs
 +++ b/src/lang/sl.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -71263,7 +71317,7 @@ index 10edf4520..a814109b5 100644
          ("Keyboard mode", "Način tipkovnice"),
          ("Enable Unicode input", "Omogoči vnos Unicode"),
 diff --git a/src/lang/sq.rs b/src/lang/sq.rs
-index 8976f7ee6..782d09ded 100644
+index cf1cf944a..8464df175 100644
 --- a/src/lang/sq.rs
 +++ b/src/lang/sq.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -72937,7 +72991,7 @@ index 8976f7ee6..782d09ded 100644
          ("api_server_connection_tip", "Serveri juaj i personalizuar përdor HTTP të pakriptuar. Kontaktoni administratorin tuaj për të aktivizuar HTTPS."),
          ("api_server_empty_tip", "Kur Serveri API është bosh, serveri juaj i personalizuar përdor HTTP si parazgjedhje. Kontaktoni administratorin tuaj për të aktivizuar HTTPS."),
          ("RustDesk storage", "Hapësira ruajtëse e MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Dosja e zgjedhur nuk është bosh. Instalimi mund të fshijë të dhënat ekzistuese. Konsideroni të zgjidhni një dosje tjetër."),
          ("Request approval", "Kërko miratim"),
          ("Forever", "Përgjithmonë"),
@@ -72954,11 +73008,13 @@ index 8976f7ee6..782d09ded 100644
          ("Keyboard mode", "Modaliteti i tastierës"),
          ("Enable Unicode input", "Aktivizo hyrjen Unicode"),
          ("unicode-input-tip", "Kap tekstin Unicode të dërguar nga mjete si KeePassXC Auto-Type. Kërkon burimin e hyrjes 1."),
++
+         ("Remote terminal access requires an active desktop session", "Për të hyrë në terminal nga larg, nevojitet një sesion aktiv i desktopit"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sr.rs b/src/lang/sr.rs
-index 50a1f3fa4..22d86a861 100644
+index 4cc8c4d74..e57a2a8e6 100644
 --- a/src/lang/sr.rs
 +++ b/src/lang/sr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -74632,7 +74688,7 @@ index 50a1f3fa4..22d86a861 100644
          ("api_server_connection_tip", "Vaš prilagođeni server koristi nekriptovani HTTP. Obratite se administratoru da omogući HTTPS."),
          ("api_server_empty_tip", "Kada je polje „API server“ prazno, vaš prilagođeni server podrazumevano koristi HTTP. Obratite se administratoru da omogući HTTPS."),
          ("RustDesk storage", "MyDesk skladište"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Izabrani direktorijum nije prazan. Instalacija može da obriše postojeće podatke. Razmislite o izboru drugog direktorijuma."),
          ("Request approval", "Zatraži odobrenje"),
          ("Forever", "Zauvek"),
@@ -74649,11 +74705,13 @@ index 50a1f3fa4..22d86a861 100644
          ("Keyboard mode", "Režim tastature"),
          ("Enable Unicode input", "Omogući Unicode unos"),
          ("unicode-input-tip", "Hvatanje Unicode teksta koji šalju alati kao što je KeePassXC Auto-Type. Zahteva izvor unosa 1."),
++
+         ("Remote terminal access requires an active desktop session", "Za udaljeni pristup terminalu potrebna je aktivna sesija radne površine"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/sv.rs b/src/lang/sv.rs
-index 78faf9b70..fb553c46c 100644
+index c9f359e4b..5d9001dd0 100644
 --- a/src/lang/sv.rs
 +++ b/src/lang/sv.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -76327,7 +76385,7 @@ index 78faf9b70..fb553c46c 100644
          ("api_server_connection_tip", "Din anpassade server använder okrypterad HTTP. Kontakta din administratör för att aktivera HTTPS."),
          ("api_server_empty_tip", "När API Server är tom använder din anpassade server HTTP som standard. Kontakta din administratör för att aktivera HTTPS."),
          ("RustDesk storage", "MyDesk-lagring"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Den valda mappen är inte tom. Installationen kan radera befintliga data. Överväg att välja en annan mapp."),
          ("Request approval", "Begär godkännande"),
          ("Forever", "För alltid"),
@@ -76344,11 +76402,13 @@ index 78faf9b70..fb553c46c 100644
          ("Keyboard mode", "Tangentbordsläge"),
          ("Enable Unicode input", "Aktivera Unicode-inmatning"),
          ("unicode-input-tip", "Fånga Unicode-text som skickas av verktyg som KeePassXC Auto-Type. Kräver inmatningskälla 1."),
++
+         ("Remote terminal access requires an active desktop session", "Fjärråtkomst till terminalen kräver en aktiv skrivbordssession"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ta.rs b/src/lang/ta.rs
-index 98f01218a..653593cd0 100644
+index e62a6dfb5..1d4d821d8 100644
 --- a/src/lang/ta.rs
 +++ b/src/lang/ta.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -78022,7 +78082,7 @@ index 98f01218a..653593cd0 100644
          ("api_server_connection_tip", "உங்கள் தனிப்பயன் சர்வர் மறைகுறியாக்கப்படாத HTTP-ஐப் பயன்படுத்துகிறது. HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
          ("api_server_empty_tip", "API சர்வர் காலியாக இருக்கும்போது, உங்கள் தனிப்பயன் சர்வர் இயல்பாக HTTP-ஐப் பயன்படுத்தும். HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
          ("RustDesk storage", "MyDesk சேமிப்பகம்"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "தேர்ந்தெடுக்கப்பட்ட கோப்புறை காலியாக இல்லை. நிறுவல் ஏற்கனவே உள்ள தரவை நீக்கக்கூடும். வேறு கோப்புறையைத் தேர்ந்தெடுப்பது நல்லது."),
          ("Request approval", "ஒப்புதல் கோரவும்"),
          ("Forever", "என்றென்றும்"),
@@ -78039,11 +78099,13 @@ index 98f01218a..653593cd0 100644
          ("Keyboard mode", "விசைப்பலகை முறை"),
          ("Enable Unicode input", "Unicode உள்ளீட்டை இயக்கு"),
          ("unicode-input-tip", "KeePassXC Auto-Type போன்ற கருவிகள் அனுப்பும் Unicode உரையைப் பிடிக்கவும். உள்ளீட்டு மூலம் 1 தேவை."),
++
+         ("Remote terminal access requires an active desktop session", "முனையத்தைத் தொலைவிலிருந்து அணுக, செயலில் உள்ள டெஸ்க்டாப் அமர்வு தேவை"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/template.rs b/src/lang/template.rs
-index 46be70197..9c206188e 100644
+index f922645bd..a1f25bd56 100644
 --- a/src/lang/template.rs
 +++ b/src/lang/template.rs
 @@ -464,7 +464,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
@@ -78085,7 +78147,7 @@ index 46be70197..9c206188e 100644
          ("The screen sharing request timed out on the remote device", ""),
          ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", ""),
 diff --git a/src/lang/th.rs b/src/lang/th.rs
-index 08f1dd635..aaa89edd0 100644
+index f0809c479..deb05986b 100644
 --- a/src/lang/th.rs
 +++ b/src/lang/th.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -79759,7 +79821,7 @@ index 08f1dd635..aaa89edd0 100644
          ("api_server_connection_tip", "เซิร์ฟเวอร์ที่กำหนดเองของคุณใช้ HTTP ที่ไม่มีการเข้ารหัส โปรดติดต่อผู้ดูแลระบบของคุณเพื่อเปิดใช้งาน HTTPS"),
          ("api_server_empty_tip", "เมื่อเว้นว่างเซิร์ฟเวอร์ API ไว้ เซิร์ฟเวอร์ที่กำหนดเองของคุณจะใช้ HTTP เป็นค่าเริ่มต้น โปรดติดต่อผู้ดูแลระบบของคุณเพื่อเปิดใช้งาน HTTPS"),
          ("RustDesk storage", "พื้นที่จัดเก็บของ MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "โฟลเดอร์ที่เลือกไม่ว่างเปล่า การติดตั้งอาจลบข้อมูลที่มีอยู่ ควรพิจารณาเลือกโฟลเดอร์อื่น"),
          ("Request approval", "ขออนุมัติ"),
          ("Forever", "ตลอดไป"),
@@ -79776,11 +79838,13 @@ index 08f1dd635..aaa89edd0 100644
          ("Keyboard mode", "โหมดคีย์บอร์ด"),
          ("Enable Unicode input", "เปิดใช้งานการป้อนข้อมูล Unicode"),
          ("unicode-input-tip", "จับข้อความ Unicode ที่ส่งจากเครื่องมือ เช่น KeePassXC Auto-Type โดยต้องใช้แหล่งป้อนข้อมูล 1"),
++
+         ("Remote terminal access requires an active desktop session", "การเข้าถึงเทอร์มินัลจากระยะไกลต้องใช้เซสชันเดสก์ท็อปที่กำลังใช้งานอยู่"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/tr.rs b/src/lang/tr.rs
-index 6b84dd9e6..bd949ca99 100644
+index 10a0a7a5c..dfb7d3056 100644
 --- a/src/lang/tr.rs
 +++ b/src/lang/tr.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -81451,7 +81515,7 @@ index 6b84dd9e6..bd949ca99 100644
          ("api_server_connection_tip", "Özel sunucunuz şifrelenmemiş HTTP kullanıyor. HTTPS'yi etkinleştirmesi için yöneticinize başvurun."),
          ("api_server_empty_tip", "API sunucusu alanı boş bırakıldığında özel sunucunuz varsayılan olarak HTTP kullanır. HTTPS'yi etkinleştirmesi için yöneticinize başvurun."),
          ("RustDesk storage", "MyDesk depolama alanı"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Seçilen klasör boş değil. Kurulum mevcut verileri silebilir. Farklı bir klasör seçmeyi düşünün."),
          ("Request approval", "Onay iste"),
          ("Forever", "Sonsuza dek"),
@@ -81468,11 +81532,13 @@ index 6b84dd9e6..bd949ca99 100644
          ("Keyboard mode", "Klavye modu"),
          ("Enable Unicode input", "Unicode girişini etkinleştir"),
          ("unicode-input-tip", "KeePassXC Auto-Type gibi araçların gönderdiği Unicode metnini yakalar. Giriş kaynağı 1 gerektirir."),
++
+         ("Remote terminal access requires an active desktop session", "Terminale uzaktan erişim için etkin bir masaüstü oturumu gerekir"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/tw.rs b/src/lang/tw.rs
-index 2be826a7d..a0d868283 100644
+index 591324fe2..fec6d413e 100644
 --- a/src/lang/tw.rs
 +++ b/src/lang/tw.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -83161,7 +83227,7 @@ index 2be826a7d..a0d868283 100644
          ("Keyboard mode", "鍵盤模式"),
          ("Enable Unicode input", "啟用 Unicode 輸入"),
 diff --git a/src/lang/uk.rs b/src/lang/uk.rs
-index 7f3120dfb..f96b51694 100644
+index 0e4e255db..de94e8c01 100644
 --- a/src/lang/uk.rs
 +++ b/src/lang/uk.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -84832,7 +84898,7 @@ index 7f3120dfb..f96b51694 100644
          ("api_server_connection_tip", "Ваш власний сервер використовує незашифрований HTTP. Зверніться до адміністратора, щоб увімкнути HTTPS."),
          ("api_server_empty_tip", "Якщо поле «API-сервер» порожнє, ваш власний сервер типово використовує HTTP. Зверніться до адміністратора, щоб увімкнути HTTPS."),
          ("RustDesk storage", "Сховище MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Вибрана тека не порожня. Встановлення може видалити наявні дані. Радимо вибрати іншу теку."),
          ("Request approval", "Запросити схвалення"),
          ("Forever", "Назавжди"),
@@ -84849,11 +84915,13 @@ index 7f3120dfb..f96b51694 100644
          ("Keyboard mode", "Режим клавіатури"),
          ("Enable Unicode input", "Увімкнути введення Unicode"),
          ("unicode-input-tip", "Перехоплювати текст Unicode, надісланий такими інструментами, як KeePassXC Auto-Type. Потрібне джерело введення 1."),
++
+         ("Remote terminal access requires an active desktop session", "Для віддаленого доступу до термінала потрібен активний сеанс стільниці"),
      ].iter().cloned().collect();
  }
 +
 diff --git a/src/lang/ur.rs b/src/lang/ur.rs
-index 8938d4bcd..e711f4550 100644
+index 2c46f67dc..919039cb3 100644
 --- a/src/lang/ur.rs
 +++ b/src/lang/ur.rs
 @@ -1,817 +1,1633 @@
@@ -86554,7 +86622,7 @@ index 8938d4bcd..e711f4550 100644
          ("Keyboard mode", "کی بورڈ موڈ"),
          ("Enable Unicode input", "Unicode ان پٹ کو فعال کریں"),
 diff --git a/src/lang/vi.rs b/src/lang/vi.rs
-index 564bfec9b..c400b71bc 100644
+index 75886063c..80801266f 100644
 --- a/src/lang/vi.rs
 +++ b/src/lang/vi.rs
 @@ -2,816 +2,1632 @@ lazy_static::lazy_static! {
@@ -88229,7 +88297,7 @@ index 564bfec9b..c400b71bc 100644
          ("api_server_connection_tip", "Máy chủ tùy chỉnh của bạn đang dùng HTTP không mã hóa. Hãy liên hệ quản trị viên để bật HTTPS."),
          ("api_server_empty_tip", "Khi để trống Máy chủ API, máy chủ tùy chỉnh của bạn sẽ mặc định dùng HTTP. Hãy liên hệ quản trị viên để bật HTTPS."),
          ("RustDesk storage", "Bộ nhớ MyDesk"),
-@@ -825,13 +1641,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
+@@ -825,14 +1641,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
          ("install-directory-not-empty-tip", "Thư mục đã chọn không trống. Quá trình cài đặt có thể xóa dữ liệu hiện có. Hãy cân nhắc chọn một thư mục khác."),
          ("Request approval", "Yêu cầu phê duyệt"),
          ("Forever", "Vĩnh viễn"),
@@ -88246,6 +88314,8 @@ index 564bfec9b..c400b71bc 100644
          ("Keyboard mode", "Chế độ bàn phím"),
          ("Enable Unicode input", "Bật đầu vào Unicode"),
          ("unicode-input-tip", "Thu nhận văn bản Unicode do các công cụ như KeePassXC Auto-Type gửi đến. Yêu cầu nguồn đầu vào 1."),
++
+         ("Remote terminal access requires an active desktop session", "Cần có một phiên màn hình nền đang hoạt động để truy cập terminal từ xa"),
      ].iter().cloned().collect();
  }
 +
