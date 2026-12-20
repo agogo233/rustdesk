@@ -22,8 +22,8 @@ diff --git a/Cargo.toml b/Cargo.toml
 index afdfbb112..eb26dc7f7 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -264,7 +264,7 @@ webrtc-util = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8
- webrtc-sctp = { git = "https://github.com/mydesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
+@@ -264,7 +264,7 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea
+ webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
  
  [package.metadata.winres]
 -LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
