@@ -22,7 +22,7 @@ index 1d4c0a20b..b7c78f707 100644
      OPTION_REGISTER_DEVICE,
      OPTION_HIDE_POWERED_BY_ME,
 diff --git a/src/common.rs b/src/common.rs
-index 62a133d35..98f2ae4ff 100644
+index a8214dc0b..3ebd7552d 100644
 --- a/src/common.rs
 +++ b/src/common.rs
 @@ -37,7 +37,7 @@ use hbb_common::{
@@ -235,7 +235,7 @@ index 62a133d35..98f2ae4ff 100644
      }
      res
  }
-@@ -2515,6 +2368,39 @@ pub fn mydesk_interval(i: Interval) -> ThrottledInterval {
+@@ -2533,6 +2386,39 @@ pub fn mydesk_interval(i: Interval) -> ThrottledInterval {
      ThrottledInterval::new(i)
  }
  
@@ -275,7 +275,7 @@ index 62a133d35..98f2ae4ff 100644
  pub fn load_custom_client() {
      #[cfg(debug_assertions)]
      if let Ok(data) = std::fs::read_to_string("./custom.txt") {
-@@ -2523,6 +2409,7 @@ pub fn load_custom_client() {
+@@ -2541,6 +2427,7 @@ pub fn load_custom_client() {
      }
      let Some(path) = std::env::current_exe().map_or(None, |x| x.parent().map(|x| x.to_path_buf()))
      else {
@@ -283,7 +283,7 @@ index 62a133d35..98f2ae4ff 100644
          return;
      };
      #[cfg(target_os = "macos")]
-@@ -2531,9 +2418,12 @@ pub fn load_custom_client() {
+@@ -2549,9 +2436,12 @@ pub fn load_custom_client() {
      if path.is_file() {
          let Ok(data) = std::fs::read_to_string(&path) else {
              log::error!("Failed to read custom client config");
@@ -296,7 +296,7 @@ index 62a133d35..98f2ae4ff 100644
      }
  }
  
-@@ -2684,6 +2574,9 @@ pub fn read_custom_client(config: &str) {
+@@ -2702,6 +2592,9 @@ pub fn read_custom_client(config: &str) {
                  .insert(k, v.to_owned());
          };
      }
@@ -306,7 +306,7 @@ index 62a133d35..98f2ae4ff 100644
  }
  
  #[inline]
-@@ -3110,6 +3003,7 @@ mod tests {
+@@ -3128,6 +3021,7 @@ mod tests {
          self,
          time::{interval, interval_at, sleep, Duration, Instant, Interval},
      };
@@ -314,7 +314,7 @@ index 62a133d35..98f2ae4ff 100644
  
      #[test]
      fn relay_uuid_rejects_control_bytes_but_not_other_id_formats() {
-@@ -3127,42 +3021,6 @@ mod tests {
+@@ -3145,42 +3039,6 @@ mod tests {
          }
      }
  
@@ -357,7 +357,7 @@ index 62a133d35..98f2ae4ff 100644
      #[test]
      fn a_cursor_content_id_fits_a_web_client_number() {
          const MAX_SAFE_INTEGER: u64 = (1 << 53) - 1;
-@@ -3173,6 +3031,16 @@ mod tests {
+@@ -3191,6 +3049,16 @@ mod tests {
          }
      }
  
@@ -374,7 +374,7 @@ index 62a133d35..98f2ae4ff 100644
      fn interval_maker() -> Interval {
          interval(Duration::from_secs(1))
      }
-@@ -3239,6 +3107,55 @@ mod tests {
+@@ -3257,6 +3125,55 @@ mod tests {
          }
      }
  
@@ -430,7 +430,7 @@ index 62a133d35..98f2ae4ff 100644
      // ThrottledInterval tick less times than tokio interval, if there're sleeps.
      // The clock is paused, so a stalled runner cannot make two ticks look close together.
      #[allow(non_snake_case)]
-@@ -3273,6 +3190,66 @@ mod tests {
+@@ -3291,6 +3208,66 @@ mod tests {
          }
      }
  
@@ -497,7 +497,7 @@ index 62a133d35..98f2ae4ff 100644
      #[test]
      fn test_is_public_matches_rustdesk_root_domain() {
          assert!(is_public("rustdesk.com/"));
-@@ -3287,7 +3264,7 @@ mod tests {
+@@ -3305,7 +3282,7 @@ mod tests {
      fn test_api_server_from_bare_ipv6_rendezvous_server() {
          assert_eq!(
              get_api_server_("".to_owned(), "2001:db8::1".to_owned()),
@@ -506,7 +506,7 @@ index 62a133d35..98f2ae4ff 100644
          );
      }
  
-@@ -3298,7 +3275,7 @@ mod tests {
+@@ -3331,7 +3308,7 @@ mod tests {
              "https://admin.example.com"
          ));
          assert!(should_use_tcp_proxy_for_api_url(
@@ -515,7 +515,7 @@ index 62a133d35..98f2ae4ff 100644
              "https://admin.example.com"
          ));
          assert!(!should_use_tcp_proxy_for_api_url(
-@@ -3319,6 +3296,112 @@ mod tests {
+@@ -3352,6 +3329,112 @@ mod tests {
          ));
      }
  
@@ -628,7 +628,7 @@ index 62a133d35..98f2ae4ff 100644
      #[test]
      fn test_parse_simple_header_preserves_non_content_type_header() {
          let headers = parse_simple_header("Authorization: Bearer token");
-@@ -3343,6 +3426,22 @@ mod tests {
+@@ -3376,6 +3459,22 @@ mod tests {
          );
      }
  
@@ -651,7 +651,7 @@ index 62a133d35..98f2ae4ff 100644
      #[test]
      fn test_http_proxy_response_to_json() {
          let mut resp = HttpProxyResponse {
-@@ -3371,6 +3470,38 @@ mod tests {
+@@ -3404,6 +3503,38 @@ mod tests {
          assert!(err.contains("TCP proxy error: dial failed"));
      }
  
@@ -690,8 +690,8 @@ index 62a133d35..98f2ae4ff 100644
      /// A stand-in rendezvous server on loopback: accepts one connection and hands it to `serve`.
      async fn rendezvous_stub<F, Fut>(serve: F) -> String
      where
-@@ -3441,6 +3572,105 @@ mod tests {
-         assert!(!conn.is_secured());
+@@ -3484,6 +3615,105 @@ mod tests {
+             .contains("did not complete the key exchange"));
      }
  
 +    #[tokio::test]
@@ -796,7 +796,7 @@ index 62a133d35..98f2ae4ff 100644
      #[tokio::test]
      async fn test_secure_tcp_legacy_and_signed_servers_exchange_application_data() {
          for (advertised, signed) in [(0, false), (1, true), (3, true)] {
-@@ -3655,4 +3885,11 @@ mod tests {
+@@ -3698,4 +3928,11 @@ mod tests {
          // non-WebRTC handshakes.
          assert_eq!(decode_id_pk(&signed, &pk).unwrap(), (id, their_pk));
      }

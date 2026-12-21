@@ -167,7 +167,7 @@ index 908428ff0..772e3c5cc 100644
  import android.annotation.SuppressLint
  import android.app.PendingIntent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
-index 9d81d0a0f..7ac21ece8 100644
+index 3e5dc575d..1de9dd4cd 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 @@ -1,4 +1,4 @@

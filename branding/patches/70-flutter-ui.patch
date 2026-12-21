@@ -1,8 +1,8 @@
 diff --git a/flutter/lib/common.dart b/flutter/lib/common.dart
-index f814cd89d..c70fe5897 100644
+index 955c78b3a..a896597b6 100644
 --- a/flutter/lib/common.dart
 +++ b/flutter/lib/common.dart
-@@ -4138,21 +4138,9 @@ void earlyAssert() {
+@@ -4148,21 +4148,9 @@ void earlyAssert() {
    assert('\1' == '1');
  }
  

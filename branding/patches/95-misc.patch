@@ -1,5 +1,5 @@
 diff --git a/Cargo.lock b/Cargo.lock
-index 2efb3a4c1..cc59e06c5 100644
+index f6ba5b2e0..455cc8a29 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
 @@ -6881,6 +6881,7 @@ version = "0.12.28"
@@ -19,10 +19,10 @@ index 2efb3a4c1..cc59e06c5 100644
   "tower-http",
   "tower-service",
 diff --git a/Cargo.toml b/Cargo.toml
-index afdfbb112..eb26dc7f7 100644
+index 9e5c695f7..f40a6f93d 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -264,7 +264,7 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea
+@@ -270,7 +270,7 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990e
  webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
  
  [package.metadata.winres]
@@ -31,7 +31,7 @@ index afdfbb112..eb26dc7f7 100644
  ProductName = "MyDesk"
  FileDescription = "MyDesk Remote Desktop"
  OriginalFilename = "mydesk.exe"
-@@ -285,7 +285,7 @@ tokio = { version = "1.44", features = ["test-util"] }
+@@ -291,7 +291,7 @@ tokio = { version = "1.44", features = ["test-util"] }
  
  [package.metadata.bundle]
  name = "MyDesk"
@@ -357,10 +357,10 @@ index c31dba8c0..11ffbc298 100644
              }
          }
 diff --git a/src/lang.rs b/src/lang.rs
-index 929c427e5..472c69de6 100644
+index ed57a1ce8..e286e5a8d 100644
 --- a/src/lang.rs
 +++ b/src/lang.rs
-@@ -271,7 +271,7 @@ pub fn translate_locale(name: String, locale: &str) -> String {
+@@ -274,7 +274,7 @@ pub fn translate_locale(name: String, locale: &str) -> String {
          if let Some(value) = placeholder_value.as_ref() {
              s = s.replace("{}", &value);
          }
@@ -370,7 +370,7 @@ index 929c427e5..472c69de6 100644
                  && !name.starts_with("upgrade_mydesk_server_pro")
                  && name != "powered_by_me"
 diff --git a/src/platform/linux.rs b/src/platform/linux.rs
-index 697cd8fc9..d4d362123 100644
+index 3b805c447..24497d8e9 100644
 --- a/src/platform/linux.rs
 +++ b/src/platform/linux.rs
 @@ -414,7 +414,10 @@ pub fn is_login_screen_wayland() -> bool {
@@ -407,7 +407,7 @@ index 697cd8fc9..d4d362123 100644
              {
                  if !forced_display_server.is_empty() {
                      envs.push((
-@@ -2744,7 +2751,9 @@ mod desktop {
+@@ -2779,7 +2786,9 @@ mod desktop {
          fn adopt_wayland_tty_greeter(&mut self) {
              if self.tty_greeter
                  && !self.is_wayland()

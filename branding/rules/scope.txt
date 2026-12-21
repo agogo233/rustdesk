@@ -271,3 +271,9 @@ src/whiteboard/linux.rs
 src/whiteboard/macos.rs
 src/whiteboard/windows.rs
 docs/README-BN.md
+src/privacy_mode/linux.rs
+src/privacy_mode/linux/kwin.rs
+src/privacy_mode/linux/mutter.rs
+src/privacy_mode/linux/wayland.rs
+src/privacy_mode/linux/x11.rs
+src/server/uinput/privacy.rs
