@@ -131,7 +131,7 @@ impl State {
                         &surface,
                         Some(&entry.output),
                         layer_shell::Layer::Overlay,
-                        "rustdesk-privacy".to_owned(),
+                        "mydesk-privacy".to_owned(),
                         qh,
                         name,
                     );
@@ -361,7 +361,7 @@ fn check_gamma_tools() -> ResultType<()> {
 }
 
 fn memfd(len: u64) -> ResultType<File> {
-    let name = b"rustdesk-privacy\0".as_ptr() as *const libc::c_char;
+    let name = b"mydesk-privacy\0".as_ptr() as *const libc::c_char;
     let fd = unsafe { libc::memfd_create(name, libc::MFD_CLOEXEC) };
     if fd < 0 {
         bail!("memfd_create: {}", std::io::Error::last_os_error());

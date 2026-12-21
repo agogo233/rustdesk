@@ -22,11 +22,11 @@ const SYSTEM_KEYS: &[Key] = &[
     Key::KEY_WAKEUP,
     Key::KEY_SUSPEND,
 ];
-/// The devices RustDesk creates to inject remote input.
+/// The devices MyDesk creates to inject remote input.
 const OWN_DEVICES: &[&str] = &[
-    "RustDesk UInput Keyboard",
+    "MyDesk UInput Keyboard",
     "mouce-library-fake-mouse",
-    "RustDesk DRM display wake",
+    "MyDesk DRM display wake",
 ];
 
 /// Returns the connection that keeps local input blocked; dropping it releases the devices.
@@ -37,7 +37,7 @@ pub(crate) async fn block_local_input(
         .await?;
     match conn.next_timeout(GRAB_TIMEOUT_MS).await? {
         Some(Data::Empty) => Ok(conn),
-        _ => bail!("The RustDesk service could not block local input"),
+        _ => bail!("The MyDesk service could not block local input"),
     }
 }
 
