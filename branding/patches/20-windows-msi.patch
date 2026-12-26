@@ -1,5 +1,5 @@
 diff --git a/flutter/windows/runner/Runner.rc b/flutter/windows/runner/Runner.rc
-index 2e3c26fb8..497cf1c50 100644
+index 2e3c26fb84..497cf1c507 100644
 --- a/flutter/windows/runner/Runner.rc
 +++ b/flutter/windows/runner/Runner.rc
 @@ -89,11 +89,11 @@ BEGIN
@@ -17,7 +17,7 @@ index 2e3c26fb8..497cf1c50 100644
              VALUE "ProductName", "MyDesk" "\0"
              VALUE "ProductVersion", VERSION_AS_STRING "\0"
 diff --git a/res/msi/CustomActions/CustomActions.cpp b/res/msi/CustomActions/CustomActions.cpp
-index 435f45179..d08e26444 100644
+index 435f45179e..d08e26444d 100644
 --- a/res/msi/CustomActions/CustomActions.cpp
 +++ b/res/msi/CustomActions/CustomActions.cpp
 @@ -377,8 +377,8 @@ void AddFirewallRuleCmdline(LPWSTR exeName, LPWSTR exeFile, LPCWSTR dir)
@@ -131,7 +131,7 @@ index 435f45179..d08e26444 100644
      else {
          WcaLog(LOGMSG_STANDARD, "Service \"%ls\" deletion is completed without errors with shell,", svcName);
 diff --git a/res/msi/CustomActions/RemotePrinter.cpp b/res/msi/CustomActions/RemotePrinter.cpp
-index 18475f6a0..a8e861ead 100644
+index 18475f6a08..a8e861ead3 100644
 --- a/res/msi/CustomActions/RemotePrinter.cpp
 +++ b/res/msi/CustomActions/RemotePrinter.cpp
 @@ -22,7 +22,7 @@ namespace RemotePrinter
@@ -144,7 +144,7 @@ index 18475f6a0..a8e861ead 100644
      LPCWCH RD_DEFAULT_APP_NAME = L"RustDesk";
      LPCWCH XCV_MONITOR_LOCAL_PORT = L",XcvMonitor Local Port";
 diff --git a/res/msi/Package/Components/MyDesk.wxs b/res/msi/Package/Components/MyDesk.wxs
-index eca7d36e9..d2d71cfe7 100644
+index eca7d36e96..d2d71cfe73 100644
 --- a/res/msi/Package/Components/MyDesk.wxs
 +++ b/res/msi/Package/Components/MyDesk.wxs
 @@ -57,8 +57,8 @@
@@ -170,7 +170,7 @@ index eca7d36e9..d2d71cfe7 100644
  			</Component>
  		</StandardDirectory>
 diff --git a/res/msi/Package/Fragments/ShortcutProperties.wxs b/res/msi/Package/Fragments/ShortcutProperties.wxs
-index 52513844f..9adc73e2d 100644
+index 52513844f9..9adc73e2dd 100644
 --- a/res/msi/Package/Fragments/ShortcutProperties.wxs
 +++ b/res/msi/Package/Fragments/ShortcutProperties.wxs
 @@ -24,6 +24,9 @@
@@ -243,7 +243,7 @@ index 52513844f..9adc73e2d 100644
  				 must explicitly enable the main PRINTER property. Non-truthy INSTALLPRINTER
  				 values still clear PRINTER so upgrades preserve an explicit disabled choice. -->
 diff --git a/res/msi/Package/Language/Package.en-us.wxl b/res/msi/Package/Language/Package.en-us.wxl
-index cc9e99cd7..d361a65b0 100644
+index cc9e99cd72..d361a65b0f 100644
 --- a/res/msi/Package/Language/Package.en-us.wxl
 +++ b/res/msi/Package/Language/Package.en-us.wxl
 @@ -21,18 +21,21 @@ This file contains the declaration of all the localizable strings.
@@ -278,7 +278,7 @@ index cc9e99cd7..d361a65b0 100644
  
  </WixLocalization>
 diff --git a/res/msi/Package/Package.wxs b/res/msi/Package/Package.wxs
-index fa1660abd..7cea8c8fe 100644
+index fa1660abd9..7cea8c8fe2 100644
 --- a/res/msi/Package/Package.wxs
 +++ b/res/msi/Package/Package.wxs
 @@ -63,6 +63,8 @@
@@ -291,7 +291,7 @@ index fa1660abd..7cea8c8fe 100644
  
  		<!--https://wixtoolset.org/docs/tools/wixext/wixui/#customizing-a-dialog-set-->
 diff --git a/res/msi/Package/UI/MyInstallDirDlg.wxs b/res/msi/Package/UI/MyInstallDirDlg.wxs
-index e4bad9197..de87890a5 100644
+index e4bad91972..de87890a5a 100644
 --- a/res/msi/Package/UI/MyInstallDirDlg.wxs
 +++ b/res/msi/Package/UI/MyInstallDirDlg.wxs
 @@ -25,7 +25,8 @@
@@ -305,7 +305,7 @@ index e4bad9197..de87890a5 100644
          </UI>
      </Fragment>
 diff --git a/res/msi/preprocess.py b/res/msi/preprocess.py
-index 1d6181f91..b78ce195b 100644
+index 1d6181f916..b78ce195b0 100644
 --- a/res/msi/preprocess.py
 +++ b/res/msi/preprocess.py
 @@ -498,14 +498,13 @@ def init_global_vars(dist_dir, app_name, args):
@@ -326,7 +326,7 @@ index 1d6181f91..b78ce195b 100644
          f.write(license_content)
  
 diff --git a/src/platform/windows.rs b/src/platform/windows.rs
-index 7350d86bf..b018d8a55 100644
+index 4dbf049ba6..ec90da87c5 100644
 --- a/src/platform/windows.rs
 +++ b/src/platform/windows.rs
 @@ -1,4 +1,4 @@
@@ -407,7 +407,7 @@ index 7350d86bf..b018d8a55 100644
  ")
      };
  
-@@ -2044,6 +2051,167 @@ pub fn is_installed() -> bool {
+@@ -2050,6 +2057,167 @@ pub fn is_installed() -> bool {
      std::fs::metadata(exe).is_ok()
  }
  
@@ -575,7 +575,7 @@ index 7350d86bf..b018d8a55 100644
  pub fn get_reg(name: &str) -> String {
      let (subkey, _, _, _) = get_install_info();
      get_reg_of(&subkey, name)
-@@ -2264,7 +2432,7 @@ pub fn bootstrap() -> bool {
+@@ -2270,7 +2438,7 @@ pub fn bootstrap() -> bool {
      }
      #[cfg(not(debug_assertions))]
      {
@@ -584,7 +584,7 @@ index 7350d86bf..b018d8a55 100644
          // Only call set_safe_load_dll() on Windows 10 or greater
          if is_win_10_or_greater() {
              set_safe_load_dll()
-@@ -3464,15 +3632,19 @@ fn get_install_service_commands(path: &str, exe: &str) -> ResultType<InstallComm
+@@ -3471,15 +3639,19 @@ fn get_install_service_commands(path: &str, exe: &str) -> ResultType<InstallComm
      if let Some(icon) = shortcut_icon_location.as_deref() {
          validate_install_value(icon)?;
      }
@@ -606,7 +606,7 @@ index 7350d86bf..b018d8a55 100644
  {import_config}
  {create_service}
      ",
-@@ -4023,6 +4195,33 @@ pub fn handle_custom_client_staging_dir_before_update(
+@@ -4030,6 +4202,33 @@ pub fn handle_custom_client_staging_dir_before_update(
      Ok(())
  }
  
@@ -640,7 +640,7 @@ index 7350d86bf..b018d8a55 100644
  // Don't launch tray app when running with `\qn`.
  // 1. Because `/qn` requires administrator permission and the tray app should be launched with user permission.
  //   Or launching the main window from the tray app will cause the main window to be launched with administrator permission.
-@@ -4033,8 +4232,12 @@ pub fn handle_custom_client_staging_dir_before_update(
+@@ -4040,8 +4239,12 @@ pub fn handle_custom_client_staging_dir_before_update(
  //    3. Restore the tray app sessions.
  //    `1` and `3` must be done in custom actions.
  //    We need also to handle the command line parsing to find the tray processes.
@@ -655,7 +655,7 @@ index 7350d86bf..b018d8a55 100644
  }
  
  fn native_after_install_commands(
-@@ -4182,10 +4385,9 @@ pub fn try_remove_temp_update_files() {
+@@ -4189,10 +4392,9 @@ pub fn try_remove_temp_update_files() {
          if let Ok(entry) = entry {
              let path = entry.path();
              if let Some(file_name) = path.file_name().and_then(|n| n.to_str()) {
@@ -669,7 +669,7 @@ index 7350d86bf..b018d8a55 100644
                  {
                      // Skip files modified within the last hour to avoid deleting files being downloaded
                      if let Ok(metadata) = std::fs::metadata(&path) {
-@@ -4403,6 +4605,14 @@ pub fn is_x64() -> bool {
+@@ -4410,6 +4612,14 @@ pub fn is_x64() -> bool {
      unsafe { sys_info.u.s().wProcessorArchitecture == PROCESSOR_ARCHITECTURE_AMD64 }
  }
  
@@ -684,7 +684,7 @@ index 7350d86bf..b018d8a55 100644
  pub fn try_kill_mydesk_main_window_process() -> ResultType<()> {
      // Kill mydesk.exe without extra arg, should only be called by --server
      // We can find the exact process which occupies the ipc, see more from https://github.com/winsiderss/systeminformer
-@@ -5020,6 +5230,110 @@ pub(super) fn get_pids_with_first_arg_by_wmic<S1: AsRef<str>, S2: AsRef<str>>(
+@@ -5027,6 +5237,110 @@ pub(super) fn get_pids_with_first_arg_by_wmic<S1: AsRef<str>, S2: AsRef<str>>(
  mod tests {
      use super::*;
  
@@ -796,7 +796,7 @@ index 7350d86bf..b018d8a55 100644
      fn vbs_files_use_utf16le_with_bom_and_crlf() {
          const EXPECTED: &[u8] = &[0xFF, 0xFE, b'a', 0, b'\r', 0, b'\n', 0, b'b', 0];
 diff --git a/src/platform/windows_delete_test_cert.cc b/src/platform/windows_delete_test_cert.cc
-index c42162c6c..6fe036a4c 100644
+index c42162c6c3..6fe036a4cb 100644
 --- a/src/platform/windows_delete_test_cert.cc
 +++ b/src/platform/windows_delete_test_cert.cc
 @@ -401,6 +401,6 @@ extern "C" void DeleteMyDeskTestCertsW() {

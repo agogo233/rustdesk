@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "Die ID wird vom verbindenden Client gemeldet. Die Whitelist verringert die Angriffsfläche und ersetzt weder Passwort noch 2FA."),
 
-        ("whitelist_cidr_tip", "Die CIDR-Notation wird unterstützt, z. B. 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "Die CIDR-Notation wird unterstützt, z. B. 203.0.113.0/24"),
 
         ("Continue", "Weiter"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "TCP-Hole-Punching aktivieren"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "Die Anfrage zur Bildschirmfreigabe wurde auf dem entfernten Gerät abgelehnt"),
 
         ("The screen sharing request timed out on the remote device", "Bei der Anfrage zur Bildschirmfreigabe auf dem entfernten Gerät ist eine Zeitüberschreitung aufgetreten"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Wie lange eine bereits aufgebaute Relaisverbindung auf die direkte WebRTC-Verbindung wartet, bevor sie stattdessen verwendet wird. Erhöhen Sie den Wert, um einer langsamen direkten Verbindung mehr Zeit zu geben; verringern Sie ihn, um in Netzwerken ohne mögliche Direktverbindung schneller auf das Relais zurückzufallen. Leer lassen für den Standardwert von 2.5 Sekunden."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "Ihr benutzerdefinierter Server verwendet unverschlüsseltes HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
+
         ("api_server_empty_tip", "Wenn der API-Server leer ist, verwendet Ihr benutzerdefinierter Server standardmäßig HTTP. Wenden Sie sich an Ihren Administrator, um HTTPS zu aktivieren."),
+
         ("RustDesk storage", "MyDesk-Speicher"),
+
         ("Other folders", "Andere Ordner"),
+
         ("Choose which folder remote devices can access.", "Wählen Sie, auf welchen Ordner entfernte Geräte zugreifen können."),
+
         ("android-logs-folder-tip", "Wählen Sie Android → media, um Protokolldateien zu speichern."),
+
         ("Choose folder", "Ordner auswählen"),
+
         ("Please select Android → media.", "Bitte wählen Sie Android → media."),
+
         ("Trust duration (days)", "Vertrauensdauer (Tage)"),
+
         ("Renew trust", "Vertrauen erneuern"),
+
         ("install-directory-not-empty-tip", "Der ausgewählte Ordner ist nicht leer. Bei der Installation können vorhandene Daten gelöscht werden. Erwägen Sie, einen anderen Ordner auszuwählen."),
+
         ("Request approval", "Genehmigung anfordern"),
+
         ("Forever", "Für immer"),
 
         ("username-login-disabled-oidc-unavailable", "Die Anmeldung mit Benutzername und Passwort ist deaktiviert, und es sind keine OIDC-Anmeldemethoden verfügbar."),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Für unbeaufsichtigten Zugriff unter Wayland DRM-Bildschirmaufnahme versuchen, sonst X11 verwenden."),
 
         ("login-wayland-drm-tip", "Für den Wayland-Anmeldebildschirm DRM-Bildschirmaufnahme versuchen oder auf X11 umstellen."),
+
         ("Keyboard mode", "Tastaturmodus"),
+
         ("Enable Unicode input", "Unicode-Eingabe aktivieren"),
+
         ("unicode-input-tip", "Unicode-Text erfassen, der von Werkzeugen wie KeePassXC Auto-Type gesendet wird. Erfordert Eingabequelle 1."),
 
         ("Remote terminal access requires an active desktop session", "Der Fernzugriff auf das Terminal erfordert eine aktive Desktop-Sitzung"),
+
+        ("IP blacklisting", "IP-Sperrliste"),
+
+        ("ip_blacklist_tip", "Gesperrte IPs und CIDR-Subnetze werden auch dann blockiert, wenn sie auf der Whitelist stehen."),
+
+        ("Use IP blacklisting", "IP-Sperrliste verwenden"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

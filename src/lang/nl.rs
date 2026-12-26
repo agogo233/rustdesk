@@ -1499,15 +1499,15 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("conn-e2ee-unavailable-tip", "End-to-endversleuteling kon niet worden geverifieerd.\nHet externe apparaat wordt mogelijk nog ingesteld. Probeer het later opnieuw.\nAls dit blijft gebeuren, is de server mogelijk niet vertrouwd.\nToch doorgaan?"),
 
-        ("Browser didn't open? Use the url below to sign in.", "Is de browser niet geopend? Gebruik onderstaande URL om in te loggen."),
-
         ("ID whitelisting", "Witte lijst met ID's"),
 
-        ("Invalid ID", "Ongeldig ID"),
-
-        ("Lock canvas", "Canvas vergrendelen"),
-
         ("Use ID whitelisting", "Witte lijst met ID's gebruiken"),
+
+        ("id_whitelist_tip", "Alleen ID's op de witte lijst krijgen toegang tot mijn apparaat"),
+
+        ("id_whitelist_wildcard_tip", "Wildcards worden ondersteund: '*' komt overeen met een willekeurig aantal tekens, '?' komt overeen met één teken"),
+
+        ("Invalid ID", "Ongeldig ID"),
 
         ("Your ID is blocked by the peer", "Uw ID wordt door de ander geblokkeerd"),
 
@@ -1515,13 +1515,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "De ID wordt vermeld door de verbindende client. Deze witte lijst vermindert de zichtbaarheid en vervangt niet het wachtwoord of 2FA."),
 
-        ("id_whitelist_tip", "Alleen ID's op de witte lijst krijgen toegang tot mijn apparaat"),
-
-        ("id_whitelist_wildcard_tip", "Wildcards worden ondersteund: '*' komt overeen met een willekeurig aantal tekens, '?' komt overeen met één teken"),
-
-        ("whitelist_cidr_tip", "CIDR-notatie wordt ondersteund, bijv. 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR-notatie wordt ondersteund, bijv. 203.0.113.0/24"),
 
         ("Continue", "Doorgaan"),
+
+        ("Browser didn't open? Use the url below to sign in.", "Is de browser niet geopend? Gebruik onderstaande URL om in te loggen."),
+
+        ("Lock canvas", "Canvas vergrendelen"),
 
         ("Sync clipboard between sessions", "Klembord synchroniseren tussen sessies"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "TCP-hole punching inschakelen"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "Het verzoek om schermdeling is geweigerd op het externe apparaat"),
 
         ("The screen sharing request timed out on the remote device", "Het verzoek om schermdeling is verlopen op het externe apparaat"),
@@ -1564,50 +1566,95 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Hoe lang een al tot stand gekomen relayverbinding wacht op de directe WebRTC-verbinding voordat deze in plaats daarvan wordt gebruikt. Verhoog de waarde om een trage directe verbinding meer tijd te geven; verlaag deze om op netwerken waar een directe verbinding niet mogelijk is sneller op de relay terug te vallen. Laat leeg voor de standaardwaarde van 2.5 seconden."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Om een spraakgesprek te starten, schakel je \"Audio-opname\" in op de pagina \"Scherm delen\"."),
+
         ("Keyboard shortcuts", "Sneltoetsen"),
+
         ("Configure shortcuts...", "Sneltoetsen configureren..."),
+
         ("Enable keyboard shortcuts in remote session", "Sneltoetsen inschakelen in een sessie op afstand"),
+
         ("shortcut-page-description", "Beschrijving van sneltoetsenpagina"),
+
         ("shortcut-passthrough-tip", "Als deze optie is ingeschakeld, wordt elke geconfigureerde toetsencombinatie doorgestuurd naar het externe apparaat. Dit is handig als een geconfigureerde toetsencombinatie in conflict komt met een functie die op het externe apparaat nodig is."),
+
         ("Pass-through to remote", "Doorsturen naar extern apparaat"),
+
         ("Reset to defaults", "Terugzetten naar standaardinstellingen"),
+
         ("shortcut-reset-confirm-tip", "Alle huidige toetsencombinaties worden teruggezet naar de standaardinstellingen. Wil je doorgaan?"),
+
         ("Monitor", "Monitor"),
+
         ("Keyboard", "Toetsenbord"),
+
         ("Toggle fullscreen", "Volledig scherm wisselen"),
+
         ("Switch to next display", "Wisselen naar volgend scherm"),
+
         ("Switch to previous display", "Wisselen naar vorig scherm"),
+
         ("Switch to next tab", "Schakel naar volgende tabblad"),
+
         ("Switch to previous tab", "Schakel naar vorig tabblad"),
+
         ("Toggle session recording", "Sessie-opname wisselen"),
+
         ("Close tab", "Tabblad sluiten"),
+
         ("Toggle toolbar", "Werkbalk wisselen"),
+
         ("Toggle input source", "Invoerbron wisselen"),
+
         ("Edit", "Bewerken"),
+
         ("Save", "Opslaan"),
+
         ("Set shortcut", "Sneltoets toewijzen"),
+
         ("shortcut-recording-instruction", "Druk op de toetsencombinatie die je wilt gebruiken."),
+
         ("shortcut-recording-press-keys-tip", "Druk op de toetsencombinatie..."),
+
         ("shortcut-must-include-modifiers", "Sneltoets moet minstens één combinatietoets bevatten: {}"),
+
         ("shortcut-already-bound-to", "Sneltoets is al toegewezen aan"),
+
         ("Replace", "Vervangen"),
+
         ("Valid", "Geldig"),
+
         ("shortcut-mobile-physical-keyboard-tip", "Voor het opnemen is een fysiek toetsenbord vereist. Schermtoetsenborden worden niet ondersteund."),
+
         ("shortcut-key-not-supported", "\"{}\" kan niet als sneltoets worden gebruikt."),
+
         ("On", "Aan"),
+
         ("Off", "Uit"),
+
         ("api_server_connection_tip", "De door jou gebruikte aangepaste server maakt gebruik van onversleuteld HTTP. Neem contact op met de beheerder om HTTPS in te schakelen."),
+
         ("api_server_empty_tip", "Als de API-server leeg is, wordt de aangepaste server standaard ingesteld op HTTP. Neem contact op met de beheerder om HTTPS in te schakelen."),
+
         ("RustDesk storage", "MyDesk-gegevensopslag"),
+
         ("Other folders", "Andere mappen"),
+
         ("Choose which folder remote devices can access.", "Kies tot welke map externe apparaten toegang hebben."),
+
         ("android-logs-folder-tip", "Kies Android → media om logbestanden op te slaan."),
+
         ("Choose folder", "Kies een map"),
+
         ("Please select Android → media.", "Selecteer Android → media."),
+
         ("Trust duration (days)", "Vertrouwensperiode (dagen)"),
+
         ("Renew trust", "Vertrouwen hernieuwen"),
+
         ("install-directory-not-empty-tip", "De geselecteerde map is niet leeg. De installatie kan bestaande gegevens verwijderen. Overweeg een andere map te kiezen."),
+
         ("Request approval", "Goedkeuring aanvragen"),
+
         ("Forever", "Voor altijd"),
 
         ("username-login-disabled-oidc-unavailable", "Inloggen met gebruikersnaam en wachtwoord is uitgeschakeld en er zijn geen OIDC-inlogmethoden beschikbaar."),
@@ -1619,9 +1666,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Probeer voor onbeheerde toegang onder Wayland DRM-schermopname, of gebruik X11 als dat niet werkt."),
 
         ("login-wayland-drm-tip", "Probeer voor het Wayland-aanmeldingsscherm DRM-schermopname of zet het om naar X11."),
+
         ("Keyboard mode", "Toetsenbordmodus"),
+
         ("Enable Unicode input", "Unicode-invoer inschakelen"),
+
         ("unicode-input-tip", "Unicode-tekst opvangen die wordt verzonden door hulpmiddelen zoals KeePassXC Auto-Type. Vereist invoerbron 1."),
+
         ("Remote terminal access requires an active desktop session", "Voor toegang op afstand tot de terminal is een actieve bureaubladsessie vereist"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "Blokkeerlijst voor IP-adressen gebruiken"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

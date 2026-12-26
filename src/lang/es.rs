@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "El ID lo comunica el cliente que se conecta. Esta lista blanca reduce la exposición y no sustituye a la contraseña ni al 2FA"),
 
-        ("whitelist_cidr_tip", "Se admite la notación CIDR, por ejemplo 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "Se admite la notación CIDR, por ejemplo 203.0.113.0/24"),
 
         ("Continue", "Continuar"),
 
@@ -1672,8 +1672,36 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable Unicode input", "Habilitar la entrada Unicode"),
 
         ("unicode-input-tip", "Captura texto Unicode enviado por herramientas como KeePassXC Auto-Type. Requiere la fuente de entrada 1."),
+
         ("Remote terminal access requires an active desktop session", "Para acceder al terminal de forma remota se necesita una sesión de escritorio activa"),
 
+        ("IP blacklisting", "Lista de bloqueo de IP"),
+
+        ("ip_blacklist_tip", "Las IP y subredes CIDR bloqueadas se deniegan incluso si están en la lista blanca."),
+
+        ("Use IP blacklisting", "Usar la lista de bloqueo de IP"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

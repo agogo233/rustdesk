@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID prijavljuje klijent koji se povezuje. Ova lista smanjuje izloženost i ne zamjenjuje lozinku ni 2FA"),
 
-        ("whitelist_cidr_tip", "Podržan je CIDR zapis, primjerice 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "Podržan je CIDR zapis, primjerice 203.0.113.0/24"),
 
         ("Continue", "Nastavi"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "Omogući TCP hole punching"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "Zahtjev za dijeljenje zaslona odbijen je na udaljenom uređaju"),
 
         ("The screen sharing request timed out on the remote device", "Zahtjev za dijeljenje zaslona istekao je na udaljenom uređaju"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Koliko dugo već uspostavljena relejna veza čeka izravnu WebRTC vezu prije nego što se upotrijebi umjesto nje. Povećajte da sporoj izravnoj vezi date više vremena; smanjite da se na mrežama gdje izravna veza nije moguća brže prijeđe na relej. Ostavite prazno za zadanu vrijednost od 2.5 sekunde."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "Vaš prilagođeni poslužitelj koristi nešifrirani HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
+
         ("api_server_empty_tip", "Kada je API poslužitelj prazan, vaš prilagođeni poslužitelj prema zadanim postavkama koristi HTTP. Obratite se administratoru kako biste omogućili HTTPS."),
+
         ("RustDesk storage", "MyDesk pohrana"),
+
         ("Other folders", "Ostale mape"),
+
         ("Choose which folder remote devices can access.", "Odaberite mapu kojoj udaljeni uređaji mogu pristupiti."),
+
         ("android-logs-folder-tip", "Odaberite Android → media za spremanje datoteka zapisnika."),
+
         ("Choose folder", "Odaberi mapu"),
+
         ("Please select Android → media.", "Odaberite Android → media."),
+
         ("Trust duration (days)", "Trajanje povjerenja (dani)"),
+
         ("Renew trust", "Obnovi povjerenje"),
+
         ("install-directory-not-empty-tip", "Odabrana mapa nije prazna. Instalacija može izbrisati postojeće podatke. Razmislite o odabiru druge mape."),
+
         ("Request approval", "Zatraži odobrenje"),
+
         ("Forever", "Zauvijek"),
 
         ("username-login-disabled-oidc-unavailable", "Prijava korisničkim imenom i lozinkom je onemogućena i nema dostupnih načina prijave putem OIDC-a."),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Za pristup bez nadzora na Waylandu isprobajte DRM snimanje zaslona ili koristite X11 ako ne radi."),
 
         ("login-wayland-drm-tip", "Za pristup Waylandovu zaslonu za prijavu isprobajte DRM snimanje zaslona ili ga prebacite na X11."),
+
         ("Keyboard mode", "Način rada tipkovnice"),
+
         ("Enable Unicode input", "Omogući Unicode unos"),
+
         ("unicode-input-tip", "Hvatanje Unicode teksta koji šalju alati poput KeePassXC Auto-Type. Potreban je izvor unosa 1."),
 
         ("Remote terminal access requires an active desktop session", "Za udaljeni pristup terminalu potrebna je aktivna sesija radne površine"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "Koristi popis blokiranih IP adresa"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID се съобщава от свързващия се клиент. Белият списък намалява изложеността и не замества паролата или 2FA"),
 
-        ("whitelist_cidr_tip", "Поддържа се CIDR нотация, например: 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "Поддържа се CIDR нотация, например: 203.0.113.0/24"),
 
         ("Continue", "Продължи"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "Позволяване на TCP hole punching"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "Заявката за споделяне на екрана беше отхвърлена на отдалеченото устройство"),
 
         ("The screen sharing request timed out on the remote device", "Заявката за споделяне на екрана на отдалеченото устройство изтече"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Колко време вече установената връзка чрез препредаване изчаква директната WebRTC връзка, преди да бъде използвана вместо нея. Увеличете, за да дадете повече време на бавна директна връзка; намалете, за да се премине по-бързо към препредаване в мрежи, където директна връзка е невъзможна. Оставете празно за стойността по подразбиране 2.5 секунди."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "Вашият собствен сървър използва некриптиран HTTP. Свържете се с администратора си, за да включи HTTPS."),
+
         ("api_server_empty_tip", "Когато полето „API сървър“ е празно, вашият собствен сървър по подразбиране използва HTTP. Свържете се с администратора си, за да включи HTTPS."),
+
         ("RustDesk storage", "Хранилище на MyDesk"),
+
         ("Other folders", "Други папки"),
+
         ("Choose which folder remote devices can access.", "Изберете до коя папка да имат достъп отдалечените устройства."),
+
         ("android-logs-folder-tip", "Изберете Android → media за съхраняване на файловете с дневници."),
+
         ("Choose folder", "Избор на папка"),
+
         ("Please select Android → media.", "Моля, изберете Android → media."),
+
         ("Trust duration (days)", "Срок на доверие (дни)"),
+
         ("Renew trust", "Подновяване на доверието"),
+
         ("install-directory-not-empty-tip", "Избраната папка не е празна. Инсталацията може да изтрие съществуващите данни. Препоръчително е да изберете друга папка."),
+
         ("Request approval", "Поискай одобрение"),
+
         ("Forever", "Завинаги"),
 
         ("username-login-disabled-oidc-unavailable", "Входът с потребителско име и парола е изключен и няма налични методи за вход чрез OIDC."),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "За безконтролен достъп в Wayland опитайте заснемане чрез DRM или използвайте X11, ако не работи."),
 
         ("login-wayland-drm-tip", "За достъп до екрана за влизане с Wayland опитайте заснемане чрез DRM или го превключете на X11."),
+
         ("Keyboard mode", "Режим на клавиатурата"),
+
         ("Enable Unicode input", "Разрешаване на въвеждане на Unicode"),
+
         ("unicode-input-tip", "Прихващане на Unicode текст, изпратен от инструменти като KeePassXC Auto-Type. Изисква източник на въвеждане 1."),
 
         ("Remote terminal access requires an active desktop session", "За отдалечен достъп до терминала е необходима активна сесия на работния плот"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "Използване на черен списък с IP адреси"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

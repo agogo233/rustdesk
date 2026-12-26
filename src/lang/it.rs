@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "L'ID è dichiarato dal client che si connette. Questo elenco riduce l'esposizione e non sostituisce la password o la 2FA"),
 
-        ("whitelist_cidr_tip", "È supportata la notazione CIDR, ad esempio 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "È supportata la notazione CIDR, ad esempio 203.0.113.0/24"),
 
         ("Continue", "Continua"),
 
@@ -1655,6 +1655,8 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Request approval", ""),
 
+        ("Forever", "Per sempre"),
+
         ("username-login-disabled-oidc-unavailable", "L'accesso con utente e password è disabilitato e non sono disponibili metodi di accesso OIDC."),
 
         ("Use DRM screen capture", "Usa cattura schermo DRM"),
@@ -1670,7 +1672,35 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable Unicode input", "Abilita input Unicode"),
 
         ("unicode-input-tip", "Cattura testo Unicode inviato da strumenti come KeePassXC Auto-Type. Richiede input sorgente 1."),
+
         ("Remote terminal access requires an active desktop session", "L'accesso al terminale remoto richiede una sessione desktop attiva"),
 
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", ""),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
    ].iter().cloned().collect();
 }

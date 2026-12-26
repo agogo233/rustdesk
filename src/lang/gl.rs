@@ -927,7 +927,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("View Mode", "Modo de visualización"),
 
-        ("verify_rustdesk_password_tip", "Verificar o contrasinal de MyDesk"),
+        ("verify_mydesk_password_tip", "Verificar o contrasinal de MyDesk"),
 
         ("No need to elevate", "Non é necesario elevar"),
 
@@ -1043,7 +1043,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Check for software update on startup", "Comprobar se hai actualizacións de software ao arrancar"),
 
-        ("upgrade_rustdesk_server_pro_to_{}_tip", "Por favor, anova MyDesk Server Pro á versión {} ou máis recente!"),
+        ("upgrade_mydesk_server_pro_to_{}_tip", "Por favor, anova MyDesk Server Pro á versión {} ou máis recente!"),
 
         ("pull_group_failed_tip", "Produciuse un fallo ao actualizar o grupo"),
 
@@ -1265,7 +1265,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Accessible devices", "Dispositivos accesíbeis"),
 
-        ("upgrade_remote_rustdesk_client_to_{}_tip", "Por favor, anova o cliente de MyDesk á versión {} ou máis recente no lado remoto!"),
+        ("upgrade_remote_mydesk_client_to_{}_tip", "Por favor, anova o cliente de MyDesk á versión {} ou máis recente no lado remoto!"),
 
         ("d3d_render_tip", "Cando se activa a renderización D3D, a pantalla de control remoto pode quedar en negro nalgúns equipos."),
 
@@ -1511,7 +1511,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "O ID é comunicado polo cliente que se conecta. Esta lista branca reduce a exposición e non substitúe o contrasinal nin o 2FA."),
 
-        ("whitelist_cidr_tip", "Admítese a notación CIDR, por exemplo: 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "Admítese a notación CIDR, por exemplo: 203.0.113.0/24"),
 
         ("Continue", "Continuar"),
 
@@ -1558,6 +1558,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Canto tempo agarda unha conexión de relé xa establecida pola conexión directa WebRTC antes de usarse no seu lugar. Auménteo para darlle máis tempo a unha conexión directa lenta; redúzao para recorrer antes ao relé en redes onde non é posible unha conexión directa. Déixeo baleiro para o valor predeterminado de 2.5 segundos."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1623,17 +1624,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "O teu servidor personalizado usa HTTP sen cifrar. Contacta co teu administrador para activar HTTPS."),
+
         ("api_server_empty_tip", "Co Servidor de API baleiro, o teu servidor personalizado usa HTTP de forma predeterminada. Contacta co teu administrador para activar HTTPS."),
+
         ("RustDesk storage", "Almacenamento de MyDesk"),
+
         ("Other folders", "Outros cartafoles"),
+
         ("Choose which folder remote devices can access.", "Elixe a que cartafol poden acceder os dispositivos remotos."),
+
         ("android-logs-folder-tip", "Elixe Android → media para gardar os ficheiros de rexistro."),
+
         ("Choose folder", "Elixir cartafol"),
+
         ("Please select Android → media.", "Selecciona Android → media."),
+
         ("Trust duration (days)", "Duración da confianza (días)"),
+
         ("Renew trust", "Renovar a confianza"),
+
         ("install-directory-not-empty-tip", "O cartafol seleccionado non está baleiro. A instalación pode eliminar os datos existentes. Considera escoller outro cartafol."),
+
         ("Request approval", "Solicitar aprobación"),
+
         ("Forever", "Para sempre"),
 
         ("username-login-disabled-oidc-unavailable", "O inicio de sesión con nome de usuario e contrasinal está desactivado e non hai métodos de inicio de sesión OIDC dispoñibles."),
@@ -1645,9 +1658,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Para acceso desatendido en Wayland, proba a captura de pantalla DRM ou usa X11 se non funciona."),
 
         ("login-wayland-drm-tip", "Para acceder á pantalla de inicio de sesión de Wayland, proba a captura DRM ou cámbiaa a X11."),
+
         ("Keyboard mode", "Modo de teclado"),
+
         ("Enable Unicode input", "Activar a entrada Unicode"),
+
         ("unicode-input-tip", "Capturar o texto Unicode enviado por ferramentas como KeePassXC Auto-Type. Require a fonte de entrada 1."),
+
         ("Remote terminal access requires an active desktop session", "Para acceder ao terminal de forma remota cómpre ter unha sesión de escritorio activa"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "Usar a lista de bloqueo de IP"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

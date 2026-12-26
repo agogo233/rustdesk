@@ -1,5 +1,5 @@
 diff --git a/build.py b/build.py
-index e4dd99b20..f510725d1 100755
+index e4dd99b20e..f510725d1c 100755
 --- a/build.py
 +++ b/build.py
 @@ -835,9 +835,7 @@ def build_flutter_dmg(version, features):
@@ -34,7 +34,7 @@ index e4dd99b20..f510725d1 100755
          system2('pip3 install -r requirements.txt')
          system2(
 diff --git a/flutter/ios/Runner.xcodeproj/project.pbxproj b/flutter/ios/Runner.xcodeproj/project.pbxproj
-index baf35a17a..8b1c3a421 100644
+index baf35a17a6..8b1c3a421b 100644
 --- a/flutter/ios/Runner.xcodeproj/project.pbxproj
 +++ b/flutter/ios/Runner.xcodeproj/project.pbxproj
 @@ -438,7 +438,7 @@
@@ -65,7 +65,7 @@ index baf35a17a..8b1c3a421 100644
  				STRIP_STYLE = "non-global";
  				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 diff --git a/flutter/ios/Runner/Info.plist b/flutter/ios/Runner/Info.plist
-index c2e86fd0c..4fe24b934 100644
+index c2e86fd0c6..4fe24b9348 100644
 --- a/flutter/ios/Runner/Info.plist
 +++ b/flutter/ios/Runner/Info.plist
 @@ -30,7 +30,7 @@
@@ -78,7 +78,7 @@ index c2e86fd0c..4fe24b934 100644
  			<array>
  				<string>mydesk</string>
 diff --git a/flutter/ios/exportOptions.plist b/flutter/ios/exportOptions.plist
-index 95d01ee5c..576313e83 100644
+index 95d01ee5cd..576313e833 100644
 --- a/flutter/ios/exportOptions.plist
 +++ b/flutter/ios/exportOptions.plist
 @@ -8,7 +8,7 @@
@@ -91,7 +91,7 @@ index 95d01ee5c..576313e83 100644
   </dict>
   </dict>
 diff --git a/flutter/linux/CMakeLists.txt b/flutter/linux/CMakeLists.txt
-index 8ad885941..f34ec74d1 100644
+index 8ad8859418..f34ec74d1b 100644
 --- a/flutter/linux/CMakeLists.txt
 +++ b/flutter/linux/CMakeLists.txt
 @@ -7,7 +7,7 @@ project(runner LANGUAGES C CXX)
@@ -104,7 +104,7 @@ index 8ad885941..f34ec74d1 100644
  # Explicitly opt into modern CMake behaviors to avoid warnings with recent
  # versions of CMake.
 diff --git a/flutter/macos/Runner.xcodeproj/project.pbxproj b/flutter/macos/Runner.xcodeproj/project.pbxproj
-index 232086b47..2ad9b44bb 100644
+index 232086b47c..2ad9b44bb7 100644
 --- a/flutter/macos/Runner.xcodeproj/project.pbxproj
 +++ b/flutter/macos/Runner.xcodeproj/project.pbxproj
 @@ -445,7 +445,7 @@
@@ -135,7 +135,7 @@ index 232086b47..2ad9b44bb 100644
  				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
  				"SWIFT_OBJC_BRIDGING_HEADER[arch=*]" = Runner/bridge_generated.h;
 diff --git a/flutter/macos/Runner/Configs/AppInfo.xcconfig b/flutter/macos/Runner/Configs/AppInfo.xcconfig
-index 9a6dba41c..64efaf5b9 100644
+index 9a6dba41c9..64efaf5b9f 100644
 --- a/flutter/macos/Runner/Configs/AppInfo.xcconfig
 +++ b/flutter/macos/Runner/Configs/AppInfo.xcconfig
 @@ -8,7 +8,7 @@
@@ -148,7 +148,7 @@ index 9a6dba41c..64efaf5b9 100644
  // The copyright displayed in application information
  PRODUCT_COPYRIGHT = Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved.
 diff --git a/flutter/macos/Runner/Info.plist b/flutter/macos/Runner/Info.plist
-index 76dca3080..e986881fe 100644
+index 76dca30803..e986881fe4 100644
 --- a/flutter/macos/Runner/Info.plist
 +++ b/flutter/macos/Runner/Info.plist
 @@ -26,7 +26,7 @@
@@ -161,7 +161,7 @@ index 76dca3080..e986881fe 100644
  			<array>
  				<string>mydesk</string>
 diff --git a/libs/portable/Cargo.toml b/libs/portable/Cargo.toml
-index 05c27bf9e..20026bd14 100644
+index 05c27bf9e7..20026bd144 100644
 --- a/libs/portable/Cargo.toml
 +++ b/libs/portable/Cargo.toml
 @@ -20,14 +20,13 @@ windows = { version = "0.61", features = [
@@ -186,7 +186,7 @@ index 05c27bf9e..20026bd14 100644
  
 +
 diff --git a/libs/portable/src/bin_reader.rs b/libs/portable/src/bin_reader.rs
-index ae41f890f..795b5db8e 100644
+index ae41f890fc..795b5db8e1 100644
 --- a/libs/portable/src/bin_reader.rs
 +++ b/libs/portable/src/bin_reader.rs
 @@ -17,7 +17,7 @@ const PACKAGE_RESOURCE_NAME: &str = "RDPKG";
@@ -199,7 +199,7 @@ index ae41f890f..795b5db8e 100644
  const BUF_SIZE: usize = 4096;
  
 diff --git a/libs/portable/src/main.rs b/libs/portable/src/main.rs
-index fdf18a6a9..ff02555ca 100644
+index fdf18a6a97..ff02555ca0 100644
 --- a/libs/portable/src/main.rs
 +++ b/libs/portable/src/main.rs
 @@ -19,8 +19,6 @@ const APP_METADATA_CONFIG: &str = "meta.toml";
@@ -260,7 +260,7 @@ index fdf18a6a9..ff02555ca 100644
          let src = RUNTIME_BROKER_EXE;
          let tgt = WIN_TOPMOST_INJECTED_PROCESS_EXE;
 diff --git a/res/pacman_install b/res/pacman_install
-index 09b8d20ee..00ec48004 100644
+index 09b8d20ee7..00ec480041 100644
 --- a/res/pacman_install
 +++ b/res/pacman_install
 @@ -44,4 +44,4 @@ post_remove() {

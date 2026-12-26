@@ -1,5 +1,5 @@
 diff --git a/src/platform/macos.rs b/src/platform/macos.rs
-index 0ef74a8da..cfd9cb211 100644
+index 0ef74a8da4..cfd9cb2112 100644
 --- a/src/platform/macos.rs
 +++ b/src/platform/macos.rs
 @@ -2,14 +2,7 @@
@@ -736,7 +736,7 @@ index 0ef74a8da..cfd9cb211 100644
  mod console_user_tests {
      use super::user_behind_root_owner;
 diff --git a/src/platform/privileges_scripts/agent.plist b/src/platform/privileges_scripts/agent.plist
-index b2221366f..749d256c4 100644
+index b2221366ff..749d256c40 100644
 --- a/src/platform/privileges_scripts/agent.plist
 +++ b/src/platform/privileges_scripts/agent.plist
 @@ -3,10 +3,10 @@
@@ -760,7 +760,7 @@ index b2221366f..749d256c4 100644
 +</plist>
 \ No newline at end of file
 diff --git a/src/platform/privileges_scripts/daemon.plist b/src/platform/privileges_scripts/daemon.plist
-index 57dcfcc62..4ecc9b90b 100644
+index 57dcfcc625..4ecc9b90bb 100644
 --- a/src/platform/privileges_scripts/daemon.plist
 +++ b/src/platform/privileges_scripts/daemon.plist
 @@ -3,10 +3,10 @@
@@ -784,7 +784,7 @@ index 57dcfcc62..4ecc9b90b 100644
 +</plist>
 \ No newline at end of file
 diff --git a/src/platform/privileges_scripts/install.scpt b/src/platform/privileges_scripts/install.scpt
-index fbab05b11..45b767848 100644
+index fbab05b11c..45b7678480 100644
 --- a/src/platform/privileges_scripts/install.scpt
 +++ b/src/platform/privileges_scripts/install.scpt
 @@ -1,20 +1,20 @@
@@ -817,7 +817,7 @@ index fbab05b11..45b767848 100644
 +end run
 \ No newline at end of file
 diff --git a/src/platform/privileges_scripts/uninstall.scpt b/src/platform/privileges_scripts/uninstall.scpt
-index 1e969ae7f..6967c8196 100644
+index 1e969ae7f4..6967c81962 100644
 --- a/src/platform/privileges_scripts/uninstall.scpt
 +++ b/src/platform/privileges_scripts/uninstall.scpt
 @@ -1,6 +1,5 @@
@@ -834,7 +834,7 @@ index 1e969ae7f..6967c8196 100644
 +do shell script sh with prompt "MyDesk wants to uninstall daemon and agent" with administrator privileges
 \ No newline at end of file
 diff --git a/src/platform/privileges_scripts/update.scpt b/src/platform/privileges_scripts/update.scpt
-index b2cc243d5..913317596 100644
+index b2cc243d54..9133175965 100644
 --- a/src/platform/privileges_scripts/update.scpt
 +++ b/src/platform/privileges_scripts/update.scpt
 @@ -1,82 +1,9 @@

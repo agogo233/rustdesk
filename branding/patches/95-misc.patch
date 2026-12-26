@@ -1,8 +1,8 @@
 diff --git a/Cargo.lock b/Cargo.lock
-index f6ba5b2e0..455cc8a29 100644
+index 9ec0cc2078..3578535c1d 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -6881,6 +6881,7 @@ version = "0.12.28"
+@@ -6879,6 +6879,7 @@ version = "0.12.28"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "eddd3ca559203180a307f12d114c268abf583f59b03cb906fd0b3ff8646c1147"
  dependencies = [
@@ -10,7 +10,7 @@ index f6ba5b2e0..455cc8a29 100644
   "base64 0.22.1",
   "bytes",
   "futures-channel",
-@@ -6909,6 +6910,7 @@ dependencies = [
+@@ -6907,6 +6908,7 @@ dependencies = [
   "tokio",
   "tokio-native-tls",
   "tokio-rustls",
@@ -19,11 +19,11 @@ index f6ba5b2e0..455cc8a29 100644
   "tower-http",
   "tower-service",
 diff --git a/Cargo.toml b/Cargo.toml
-index 9e5c695f7..f40a6f93d 100644
+index 149803d40b..c6169dff8b 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -270,7 +270,7 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990e
- webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
+@@ -273,7 +273,7 @@ webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990e
+ fsevent = { git = "https://github.com/rustdesk-org/fsevent-rust", rev = "c491027a537da2b968aaaebf670ae533a4230c40" }
  
  [package.metadata.winres]
 -LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
@@ -31,7 +31,7 @@ index 9e5c695f7..f40a6f93d 100644
  ProductName = "MyDesk"
  FileDescription = "MyDesk Remote Desktop"
  OriginalFilename = "mydesk.exe"
-@@ -291,7 +291,7 @@ tokio = { version = "1.44", features = ["test-util"] }
+@@ -294,7 +294,7 @@ tokio = { version = "1.44", features = ["test-util"] }
  
  [package.metadata.bundle]
  name = "MyDesk"
@@ -41,7 +41,7 @@ index 9e5c695f7..f40a6f93d 100644
  osx_minimum_system_version = "10.14"
  # View Camera needs NSCameraUsageDescription or macOS kills the process at the
 diff --git a/libs/remote_printer/src/lib.rs b/libs/remote_printer/src/lib.rs
-index dbb10bd01..8ddbebe04 100644
+index dbb10bd01e..8ddbebe04d 100644
 --- a/libs/remote_printer/src/lib.rs
 +++ b/libs/remote_printer/src/lib.rs
 @@ -7,7 +7,7 @@ pub use setup::{
@@ -54,7 +54,7 @@ index dbb10bd01..8ddbebe04 100644
  #[cfg(target_os = "windows")]
  fn get_printer_name(app_name: &str) -> Vec<u16> {
 diff --git a/libs/scrap/src/dxgi/mag.rs b/libs/scrap/src/dxgi/mag.rs
-index 6778a08f8..62309670f 100644
+index 6778a08f87..62309670f9 100644
 --- a/libs/scrap/src/dxgi/mag.rs
 +++ b/libs/scrap/src/dxgi/mag.rs
 @@ -692,3 +692,17 @@ impl CapturerMag {
@@ -76,7 +76,7 @@ index 6778a08f8..62309670f 100644
 +    }
 +}
 diff --git a/src/flutter_ffi.rs b/src/flutter_ffi.rs
-index c31dba8c0..11ffbc298 100644
+index 29cf6a9083..89003e961e 100644
 --- a/src/flutter_ffi.rs
 +++ b/src/flutter_ffi.rs
 @@ -27,11 +27,12 @@ use base::{
@@ -93,7 +93,7 @@ index c31dba8c0..11ffbc298 100644
  };
  
  pub type SessionID = uuid::Uuid;
-@@ -1239,6 +1240,10 @@ pub fn main_http_request(url: String, method: String, body: Option<String>, head
+@@ -1424,6 +1425,10 @@ pub fn main_http_request(url: String, method: String, body: Option<String>, head
  }
  
  pub fn main_get_local_option(key: String) -> SyncReturn<String> {
@@ -104,7 +104,7 @@ index c31dba8c0..11ffbc298 100644
      SyncReturn(get_local_option(key))
  }
  
-@@ -1282,6 +1287,11 @@ pub fn main_set_env(key: String, value: Option<String>) -> SyncReturn<()> {
+@@ -1495,6 +1500,11 @@ pub fn main_set_env(key: String, value: Option<String>) -> SyncReturn<()> {
  pub fn main_set_local_option(key: String, value: String) {
      let is_texture_render_key = key.eq(keys::OPTION_TEXTURE_RENDER);
      let is_d3d_render_key = key.eq(keys::OPTION_ALLOW_D3D_RENDER);
@@ -116,7 +116,7 @@ index c31dba8c0..11ffbc298 100644
      set_local_option(key, value.clone());
      let is_render_target =
          |session: &crate::flutter::FlutterSession| session.is_default() || session.is_view_camera();
-@@ -2819,12 +2829,36 @@ pub fn main_get_common(key: String) -> String {
+@@ -3064,12 +3074,36 @@ pub fn main_get_common(key: String) -> String {
                      format!("error:{}", e)
                  }
              }
@@ -158,7 +158,7 @@ index c31dba8c0..11ffbc298 100644
                  };
              }
              #[cfg(not(any(target_os = "windows", target_os = "macos")))]
-@@ -2856,27 +2890,6 @@ pub fn main_get_common_sync(key: String) -> SyncReturn<String> {
+@@ -3101,27 +3135,6 @@ pub fn main_get_common_sync(key: String) -> SyncReturn<String> {
      SyncReturn(main_get_common(key))
  }
  
@@ -186,7 +186,7 @@ index c31dba8c0..11ffbc298 100644
  pub fn main_set_common(_key: String, _value: String) {
      #[cfg(target_os = "windows")]
      if _key == "install-printer" && crate::platform::is_win_10_or_greater() {
-@@ -2912,94 +2925,96 @@ pub fn main_set_common(_key: String, _value: String) {
+@@ -3157,94 +3170,96 @@ pub fn main_set_common(_key: String, _value: String) {
      }
      #[cfg(any(target_os = "windows", target_os = "macos"))]
      {
@@ -357,7 +357,7 @@ index c31dba8c0..11ffbc298 100644
              }
          }
 diff --git a/src/lang.rs b/src/lang.rs
-index ed57a1ce8..e286e5a8d 100644
+index ed57a1ce82..e286e5a8d6 100644
 --- a/src/lang.rs
 +++ b/src/lang.rs
 @@ -274,7 +274,7 @@ pub fn translate_locale(name: String, locale: &str) -> String {
@@ -370,7 +370,7 @@ index ed57a1ce8..e286e5a8d 100644
                  && !name.starts_with("upgrade_mydesk_server_pro")
                  && name != "powered_by_me"
 diff --git a/src/platform/linux.rs b/src/platform/linux.rs
-index 3b805c447..24497d8e9 100644
+index f3cc0e96d2..25b8c954fe 100644
 --- a/src/platform/linux.rs
 +++ b/src/platform/linux.rs
 @@ -414,7 +414,10 @@ pub fn is_login_screen_wayland() -> bool {
@@ -407,7 +407,7 @@ index 3b805c447..24497d8e9 100644
              {
                  if !forced_display_server.is_empty() {
                      envs.push((
-@@ -2779,7 +2786,9 @@ mod desktop {
+@@ -2786,7 +2793,9 @@ mod desktop {
          fn adopt_wayland_tty_greeter(&mut self) {
              if self.tty_greeter
                  && !self.is_wayland()
@@ -419,10 +419,10 @@ index 3b805c447..24497d8e9 100644
                  && super::has_wayland_socket(&self.uid)
              {
 diff --git a/src/ui/index.tis b/src/ui/index.tis
-index 1c7956796..d16c54438 100644
+index f2f6ca2a75..c5944c43a1 100644
 --- a/src/ui/index.tis
 +++ b/src/ui/index.tis
-@@ -604,7 +604,7 @@ class MyIdMenu: Reactor.Component {
+@@ -605,7 +605,7 @@ class MyIdMenu: Reactor.Component {
              <div>Fingerprint: " + handler.get_fingerprint() + " \
              <div .link .custom-event url='https://mydesk.com/privacy.html'>" + translate("Privacy Statement") + "</div> \
              <div .link .custom-event url='https://mydesk.com'>" + translate("Website") + "</div> \
@@ -431,7 +431,7 @@ index 1c7956796..d16c54438 100644
              <br />" + handler.get_license() + " \
              <p style='font-weight: bold'>" + translate("Slogan_tip") + "</p>\
              </div>\
-@@ -685,7 +685,7 @@ function editDirectAccessPort() {
+@@ -686,7 +686,7 @@ function editDirectAccessPort() {
      var p0 = handler.get_option('direct-access-port');
      var greyStyle = is_opt_fixed ? grey_text_style : "";
      var port = p0 ? <input|text style={greyStyle} name='port' value={p0} disabled={is_opt_fixed ? "true" : "false"} /> :
@@ -441,7 +441,7 @@ index 1c7956796..d16c54438 100644
      msgbox(type_str, translate('Direct IP Access Settings'), <div .form .set-password>
              <div><span style={"width: 60px;" + greyStyle}>{translate('Port')}:</span>{port}</div>
 diff --git a/src/virtual_display_manager.rs b/src/virtual_display_manager.rs
-index 713002e78..e6979f949 100644
+index 713002e788..e6979f9492 100644
 --- a/src/virtual_display_manager.rs
 +++ b/src/virtual_display_manager.rs
 @@ -3,7 +3,7 @@ use hbb_common::{bail, ResultType};

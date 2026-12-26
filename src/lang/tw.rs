@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID 由對端客戶端回報。此白名單用於減少暴露面，不能取代密碼或 2FA。"),
 
-        ("whitelist_cidr_tip", "支援 CIDR 寫法，例如 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "支援 CIDR 寫法，例如 203.0.113.0/24"),
 
         ("Continue", "繼續"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "啟用 TCP 打洞"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "遠端裝置上的使用者拒絕了螢幕分享要求"),
 
         ("The screen sharing request timed out on the remote device", "遠端裝置上的螢幕分享要求逾時了"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "已經建立的中繼連線會等待直連的 WebRTC 多久，超過這個時間就改用中繼。調大可以讓較慢的直連有更多機會勝出；調小則在無法直連的網路上更快回退到中繼。留空表示使用預設值 2.5 秒。"),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "若要開始語音通話，請在「螢幕分享」頁面啟用「音訊錄製」。"),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "自訂伺服器正在使用未加密的 HTTP。請聯絡管理員啟用 HTTPS。"),
+
         ("api_server_empty_tip", "API 伺服器留空時，自訂伺服器預設使用 HTTP。請聯絡管理員啟用 HTTPS。"),
+
         ("RustDesk storage", "MyDesk 儲存空間"),
+
         ("Other folders", "其他資料夾"),
+
         ("Choose which folder remote devices can access.", "選擇允許遠端裝置存取的資料夾。"),
+
         ("android-logs-folder-tip", "請選擇 Android → media，用於儲存日誌。"),
+
         ("Choose folder", "選擇資料夾"),
+
         ("Please select Android → media.", "請選擇 Android → media。"),
+
         ("Trust duration (days)", "信任有效期（天）"),
+
         ("Renew trust", "延長信任期限"),
+
         ("install-directory-not-empty-tip", "所選資料夾不是空的。安裝可能刪除現有資料。建議選擇其他資料夾。"),
+
         ("Request approval", "請求批准"),
+
         ("Forever", "永久"),
 
         ("username-login-disabled-oidc-unavailable", "使用者名稱和密碼登入已停用，且沒有可用的 OIDC 登入方式。"),
@@ -1651,9 +1666,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "如需在 Wayland 上無人值守存取，請嘗試 DRM 擷取螢幕；若無法運作，請使用 X11。"),
 
         ("login-wayland-drm-tip", "如需存取 Wayland 登入畫面，請嘗試 DRM 擷取螢幕，或將其切換到 X11。"),
+
         ("Keyboard mode", "鍵盤模式"),
+
         ("Enable Unicode input", "啟用 Unicode 輸入"),
+
         ("unicode-input-tip", "擷取 KeePassXC 自動輸入等工具傳送的 Unicode 文字。需要使用輸入來源 1。"),
+
         ("Remote terminal access requires an active desktop session", "若要存取遠端終端機，必須有作用中的桌面工作階段"),
+
+        ("IP blacklisting", "IP 黑名單"),
+
+        ("ip_blacklist_tip", "黑名單中的 IP 和 CIDR 網段即使也在白名單中，仍會被拒絕存取。"),
+
+        ("Use IP blacklisting", "封鎖黑名單上的 IP 連線"),
+
+        ("MCP server", "MCP 伺服器"),
+
+        ("Enable MCP server", "啟用 MCP 伺服器"),
+
+        ("Running", "執行中"),
+
+        ("Starting...", "正在啟動..."),
+
+        ("MCP connection request", "MCP 連線請求"),
+
+        ("Agent control request", "Agent 控制請求"),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", "AI Agent 請求獨占控制 {}。在您重新接管之前，您的輸入將被封鎖。"),
+
+        ("AI agent is in control", "AI Agent 正在控制"),
+
+        ("Take over", "接管"),
+
+        ("mcp-server-tip", "允許 Claude 等 MCP 用戶端透過 MyDesk 控制遠端電腦。用戶端以 --mcp 參數啟動 MyDesk，不開放網路連接埠；每次連線與控制請求都需要您的核准。"),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

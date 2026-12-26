@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "O ID é informado pelo cliente que se conecta. A lista reduz a exposição e não substitui a senha ou o 2FA"),
 
-        ("whitelist_cidr_tip", "A notação CIDR é suportada, por exemplo 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "A notação CIDR é suportada, por exemplo 203.0.113.0/24"),
 
         ("Continue", "Continuar"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "Habilitar TCP hole punching"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "A solicitação de compartilhamento de tela foi recusada no dispositivo remoto"),
 
         ("The screen sharing request timed out on the remote device", "A solicitação de compartilhamento de tela expirou no dispositivo remoto"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Tempo que a conexão de retransmissão aguarda pela conexão direta WebRTC. Aumente para dar mais tempo a conexões lentas; diminua para usar o retransmissor mais cedo. Deixe vazio para usar o padrão de 2,5 segundos."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Para iniciar uma chamada de voz, ative \"Captura de áudio\" na página \"Compartilhar tela\"."),
+
         ("Keyboard shortcuts", "Atalhos de teclado"),
 
         ("Configure shortcuts...", "Configurar atalhos..."),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", "Desativado"),
 
         ("api_server_connection_tip", "Seu servidor personalizado está usando HTTP sem criptografia. Entre em contato com o administrador para habilitar HTTPS."),
+
         ("api_server_empty_tip", "Campo Servidor de API vazio: o servidor personalizado usa HTTP por padrão. Entre em contato com o administrador para habilitar HTTPS."),
+
         ("RustDesk storage", "Armazenamento do MyDesk"),
+
         ("Other folders", "Outras pastas"),
+
         ("Choose which folder remote devices can access.", "Escolha a pasta que os dispositivos remotos poderão acessar."),
+
         ("android-logs-folder-tip", "Selecione Android → media para armazenar os arquivos de log."),
+
         ("Choose folder", "Escolher pasta"),
+
         ("Please select Android → media.", "Selecione Android → media."),
+
         ("Trust duration (days)", "Duração da confiança (dias)"),
+
         ("Renew trust", "Renovar confiança"),
+
         ("install-directory-not-empty-tip", "A pasta selecionada não está vazia. A instalação pode excluir dados existentes. Considere escolher outra pasta."),
+
         ("Request approval", "Solicitar aprovação"),
+
         ("Forever", "Permanentemente"),
 
         ("username-login-disabled-oidc-unavailable", "O login com nome de usuário e senha está desativado e não há métodos de login OIDC disponíveis."),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Para acesso autônomo no Wayland, experimente a captura de tela DRM ou use o X11 se não funcionar."),
 
         ("login-wayland-drm-tip", "Para acessar a tela de login do Wayland, experimente a captura de tela DRM ou mude-a para o X11."),
+
         ("Keyboard mode", "Modo do teclado"),
+
         ("Enable Unicode input", "Habilitar entrada Unicode"),
+
         ("unicode-input-tip", "Captura texto Unicode enviado por ferramentas como o KeePassXC Auto-Type. Requer a fonte de entrada 1."),
 
         ("Remote terminal access requires an active desktop session", "O acesso remoto ao terminal requer uma sessão ativa da área de trabalho"),
+
+        ("IP blacklisting", "Lista de bloqueio de IP"),
+
+        ("ip_blacklist_tip", "IPs e sub-redes CIDR bloqueados são negados mesmo se estiverem na lista branca."),
+
+        ("Use IP blacklisting", "Utilizar a lista de bloqueio de IP"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

@@ -927,7 +927,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("View Mode", "Baxış rejimi"),
 
-        ("verify_rustdesk_password_tip", "MyDesk parolunu doğrula"),
+        ("verify_mydesk_password_tip", "MyDesk parolunu doğrula"),
 
         ("No need to elevate", "Səlahiyyəti yüksəltməyə ehtiyac yoxdur"),
 
@@ -1043,7 +1043,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Check for software update on startup", "Başlanğıcda proqram yeniləməsini yoxla"),
 
-        ("upgrade_rustdesk_server_pro_to_{}_tip", "MyDesk Server Pro-nu {} və ya daha yeni versiyaya yüksəldin!"),
+        ("upgrade_mydesk_server_pro_to_{}_tip", "MyDesk Server Pro-nu {} və ya daha yeni versiyaya yüksəldin!"),
 
         ("pull_group_failed_tip", "Qrupu yeniləmək alınmadı"),
 
@@ -1265,7 +1265,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Accessible devices", "Əlçatan cihazlar"),
 
-        ("upgrade_remote_rustdesk_client_to_{}_tip", "Uzaq tərəfdə MyDesk klientini {} və ya daha yeni versiyaya yüksəldin!"),
+        ("upgrade_remote_mydesk_client_to_{}_tip", "Uzaq tərəfdə MyDesk klientini {} və ya daha yeni versiyaya yüksəldin!"),
 
         ("d3d_render_tip", "D3D render aktiv olduqda bəzi kompüterlərdə uzaq idarəetmə ekranı qara ola bilər."),
 
@@ -1511,7 +1511,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID qoşulan klient tərəfindən bildirilir. Bu ağ siyahı riski azaldır, lakin parolu və ya 2FA-nı əvəz etmir."),
 
-        ("whitelist_cidr_tip", "CIDR yazılışı dəstəklənir, məsələn 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR yazılışı dəstəklənir, məsələn 203.0.113.0/24"),
 
         ("Continue", "Davam et"),
 
@@ -1558,6 +1558,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "Artıq qurulmuş ötürücü bağlantı birbaşa WebRTC bağlantısını nə qədər gözləyir, sonra onun əvəzinə istifadə olunur. Yavaş birbaşa bağlantıya daha çox vaxt vermək üçün artırın; birbaşa bağlantının mümkün olmadığı şəbəkələrdə ötürücüyə daha tez keçmək üçün azaldın. Standart 2.5 saniyə üçün boş buraxın."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1623,17 +1624,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "Fərdi serveriniz şifrələnməmiş HTTP istifadə edir. HTTPS-i aktivləşdirmək üçün administratorunuzla əlaqə saxlayın."),
+
         ("api_server_empty_tip", "«API serveri» boş olduqda fərdi serveriniz standart olaraq HTTP istifadə edir. HTTPS-i aktivləşdirmək üçün administratorunuzla əlaqə saxlayın."),
+
         ("RustDesk storage", "MyDesk yaddaşı"),
+
         ("Other folders", "Digər qovluqlar"),
+
         ("Choose which folder remote devices can access.", "Uzaq cihazların hansı qovluğa giriş edə biləcəyini seçin."),
+
         ("android-logs-folder-tip", "Jurnal fayllarını saxlamaq üçün Android → media seçin."),
+
         ("Choose folder", "Qovluq seç"),
+
         ("Please select Android → media.", "Zəhmət olmasa, Android → media seçin."),
+
         ("Trust duration (days)", "Etibar müddəti (gün)"),
+
         ("Renew trust", "Etibarı yenilə"),
+
         ("install-directory-not-empty-tip", "Seçilmiş qovluq boş deyil. Quraşdırma mövcud məlumatları silə bilər. Başqa qovluq seçməyiniz tövsiyə olunur."),
+
         ("Request approval", "Təsdiq istə"),
+
         ("Forever", "Həmişəlik"),
 
         ("username-login-disabled-oidc-unavailable", "İstifadəçi adı və parol ilə giriş deaktiv edilib və heç bir OIDC giriş üsulu mövcud deyil."),
@@ -1645,9 +1658,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Wayland-da nəzarətsiz giriş üçün DRM ekran çəkilişini sınayın, işləməzsə X11 işlədin."),
 
         ("login-wayland-drm-tip", "Wayland giriş ekranına daxil olmaq üçün DRM ekran çəkilişini sınayın və ya onu X11-ə keçirin."),
+
         ("Keyboard mode", "Klaviatura rejimi"),
+
         ("Enable Unicode input", "Unicode girişini aktivləşdir"),
+
         ("unicode-input-tip", "KeePassXC Auto-Type kimi alətlərin göndərdiyi Unicode mətnini tutun. Giriş mənbəyi 1 tələb olunur."),
+
         ("Remote terminal access requires an active desktop session", "Terminala uzaqdan daxil olmaq üçün aktiv masaüstü sessiyası tələb olunur"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "IP qara siyahısından istifadə et"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

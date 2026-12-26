@@ -1475,3 +1475,6 @@ Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=e4e17990ea83
 Cargo.toml	fsevent = { git = "https://github.com/rustdesk-org/fsevent-rust", rev = "c491027a537da2b968aaaebf670ae533a4230c40" }
 Cargo.lock	source = "git+https://github.com/rustdesk-org/fsevent-rust?rev=c491027a537da2b968aaaebf670ae533a4230c40#c491027a537da2b968aaaebf670ae533a4230c40"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/arboard#08845a50fe0cc0495010fbbfab6573247d3a993f"
+src/lang/sv.rs	        ("Keep RustDesk background service", "Behåll bakgrundstjänsten för MyDesk"),
+src/lang/sv.rs	        ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", "MyDesk kan inte nå skrivbordssessionen på fjärrenheten. Kontrollera att en skrivbordssession körs och att MyDesk kan använda den"),
+src/lang/sv.rs	        ("RustDesk could not obtain a usable screen from the XDG Desktop Portal, the PipeWire library may be too old", "MyDesk kunde inte hämta en användbar skärm från XDG Desktop Portal. PipeWire-biblioteket kan vara för gammalt"),

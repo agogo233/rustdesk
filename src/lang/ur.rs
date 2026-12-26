@@ -949,8 +949,6 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Update", "اپڈیٹ کریں"),
 
-        ("Enable", "فعال کریں"),
-
         ("resolution_original_tip", "اصل ریزولوشن"),
 
         ("resolution_fit_local_tip", "مقامی ریزولوشن کے مطابق"),
@@ -1321,6 +1319,12 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Save as", "حفظ کے طور پر"),
 
+        ("Export", "برآمد کریں"),
+
+        ("Export Logs", "لاگز برآمد کریں"),
+
+        ("Import Folder", "فولڈر درآمد کریں"),
+
         ("Copy to clipboard", "کلپ بورڈ پر کاپی کریں"),
 
         ("Enable remote printer", "ریموٹ پرنٹر کو فعال کریں"),
@@ -1453,16 +1457,6 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("preset-password-in-use-tip", "پہلے سے مقرر پاس ورڈ اس وقت استعمال میں ہے۔"),
 
-        ("terminal-clipboard-write-tip", "ٹرمنل میں ایک ایپ اس ڈیوائس کے کلپ بورڈ پر متن کاپی کرنا چاہتی ہے۔ اجازت دینے پر یہ اجازت تمام کنکشن کی ٹرمنل ایپس پر لاگو رہے گی جب تک آپ اسے ترتیبات میں بند نہ کر دیں۔ دستی کاپی اور پیسٹ متاثر نہیں ہوں گے۔"),
-
-        ("Allow terminal apps to copy to clipboard", "ٹرمنل ایپس کو کلپ بورڈ پر کاپی کرنے کی اجازت دیں"),
-
-        ("Export", "برآمد کریں"),
-
-        ("Export Logs", "لاگز برآمد کریں"),
-
-        ("Import Folder", "فولڈر درآمد کریں"),
-
         ("Enable privacy mode", "پرائیویسی موڈ فعال کریں"),
 
         ("allow-remote-toolbar-docking-any-edge", "ریموٹ ٹول بار کو ونڈو کے کسی بھی کنارے پر لگانے کی اجازت دیں"),
@@ -1521,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID کی اطلاع منسلک ہونے والا کلائنٹ خود دیتا ہے۔ یہ وائٹ لسٹ خطرے کو کم کرتی ہے، پاس ورڈ یا 2FA کا متبادل نہیں۔"),
 
-        ("whitelist_cidr_tip", "CIDR اشاریہ معاون ہے، مثلاً 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR اشاریہ معاون ہے، مثلاً 203.0.113.0/24"),
 
         ("Continue", "جاری رکھیں"),
 
@@ -1533,6 +1527,12 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("sync-clipboard-between-sessions-tip", "ایک ریموٹ سیشن میں کاپی کیا گیا متن یا تصاویر آپ کے دیگر منسلک سیشنز کے کلپ بورڈ پر بھی بھیجی جاتی ہیں۔"),
 
+        ("terminal-clipboard-write-tip", "ٹرمنل میں ایک ایپ اس ڈیوائس کے کلپ بورڈ پر متن کاپی کرنا چاہتی ہے۔ اجازت دینے پر یہ اجازت تمام کنکشن کی ٹرمنل ایپس پر لاگو رہے گی جب تک آپ اسے ترتیبات میں بند نہ کر دیں۔ دستی کاپی اور پیسٹ متاثر نہیں ہوں گے۔"),
+
+        ("Allow terminal apps to copy to clipboard", "ٹرمنل ایپس کو کلپ بورڈ پر کاپی کرنے کی اجازت دیں"),
+
+        ("Enable", "فعال کریں"),
+
         ("Reuse one connection for port forwarding", "پورٹ فارورڈنگ کے لیے ایک ہی کنکشن دوبارہ استعمال کریں"),
 
         ("port-forward-mux-tip", "ایک پورٹ فارورڈنگ کے تمام کنکشن دوسرے کمپیوٹر کے ساتھ بنے ایک ہی کنکشن سے گزرتے ہیں، ہر ایک کے لیے دوبارہ منسلک ہو کر لاگ اِن کرنے کے بجائے۔"),
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "TCP ہول پنچنگ کو فعال کریں"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "ریموٹ ڈیوائس پر اسکرین شیئرنگ کی درخواست مسترد کر دی گئی"),
 
         ("The screen sharing request timed out on the remote device", "ریموٹ ڈیوائس پر اسکرین شیئرنگ کی درخواست کا وقت ختم ہو گیا"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "پہلے سے قائم ریلے کنکشن براہ راست WebRTC کنکشن کا کتنی دیر انتظار کرتا ہے، اس کے بعد اس کی جگہ استعمال ہوتا ہے۔ سست براہ راست کنکشن کو مزید وقت دینے کے لیے بڑھائیں؛ ان نیٹ ورکس پر جہاں براہ راست کنکشن ممکن نہیں، جلد ریلے پر جانے کے لیے کم کریں۔ پہلے سے طے شدہ 2.5 سیکنڈ کے لیے خالی چھوڑ دیں۔"),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "آپ کا کسٹم سرور غیر خفیہ کردہ HTTP استعمال کرتا ہے۔ HTTPS فعال کرنے کے لیے اپنے ایڈمنسٹریٹر سے رابطہ کریں۔"),
+
         ("api_server_empty_tip", "\"اے پی آئی سرور\" خالی ہونے پر آپ کا کسٹم سرور بطور ڈیفالٹ HTTP استعمال کرتا ہے۔ HTTPS فعال کرنے کے لیے اپنے ایڈمنسٹریٹر سے رابطہ کریں۔"),
+
         ("RustDesk storage", "MyDesk اسٹوریج"),
+
         ("Other folders", "دیگر فولڈرز"),
+
         ("Choose which folder remote devices can access.", "منتخب کریں کہ ریموٹ ڈیوائسز کس فولڈر تک رسائی حاصل کر سکتی ہیں۔"),
+
         ("android-logs-folder-tip", "لاگ فائلیں محفوظ کرنے کے لیے Android → media منتخب کریں۔"),
+
         ("Choose folder", "فولڈر منتخب کریں"),
+
         ("Please select Android → media.", "براہ کرم Android → media منتخب کریں۔"),
+
         ("Trust duration (days)", "اعتماد کی مدت (دن)"),
+
         ("Renew trust", "اعتماد کی تجدید کریں"),
+
         ("install-directory-not-empty-tip", "منتخب فولڈر خالی نہیں ہے۔ انسٹالیشن موجودہ ڈیٹا کو حذف کر سکتی ہے۔ کوئی دوسرا فولڈر منتخب کرنے پر غور کریں۔"),
+
         ("Request approval", "منظوری کی درخواست کریں"),
+
         ("Forever", "ہمیشہ کے لیے"),
 
         ("username-login-disabled-oidc-unavailable", "صارف نام اور پاس ورڈ کے ذریعے لاگ ان غیر فعال ہے اور OIDC کے ذریعے لاگ ان کا کوئی طریقہ دستیاب نہیں ہے۔"),
@@ -1651,9 +1666,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Wayland پر بغیر نگرانی رسائی کے لیے DRM اسکرین کیپچر آزمائیں، کام نہ کرے تو X11 استعمال کریں۔"),
 
         ("login-wayland-drm-tip", "Wayland لاگ ان اسکرین تک رسائی کے لیے DRM اسکرین کیپچر آزمائیں یا اسے X11 پر منتقل کریں۔"),
+
         ("Keyboard mode", "کی بورڈ موڈ"),
+
         ("Enable Unicode input", "Unicode ان پٹ کو فعال کریں"),
+
         ("unicode-input-tip", "KeePassXC Auto-Type جیسے ٹولز کے بھیجے گئے Unicode متن کو کیپچر کریں۔ ان پٹ کا ماخذ 1 درکار ہے۔"),
+
         ("Remote terminal access requires an active desktop session", "ٹرمینل تک ریموٹ رسائی کے لیے ایک فعال ڈیسک ٹاپ سیشن درکار ہے"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "بلاک شدہ IP پتوں کی فہرست استعمال کریں"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

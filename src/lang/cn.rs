@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID 由对端客户端上报，白名单用于减少暴露面，不能替代密码或 2FA"),
 
-        ("whitelist_cidr_tip", "支持 CIDR 写法，例如 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "支持 CIDR 写法，例如 203.0.113.0/24"),
 
         ("Continue", "继续"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "启用 TCP 打洞"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "远程设备上的用户拒绝了屏幕共享请求"),
 
         ("The screen sharing request timed out on the remote device", "远程设备上的屏幕共享请求超时了"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "已经建立的中继连接会等待直连的 WebRTC 多久，超过这个时间就改用中继。调大可以让较慢的直连有更多机会胜出；调小则在无法直连的网络上更快回落到中继。留空表示使用默认值 2.5 秒。"),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "开始语音通话前请在\"共享屏幕\"页面启用\"音频录制\"。"),
+
         ("Keyboard shortcuts", "键盘快捷键"),
 
         ("Configure shortcuts...", "配置快捷键..."),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", "关"),
 
         ("api_server_connection_tip", "自定义服务器正在使用未加密的 HTTP。请联系管理员启用 HTTPS。"),
+
         ("api_server_empty_tip", "API 服务器留空时，自定义服务器默认使用 HTTP。请联系管理员启用 HTTPS。"),
+
         ("RustDesk storage", "MyDesk 存储空间"),
+
         ("Other folders", "其他文件夹"),
+
         ("Choose which folder remote devices can access.", "选择允许远程设备访问的文件夹。"),
+
         ("android-logs-folder-tip", "请选择 Android → media，用于保存日志。"),
+
         ("Choose folder", "选择文件夹"),
+
         ("Please select Android → media.", "请选择 Android → media。"),
+
         ("Trust duration (days)", "信任有效期（天）"),
+
         ("Renew trust", "延长信任有效期"),
+
         ("install-directory-not-empty-tip", "所选文件夹不为空。安装可能删除现有数据。建议选择其他文件夹。"),
+
         ("Request approval", "请求批准"),
+
         ("Forever", "永久"),
 
         ("username-login-disabled-oidc-unavailable", "用户名和密码登录已禁用，且没有可用的 OIDC 登录方式。"),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "如需在 Wayland 上无人值守访问，请尝试 DRM 捕获屏幕；如果不起作用，请使用 X11。"),
 
         ("login-wayland-drm-tip", "如需访问 Wayland 登录界面，请尝试 DRM 捕获屏幕，或将其切换到 X11。"),
+
         ("Keyboard mode", "键盘模式"),
+
         ("Enable Unicode input", "启用 Unicode 输入"),
+
         ("unicode-input-tip", "捕获 KeePassXC 自动输入等工具发送的 Unicode 文本。需要使用输入源 1。"),
 
         ("Remote terminal access requires an active desktop session", "访问远程终端需要一个活动的桌面会话"),
+
+        ("IP blacklisting", "IP 黑名单"),
+
+        ("ip_blacklist_tip", "黑名单中的 IP 和 CIDR 网段即使在白名单中也会被拒绝访问。"),
+
+        ("Use IP blacklisting", "阻止黑名单上的 IP 访问"),
+
+        ("MCP server", "MCP 服务器"),
+
+        ("Enable MCP server", "启用 MCP 服务器"),
+
+        ("Running", "运行中"),
+
+        ("Starting...", "正在启动..."),
+
+        ("MCP connection request", "MCP 连接请求"),
+
+        ("Agent control request", "Agent 控制请求"),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", "AI Agent 请求独占控制 {}。在你重新接管之前，你的输入将被屏蔽。"),
+
+        ("AI agent is in control", "AI Agent 正在控制"),
+
+        ("Take over", "接管"),
+
+        ("mcp-server-tip", "允许 Claude 等 MCP 客户端通过 MyDesk 控制远程电脑。客户端以 --mcp 参数启动 MyDesk，不开放网络端口；每次连接和控制请求都需要你的批准。"),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", "MCP 客户端想要连接到 {} 并获得初始控制权。在您接管前，您的输入将被阻止。是否允许？"),
     ].iter().cloned().collect();
 }
 

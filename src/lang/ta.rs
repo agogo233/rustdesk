@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "இணைக்கும் கிளையண்டே ID-ஐ தெரிவிக்கிறது. அனுமதிப்பட்டியல் வெளிப்பாட்டைக் குறைக்கிறது; கடவுச்சொல் அல்லது 2FA-க்கு மாற்றாகாது"),
 
-        ("whitelist_cidr_tip", "CIDR குறியீடு ஆதரிக்கப்படுகிறது, எடுத்துக்காட்டாக 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR குறியீடு ஆதரிக்கப்படுகிறது, எடுத்துக்காட்டாக 203.0.113.0/24"),
 
         ("Continue", "தொடர்க"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "TCP hole punching இயக்கு"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "தொலைநிலை சாதனத்தில் திரை பகிர்வு கோரிக்கை நிராகரிக்கப்பட்டது"),
 
         ("The screen sharing request timed out on the remote device", "தொலைநிலை சாதனத்தில் திரை பகிர்வு கோரிக்கையின் நேரம் முடிந்தது"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "ஏற்கனவே நிறுவப்பட்ட ரிலே இணைப்பு நேரடி WebRTC இணைப்புக்காக எவ்வளவு நேரம் காத்திருக்கிறது, அதன் பிறகு அதற்குப் பதிலாகப் பயன்படுத்தப்படுகிறது. மெதுவான நேரடி இணைப்புக்கு அதிக நேரம் வழங்க அதிகரிக்கவும்; நேரடி இணைப்பு சாத்தியமில்லாத பிணையங்களில் விரைவாக ரிலேக்கு மாற குறைக்கவும். இயல்புநிலை 2.5 வினாடிகளுக்கு காலியாக விடவும்."),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "உங்கள் தனிப்பயன் சர்வர் மறைகுறியாக்கப்படாத HTTP-ஐப் பயன்படுத்துகிறது. HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
+
         ("api_server_empty_tip", "API சர்வர் காலியாக இருக்கும்போது, உங்கள் தனிப்பயன் சர்வர் இயல்பாக HTTP-ஐப் பயன்படுத்தும். HTTPS-ஐ இயக்க உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்."),
+
         ("RustDesk storage", "MyDesk சேமிப்பகம்"),
+
         ("Other folders", "பிற கோப்புறைகள்"),
+
         ("Choose which folder remote devices can access.", "தொலைநிலைச் சாதனங்கள் எந்தக் கோப்புறையை அணுகலாம் என்பதைத் தேர்ந்தெடுக்கவும்."),
+
         ("android-logs-folder-tip", "பதிவுக் கோப்புகளைச் சேமிக்க Android → media என்பதைத் தேர்ந்தெடுக்கவும்."),
+
         ("Choose folder", "கோப்புறையைத் தேர்ந்தெடு"),
+
         ("Please select Android → media.", "Android → media என்பதைத் தேர்ந்தெடுக்கவும்."),
+
         ("Trust duration (days)", "நம்பிக்கைக் காலம் (நாட்கள்)"),
+
         ("Renew trust", "நம்பிக்கையைப் புதுப்பி"),
+
         ("install-directory-not-empty-tip", "தேர்ந்தெடுக்கப்பட்ட கோப்புறை காலியாக இல்லை. நிறுவல் ஏற்கனவே உள்ள தரவை நீக்கக்கூடும். வேறு கோப்புறையைத் தேர்ந்தெடுப்பது நல்லது."),
+
         ("Request approval", "ஒப்புதல் கோரவும்"),
+
         ("Forever", "என்றென்றும்"),
 
         ("username-login-disabled-oidc-unavailable", "பயனர்பெயர் மற்றும் கடவுச்சொல் மூலம் உள்நுழைவது முடக்கப்பட்டுள்ளது, மேலும் OIDC உள்நுழைவு முறைகள் எதுவும் கிடைக்கவில்லை."),
@@ -1651,11 +1666,42 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Wayland இல் கவனிப்பற்ற அணுகலுக்கு DRM திரைப் பிடிப்பை முயற்சிக்கவும், வேலை செய்யாவிட்டால் X11 ஐப் பயன்படுத்தவும்."),
 
         ("login-wayland-drm-tip", "Wayland உள்நுழைவுத் திரையை அணுக DRM திரைப் பிடிப்பை முயற்சிக்கவும் அல்லது அதை X11 க்கு மாற்றவும்."),
+
         ("Keyboard mode", "விசைப்பலகை முறை"),
+
         ("Enable Unicode input", "Unicode உள்ளீட்டை இயக்கு"),
+
         ("unicode-input-tip", "KeePassXC Auto-Type போன்ற கருவிகள் அனுப்பும் Unicode உரையைப் பிடிக்கவும். உள்ளீட்டு மூலம் 1 தேவை."),
 
         ("Remote terminal access requires an active desktop session", "முனையத்தைத் தொலைவிலிருந்து அணுக, செயலில் உள்ள டெஸ்க்டாப் அமர்வு தேவை"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "தடுக்கப்பட்ட IP முகவரிகளின் பட்டியலைப் பயன்படுத்து"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 

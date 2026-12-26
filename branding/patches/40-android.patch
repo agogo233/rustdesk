@@ -1,5 +1,5 @@
 diff --git a/flutter/android/app/build.gradle b/flutter/android/app/build.gradle
-index 07f029cf5..1cf7d257b 100644
+index 07f029cf54..1cf7d257b2 100644
 --- a/flutter/android/app/build.gradle
 +++ b/flutter/android/app/build.gradle
 @@ -82,7 +82,7 @@ protobuf {
@@ -45,7 +45,7 @@ index 07f029cf5..1cf7d257b 100644
      implementation "rustls:rustls-platform-verifier:0.1.1"
  }
 diff --git a/flutter/android/app/src/debug/AndroidManifest.xml b/flutter/android/app/src/debug/AndroidManifest.xml
-index 64d68a588..b6b50ef23 100644
+index 64d68a5881..b6b50ef23d 100644
 --- a/flutter/android/app/src/debug/AndroidManifest.xml
 +++ b/flutter/android/app/src/debug/AndroidManifest.xml
 @@ -1,5 +1,5 @@
@@ -56,7 +56,7 @@ index 64d68a588..b6b50ef23 100644
           to allow setting breakpoints, to provide hot reload, etc.
      -->
 diff --git a/flutter/android/app/src/main/AndroidManifest.xml b/flutter/android/app/src/main/AndroidManifest.xml
-index 84e7c8095..7a4f26d17 100644
+index 84e7c80958..7a4f26d17f 100644
 --- a/flutter/android/app/src/main/AndroidManifest.xml
 +++ b/flutter/android/app/src/main/AndroidManifest.xml
 @@ -1,7 +1,7 @@
@@ -78,7 +78,7 @@ index 84e7c8095..7a4f26d17 100644
          </receiver>
  
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/AudioRecordHandle.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/AudioRecordHandle.kt
-index b88f80386..ae6e8d6a3 100644
+index b88f803868..ae6e8d6a3a 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/AudioRecordHandle.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/AudioRecordHandle.kt
 @@ -1,4 +1,4 @@
@@ -88,7 +88,7 @@ index b88f80386..ae6e8d6a3 100644
  import ffi.FFI
  
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/BootReceiver.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/BootReceiver.kt
-index c212b791f..1e124a216 100644
+index c212b791fc..1e124a216c 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/BootReceiver.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/BootReceiver.kt
 @@ -1,4 +1,4 @@
@@ -107,7 +107,7 @@ index c212b791f..1e124a216 100644
  class BootReceiver : BroadcastReceiver() {
      private val logTag = "tagBootReceiver"
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentDescriptors.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentDescriptors.kt
-index 764bec43b..bbdd67d67 100644
+index 764bec43b8..bbdd67d673 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentDescriptors.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentDescriptors.kt
 @@ -1,4 +1,4 @@
@@ -117,7 +117,7 @@ index 764bec43b..bbdd67d67 100644
  import android.os.ParcelFileDescriptor
  import org.json.JSONObject
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentLogs.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentLogs.kt
-index ae6886fba..351655243 100644
+index ae6886fbaa..3516552439 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentLogs.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentLogs.kt
 @@ -1,4 +1,4 @@
@@ -127,7 +127,7 @@ index ae6886fba..351655243 100644
  import android.content.Context
  import android.content.Intent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentPicker.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentPicker.kt
-index 51357b70a..3e6c59d59 100644
+index 51357b70a4..3e6c59d59d 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentPicker.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentPicker.kt
 @@ -1,4 +1,4 @@
@@ -137,7 +137,7 @@ index 51357b70a..3e6c59d59 100644
  import android.app.Activity
  import android.content.Intent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentStorage.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentStorage.kt
-index 36dc13efe..e3fd5489a 100644
+index 36dc13efe4..e3fd5489a4 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentStorage.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentStorage.kt
 @@ -1,4 +1,4 @@
@@ -147,7 +147,7 @@ index 36dc13efe..e3fd5489a 100644
  import android.content.Context
  import android.content.Intent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentTree.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentTree.kt
-index d39169e6f..aaf883e65 100644
+index d39169e6f7..aaf883e655 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentTree.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/DocumentTree.kt
 @@ -1,4 +1,4 @@
@@ -157,7 +157,7 @@ index d39169e6f..aaf883e65 100644
  import android.content.Context
  import android.net.Uri
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/FloatingWindowService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/FloatingWindowService.kt
-index 908428ff0..772e3c5cc 100644
+index 908428ff02..772e3c5cc2 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/FloatingWindowService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/FloatingWindowService.kt
 @@ -1,4 +1,4 @@
@@ -167,7 +167,7 @@ index 908428ff0..772e3c5cc 100644
  import android.annotation.SuppressLint
  import android.app.PendingIntent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
-index 3e5dc575d..1de9dd4cd 100644
+index 3e5dc575d8..1de9dd4cd5 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/InputService.kt
 @@ -1,4 +1,4 @@
@@ -186,7 +186,7 @@ index 3e5dc575d..1de9dd4cd 100644
              textToCommit = keyEvent.getSeq()
          } else if (keyboardMode == KeyboardMode.Legacy) {
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
-index 8946e8ca8..975032cef 100644
+index 8946e8ca80..975032cef1 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainActivity.kt
 @@ -1,4 +1,4 @@
@@ -196,7 +196,7 @@ index 8946e8ca8..975032cef 100644
  /**
   * Handle events from flutter
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainApplication.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainApplication.kt
-index 7ee8be2af..b6d75005f 100644
+index 7ee8be2af8..b6d75005f9 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainApplication.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainApplication.kt
 @@ -1,4 +1,4 @@
@@ -206,7 +206,7 @@ index 7ee8be2af..b6d75005f 100644
  import android.app.Application
  import android.util.Log
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
-index 3979e1fd1..736a34604 100644
+index cd09e2c1cd..d342977969 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/MainService.kt
 @@ -1,4 +1,4 @@
@@ -215,7 +215,7 @@ index 3979e1fd1..736a34604 100644
  
  import ffi.FFI
  
-@@ -646,7 +646,7 @@ class MainService : Service() {
+@@ -649,7 +649,7 @@ class MainService : Service() {
              virtualDisplay?.release()
          }
          // surface needs to be release after `imageReader.close()` to imageReader access released surface
@@ -224,7 +224,7 @@ index 3979e1fd1..736a34604 100644
          imageReader?.close()
          imageReader = null
          videoEncoder?.let {
-@@ -659,7 +659,7 @@ class MainService : Service() {
+@@ -662,7 +662,7 @@ class MainService : Service() {
          }
          videoEncoder = null
          // surface needs to be release after `imageReader.close()` to imageReader access released surface
@@ -234,7 +234,7 @@ index 3979e1fd1..736a34604 100644
  
          // release audio
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/PermissionRequestTransparentActivity.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/PermissionRequestTransparentActivity.kt
-index 0464962ca..688ca4f07 100644
+index 0464962ca2..688ca4f07a 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/PermissionRequestTransparentActivity.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/PermissionRequestTransparentActivity.kt
 @@ -1,4 +1,4 @@
@@ -244,7 +244,7 @@ index 0464962ca..688ca4f07 100644
  import android.app.Activity
  import android.content.Intent
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/RdClipboardManager.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/RdClipboardManager.kt
-index fc50c3750..5257d6c44 100644
+index fc50c37507..5257d6c44e 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/RdClipboardManager.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/RdClipboardManager.kt
 @@ -1,4 +1,4 @@
@@ -254,7 +254,7 @@ index fc50c3750..5257d6c44 100644
  import java.nio.ByteBuffer
  import java.util.Timer
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/VolumeController.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/VolumeController.kt
-index be30b653e..5e0dfa344 100644
+index be30b653e0..5e0dfa344f 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/VolumeController.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/VolumeController.kt
 @@ -1,4 +1,4 @@
@@ -264,7 +264,7 @@ index be30b653e..5e0dfa344 100644
  // Inspired by https://github.com/yosemiteyss/flutter_volume_controller/blob/main/android/src/main/kotlin/com/yosemiteyss/flutter_volume_controller/VolumeController.kt
  
 diff --git a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/common.kt b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/common.kt
-index b59dca945..4891bf1dd 100644
+index b59dca945b..4891bf1dd5 100644
 --- a/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/common.kt
 +++ b/flutter/android/app/src/main/kotlin/com/mydesk/mydesk/common.kt
 @@ -1,4 +1,4 @@
@@ -274,7 +274,7 @@ index b59dca945..4891bf1dd 100644
  import android.Manifest.permission.*
  import android.annotation.SuppressLint
 diff --git a/flutter/android/app/src/main/kotlin/ffi.kt b/flutter/android/app/src/main/kotlin/ffi.kt
-index ef21b658a..5776fe444 100644
+index ef21b658aa..5776fe444f 100644
 --- a/flutter/android/app/src/main/kotlin/ffi.kt
 +++ b/flutter/android/app/src/main/kotlin/ffi.kt
 @@ -5,7 +5,7 @@ package ffi
@@ -287,7 +287,7 @@ index ef21b658a..5776fe444 100644
  object FFI {
      init {
 diff --git a/flutter/android/app/src/main/res/values/strings.xml b/flutter/android/app/src/main/res/values/strings.xml
-index 52007e28a..d0f995e24 100644
+index 52007e28a4..d0f995e246 100644
 --- a/flutter/android/app/src/main/res/values/strings.xml
 +++ b/flutter/android/app/src/main/res/values/strings.xml
 @@ -1,5 +1,5 @@
@@ -298,7 +298,7 @@ index 52007e28a..d0f995e24 100644
      <string name="foreground_service_special_use_subtype">Keeps the MyDesk remote desktop host available for authorized unattended connections and foreground notifications without starting screen capture before user approval.</string>
  </resources>
 diff --git a/flutter/android/app/src/profile/AndroidManifest.xml b/flutter/android/app/src/profile/AndroidManifest.xml
-index 64d68a588..b6b50ef23 100644
+index 64d68a5881..b6b50ef23d 100644
 --- a/flutter/android/app/src/profile/AndroidManifest.xml
 +++ b/flutter/android/app/src/profile/AndroidManifest.xml
 @@ -1,5 +1,5 @@
@@ -309,7 +309,7 @@ index 64d68a588..b6b50ef23 100644
           to allow setting breakpoints, to provide hot reload, etc.
      -->
 diff --git a/flutter/android/build.gradle b/flutter/android/build.gradle
-index 5733740c2..eaede1bdb 100644
+index 5733740c20..eaede1bdbb 100644
 --- a/flutter/android/build.gradle
 +++ b/flutter/android/build.gradle
 @@ -1,3 +1,14 @@
@@ -344,7 +344,7 @@ index 5733740c2..eaede1bdb 100644
 +}
 \ No newline at end of file
 diff --git a/flutter/lib/mobile/pages/settings_page.dart b/flutter/lib/mobile/pages/settings_page.dart
-index 95fd7061d..b6682586c 100644
+index 9067c039ba..05e23e9fee 100644
 --- a/flutter/lib/mobile/pages/settings_page.dart
 +++ b/flutter/lib/mobile/pages/settings_page.dart
 @@ -73,7 +73,6 @@ class _SettingsState extends State<SettingsPage> with WidgetsBindingObserver {
@@ -355,7 +355,7 @@ index 95fd7061d..b6682586c 100644
    var _showTerminalExtraKeys = false;
    var _floatingWindowDisabled = false;
    var _keepScreenOn = KeepScreenOn.duringControlled; // relay on floating window
-@@ -190,13 +189,6 @@ class _SettingsState extends State<SettingsPage> with WidgetsBindingObserver {
+@@ -192,13 +191,6 @@ class _SettingsState extends State<SettingsPage> with WidgetsBindingObserver {
          _enableStartOnBoot = enableStartOnBoot;
        }
  
@@ -402,7 +402,7 @@ index 95fd7061d..b6682586c 100644
              },
              child: Padding(
 diff --git a/flutter/test/api_server_warning_test.dart b/flutter/test/api_server_warning_test.dart
-index d93f043b5..e769e1e08 100644
+index d93f043b57..e769e1e089 100644
 --- a/flutter/test/api_server_warning_test.dart
 +++ b/flutter/test/api_server_warning_test.dart
 @@ -10,9 +10,9 @@ void main() {

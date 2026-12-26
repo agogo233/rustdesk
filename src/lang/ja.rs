@@ -1515,7 +1515,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("id_whitelist_caveat_tip", "ID は接続するクライアントから申告されます。ホワイトリストは露出を減らすもので、パスワードや 2FA の代わりにはなりません"),
 
-        ("whitelist_cidr_tip", "CIDR 表記に対応しています。例: 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR 表記に対応しています。例: 203.0.113.0/24"),
 
         ("Continue", "続行"),
 
@@ -1542,7 +1542,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Enable TCP hole punching", "TCP ホールパンチを有効化する"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "リモート端末で画面共有の要求が拒否されました"),
 
         ("The screen sharing request timed out on the remote device", "リモート端末で画面共有の要求がタイムアウトしました"),
@@ -1564,6 +1566,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("relay-fallback-delay-tip", "すでに確立された中継接続が、直接の WebRTC 接続をどれだけ待ってから代わりに使用されるかを指定します。値を大きくすると遅い直接接続に時間を与えられ、小さくすると直接接続できないネットワークで早く中継に切り替わります。空欄にすると既定値の 2.5 秒になります。"),
 
         ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1629,17 +1632,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("Off", ""),
 
         ("api_server_connection_tip", "カスタムサーバーは暗号化されていない HTTP を使用しています。HTTPS を有効にするには管理者に連絡してください。"),
+
         ("api_server_empty_tip", "API サーバーが空の場合、カスタムサーバーは既定で HTTP を使用します。HTTPS を有効にするには管理者に連絡してください。"),
+
         ("RustDesk storage", "MyDesk ストレージ"),
+
         ("Other folders", "その他のフォルダー"),
+
         ("Choose which folder remote devices can access.", "リモートデバイスがアクセスできるフォルダーを選択してください。"),
+
         ("android-logs-folder-tip", "ログファイルを保存するには Android → media を選択してください。"),
+
         ("Choose folder", "フォルダーを選択"),
+
         ("Please select Android → media.", "Android → media を選択してください。"),
+
         ("Trust duration (days)", "信頼期間 (日)"),
+
         ("Renew trust", "信頼を更新"),
+
         ("install-directory-not-empty-tip", "選択したフォルダーは空ではありません。インストールにより既存のデータが削除される可能性があります。別のフォルダーを選択することをおすすめします。"),
+
         ("Request approval", "承認を要求"),
+
         ("Forever", "無期限"),
 
         ("username-login-disabled-oidc-unavailable", "ユーザー名とパスワードによるログインは無効になっており、利用可能な OIDC ログイン方法がありません。"),
@@ -1651,9 +1666,41 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
         ("wayland-drm-tip", "Wayland で無人アクセスを行うには DRM 画面キャプチャを試し、動作しない場合は X11 を使用してください。"),
 
         ("login-wayland-drm-tip", "Wayland のログイン画面にアクセスするには、DRM 画面キャプチャを試すか X11 に切り替えてください。"),
+
         ("Keyboard mode", "キーボードモード"),
+
         ("Enable Unicode input", "Unicode 入力を有効にする"),
+
         ("unicode-input-tip", "KeePassXC Auto-Type などのツールが送信する Unicode テキストを取り込みます。入力ソース 1 が必要です。"),
+
         ("Remote terminal access requires an active desktop session", "ターミナルへのリモートアクセスには、アクティブなデスクトップセッションが必要です"),
+
+        ("IP blacklisting", "IP ブロックリスト"),
+
+        ("ip_blacklist_tip", "ブロック対象の IP や CIDR サブネットはホワイトリストに含まれていても拒否されます。"),
+
+        ("Use IP blacklisting", "IP ブロックリストを使用する"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }

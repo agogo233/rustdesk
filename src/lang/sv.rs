@@ -5,71 +5,71 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Your Desktop", "Ditt skrivbord"),
 
-        ("desk_tip", "Ditt skrivbord kan delas med hjälp av detta ID och lösenord"),
+        ("desk_tip", "Ditt skrivbord kan nås med detta ID och lösenord."),
 
         ("Password", "Lösenord"),
 
         ("Ready", "Redo"),
 
-        ("Established", "Uppkopplad"),
+        ("Established", "Upprättad"),
 
-        ("connecting_status", "Ansluter till MyDesk..."),
+        ("connecting_status", "Ansluter till MyDesk-nätverket..."),
 
-        ("Enable service", "Sätt på tjänsten"),
+        ("Enable service", "Aktivera tjänsten"),
 
         ("Start service", "Starta tjänsten"),
 
-        ("Service is running", "Tjänsten är startad"),
+        ("Service is running", "Tjänsten körs"),
 
-        ("Service is not running", "Tjänsten är ej startad"),
+        ("Service is not running", "Tjänsten körs inte"),
 
-        ("not_ready_status", "Ej redo. Kontrollera din nätverksanslutning"),
+        ("not_ready_status", "Inte redo. Kontrollera din anslutning"),
 
-        ("Control Remote Desktop", "Kontrollera fjärrskrivbord"),
+        ("Control Remote Desktop", "Styr fjärrskrivbord"),
 
         ("Transfer file", "Överför fil"),
 
         ("Connect", "Anslut"),
 
-        ("Recent sessions", "Dina senaste sessioner"),
+        ("Recent sessions", "Senaste sessioner"),
 
-        ("Address book", "Addressbok"),
+        ("Address book", "Adressbok"),
 
         ("Confirmation", "Bekräftelse"),
 
-        ("TCP tunneling", "TCP Tunnel"),
+        ("TCP tunneling", "TCP-tunnling"),
 
         ("Remove", "Ta bort"),
 
         ("Refresh random password", "Skapa nytt slumpmässigt lösenord"),
 
-        ("Set your own password", "Skapa ditt eget lösenord"),
+        ("Set your own password", "Ange eget lösenord"),
 
-        ("Enable keyboard/mouse", "Tillåt tangentbord/mus"),
+        ("Enable keyboard/mouse", "Aktivera tangentbord/mus"),
 
-        ("Enable clipboard", "Tillåt urklipp"),
+        ("Enable clipboard", "Aktivera urklipp"),
 
-        ("Enable file transfer", "Tillåt filöverföring"),
+        ("Enable file transfer", "Aktivera filöverföring"),
 
-        ("Enable TCP tunneling", "Tillåt TCP tunnel"),
+        ("Enable TCP tunneling", "Aktivera TCP-tunnling"),
 
-        ("IP Whitelisting", "IP Vitlisting"),
+        ("IP Whitelisting", "IP-vitlistning"),
 
-        ("ID/Relay Server", "ID/Relay Server"),
+        ("ID/Relay Server", "ID-/reläserver"),
 
-        ("Import server config", "Importera Server config"),
+        ("Import server config", "Importera serverkonfiguration"),
 
-        ("Export Server Config", "Exportera Server config"),
+        ("Export Server Config", "Exportera serverkonfiguration"),
 
-        ("Import server configuration successfully", "Importering lyckades"),
+        ("Import server configuration successfully", "Serverkonfigurationen importerades"),
 
-        ("Export server configuration successfully", "Exportering lyckades"),
+        ("Export server configuration successfully", "Serverkonfigurationen exporterades"),
 
-        ("Invalid server configuration", "Ogiltig server config"),
+        ("Invalid server configuration", "Ogiltig serverkonfiguration"),
 
         ("Clipboard is empty", "Urklippet är tomt"),
 
-        ("Stop service", "Avsluta tjänsten"),
+        ("Stop service", "Stoppa tjänsten"),
 
         ("Change ID", "Byt ID"),
 
@@ -81,9 +81,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("allowed characters", "tillåtna tecken"),
 
-        ("id_change_tip", "Bara a-z, A-Z, 0-9, - (dash) och _ (understräck) tecken är tillåtna. Den första bokstaven måste vara a-z, A-Z. Längd mellan 6 och 16."),
+        ("id_change_tip", "Endast tecknen a-z, A-Z, 0-9, - (bindestreck) och _ (understreck) är tillåtna. Den första bokstaven måste vara a-z eller A-Z. Längd mellan 6 och 16 tecken."),
 
-        ("Website", "Hemsida"),
+        ("Website", "Webbplats"),
 
         ("About", "Om"),
 
@@ -91,7 +91,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Privacy Statement", "Integritetspolicy"),
 
-        ("Mute", "Tyst"),
+        ("Mute", "Tysta"),
 
         ("Build Date", "Byggdatum"),
 
@@ -99,29 +99,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Home", "Hem"),
 
-        ("Audio Input", "Ljud input"),
+        ("Audio Input", "Ljudingång"),
 
         ("Enhancements", "Förbättringar"),
 
-        ("Hardware Codec", "Hårdvarucodec"),
+        ("Hardware Codec", "Hårdvarukodek"),
 
-        ("Adaptive bitrate", "Adaptiv Bitrate"),
+        ("Adaptive bitrate", "Adaptiv bithastighet"),
 
-        ("ID Server", "ID server"),
+        ("ID Server", "ID-server"),
 
-        ("Relay Server", "Relay Server"),
+        ("Relay Server", "Reläserver"),
 
-        ("API Server", "API Server"),
+        ("API Server", "API-server"),
 
         ("invalid_http", "måste börja med http:// eller https://"),
 
-        ("Invalid IP", "Ogiltig IP"),
+        ("Invalid IP", "Ogiltig IP-adress"),
 
         ("Invalid format", "Ogiltigt format"),
 
         ("server_not_support", "Stöds ännu inte av servern"),
 
-        ("Not available", "Ej tillgänglig"),
+        ("Not available", "Inte tillgänglig"),
 
         ("Too frequent", "För ofta"),
 
@@ -137,29 +137,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Password Required", "Lösenord krävs"),
 
-        ("Please enter your password", "Skriv in ditt lösenord"),
+        ("Please enter your password", "Ange ditt lösenord"),
 
         ("Remember password", "Kom ihåg lösenord"),
 
         ("Wrong Password", "Fel lösenord"),
 
-        ("Do you want to enter again?", "Vill du skriva in igen?"),
+        ("Do you want to enter again?", "Vill du ange det igen?"),
 
         ("Connection Error", "Anslutningsfel"),
 
-        ("Error", "Ett fel uppstod"),
+        ("Error", "Fel"),
 
-        ("Reset by the peer", "Återställt av klienten"),
+        ("Reset by the peer", "Återställd av motparten"),
 
         ("Connecting...", "Ansluter..."),
 
-        ("Connection in progress. Please wait.", "Anslutning pågår. Var god vänta."),
+        ("Connection in progress. Please wait.", "Anslutning pågår. Vänta."),
 
         ("Please try 1 minute later", "Försök igen om en minut"),
 
         ("Login Error", "Inloggningsfel"),
 
-        ("Successful", "Lyckat"),
+        ("Successful", "Lyckades"),
 
         ("Connected, waiting for image...", "Ansluten, väntar på bild..."),
 
@@ -167,19 +167,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Type", "Typ"),
 
-        ("Modified", "Modifierad"),
+        ("Modified", "Ändrad"),
 
         ("Size", "Storlek"),
 
-        ("Show Hidden Files", "Visa gömda filer"),
+        ("Show Hidden Files", "Visa dolda filer"),
 
         ("Receive", "Ta emot"),
 
         ("Send", "Skicka"),
 
-        ("Refresh File", "Uppdatera fil"),
+        ("Refresh File", "Uppdatera filer"),
 
-        ("Local", "Lokalt"),
+        ("Local", "Lokal"),
 
         ("Remote", "Fjärr"),
 
@@ -193,31 +193,31 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Properties", "Egenskaper"),
 
-        ("Multi Select", "Välj flera"),
+        ("Multi Select", "Markera flera"),
 
-        ("Select All", "Markera alla "),
+        ("Select All", "Markera alla"),
 
-        ("Unselect All", "Avmärkera alla"),
+        ("Unselect All", "Avmarkera alla"),
 
         ("Empty Directory", "Tom mapp"),
 
-        ("Not an empty directory", "Inte en tom mapp"),
+        ("Not an empty directory", "Mappen är inte tom"),
 
-        ("Are you sure you want to delete this file?", "Är du säker att du vill ta bort filen?"),
+        ("Are you sure you want to delete this file?", "Är du säker på att du vill ta bort den här filen?"),
 
-        ("Are you sure you want to delete this empty directory?", "Är du säker att du vill ta bort den tomma mappen?"),
+        ("Are you sure you want to delete this empty directory?", "Är du säker på att du vill ta bort den här tomma mappen?"),
 
-        ("Are you sure you want to delete the file of this directory?", "Är du säker att du vill ta bort filen ur mappen?"),
+        ("Are you sure you want to delete the file of this directory?", "Är du säker på att du vill ta bort filen i den här mappen?"),
 
-        ("Do this for all conflicts", "Gör för alla konflikter"),
+        ("Do this for all conflicts", "Gör detta för alla konflikter"),
 
-        ("This is irreversible!", "Detta går ej att ångra!"),
+        ("This is irreversible!", "Detta går inte att ångra!"),
 
         ("Deleting", "Tar bort"),
 
         ("files", "filer"),
 
-        ("Waiting", "Väntnar"),
+        ("Waiting", "Väntar"),
 
         ("Finished", "Klar"),
 
@@ -225,49 +225,49 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Custom Image Quality", "Anpassad bildkvalitet"),
 
-        ("Privacy mode", "Säkerhetsläge"),
+        ("Privacy mode", "Sekretessläge"),
 
-        ("Block user input", "Blokera användarinput"),
+        ("Block user input", "Blockera användarinmatning"),
 
-        ("Unblock user input", "Tillåt användarinput"),
+        ("Unblock user input", "Tillåt användarinmatning"),
 
-        ("Adjust Window", "Ändra fönster"),
+        ("Adjust Window", "Anpassa fönster"),
 
-        ("Original", "Orginal"),
+        ("Original", "Original"),
 
-        ("Shrink", "Krymp"),
+        ("Shrink", "Förminska"),
 
         ("Stretch", "Sträck ut"),
 
-        ("Scrollbar", "Scrollbar"),
+        ("Scrollbar", "Rullningslist"),
 
-        ("ScrollAuto", "ScrollAuto"),
+        ("ScrollAuto", "Automatisk rullning"),
 
         ("Good image quality", "Bra bildkvalitet"),
 
         ("Balanced", "Balanserad"),
 
-        ("Optimize reaction time", "Optimera reaktionstid"),
+        ("Optimize reaction time", "Optimera svarstid"),
 
-        ("Custom", "Anpassat"),
+        ("Custom", "Anpassad"),
 
-        ("Show remote cursor", "Visa fjärrmus"),
+        ("Show remote cursor", "Visa fjärrmuspekare"),
 
-        ("Show quality monitor", "Visa bildkvalitet"),
+        ("Show quality monitor", "Visa kvalitetsmätare"),
 
-        ("Disable clipboard", "Stäng av urklipp"),
+        ("Disable clipboard", "Inaktivera urklipp"),
 
         ("Lock after session end", "Lås efter sessionens slut"),
 
-        ("Insert Ctrl + Alt + Del", "Insert Ctrl + Alt + Del"),
+        ("Insert Ctrl + Alt + Del", "Skicka Ctrl + Alt + Del"),
 
-        ("Insert Lock", "Insert lås"),
+        ("Insert Lock", "Lås skärmen"),
 
         ("Refresh", "Uppdatera"),
 
-        ("ID does not exist", "Detta ID existerar inte"),
+        ("ID does not exist", "Detta ID finns inte"),
 
-        ("Failed to connect to rendezvous server", "Lyckades inte ansluta till randezvous servern"),
+        ("Failed to connect to rendezvous server", "Kunde inte ansluta till rendezvous-servern"),
 
         ("Please try later", "Försök igen senare"),
 
@@ -277,27 +277,27 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Timeout", "Timeout"),
 
-        ("Failed to connect to relay server", "Lyckades inte ansluta till relay servern"),
+        ("Failed to connect to relay server", "Kunde inte ansluta till reläservern"),
 
-        ("Failed to connect via rendezvous server", "Lyckades inte ansluta via randezvous servern"),
+        ("Failed to connect via rendezvous server", "Kunde inte ansluta via rendezvous-servern"),
 
-        ("Failed to connect via relay server", "Lyckades inte ansluta via relay servern"),
+        ("Failed to connect via relay server", "Kunde inte ansluta via reläservern"),
 
-        ("Failed to make direct connection to remote desktop", "Lyckades inte ansluta direkt till fjärrskrivbordet"),
+        ("Failed to make direct connection to remote desktop", "Kunde inte ansluta direkt till fjärrskrivbordet"),
 
-        ("Set Password", "Välj lösenord"),
+        ("Set Password", "Ange lösenord"),
 
-        ("OS Password", "OS lösenord"),
+        ("OS Password", "OS-lösenord"),
 
-        ("install_tip", "På grund av UAC, kan inte MyDesk fungera ordentligt på klientsidan. För att undvika problem med UAC, tryck på knappen nedan för att installera MyDesk på systemet."),
+        ("install_tip", "På grund av UAC kan MyDesk i vissa fall inte fungera som det ska på fjärrsidan. För att undvika problem med UAC klickar du på knappen nedan för att installera MyDesk på systemet."),
 
-        ("Click to upgrade", "Klicka för att nedgradera"),
+        ("Click to upgrade", "Klicka för att uppgradera"),
 
         ("Configure", "Konfigurera"),
 
-        ("config_acc", "För att kontrollera din dator på distans måste du ge MyDesk \"Tillgänglighets\" rättigheter."),
+        ("config_acc", "För att fjärrstyra ditt skrivbord måste du ge MyDesk behörigheten \"Tillgänglighet\"."),
 
-        ("config_screen", "För att kontrollera din dator på distans måste du ge MyDesk \"Skärminspelnings\" rättigheter."),
+        ("config_screen", "För att komma åt ditt skrivbord på distans måste du ge MyDesk behörigheten \"Skärminspelning\"."),
 
         ("Installing ...", "Installerar..."),
 
@@ -305,31 +305,31 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Installation", "Installation"),
 
-        ("Installation Path", "Installationsplats"),
+        ("Installation Path", "Installationssökväg"),
 
-        ("Create start menu shortcuts", "Skapa startmeny genväg"),
+        ("Create start menu shortcuts", "Skapa genvägar i Startmenyn"),
 
-        ("Create desktop icon", "Skapa ikon på skrivbordet"),
+        ("Create desktop icon", "Skapa skrivbordsikon"),
 
-        ("agreement_tip", "Genom att starta installationen accepterar du licensavtalet."),
+        ("agreement_tip", "Genom att starta installationen godkänner du licensavtalet."),
 
-        ("Accept and Install", "Acceptera och installera"),
+        ("Accept and Install", "Godkänn och installera"),
 
-        ("End-user license agreement", "End-user license agreement"),
+        ("End-user license agreement", "Licensavtal för slutanvändare"),
 
         ("Generating ...", "Genererar..."),
 
-        ("Your installation is lower version.", "Ditt skrivbord har en lägre version"),
+        ("Your installation is lower version.", "Din installation har en äldre version."),
 
-        ("not_close_tcp_tip", "Stäng inde detta fönster när du använder tunneln"),
+        ("not_close_tcp_tip", "Stäng inte det här fönstret medan du använder tunneln"),
 
         ("Listening ...", "Lyssnar..."),
 
-        ("Remote Host", "Fjärrhost"),
+        ("Remote Host", "Fjärrvärd"),
 
         ("Remote Port", "Fjärrport"),
 
-        ("Action", "Handling"),
+        ("Action", "Åtgärd"),
 
         ("Add", "Lägg till"),
 
@@ -339,43 +339,43 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Change Local Port", "Ändra lokal port"),
 
-        ("setup_server_tip", "Sätt upp din egen server för en snabbare anslutning"),
+        ("setup_server_tip", "Konfigurera din egen server för en snabbare anslutning"),
 
         ("Too short, at least 6 characters.", "För kort, minst 6 tecken."),
 
-        ("The confirmation is not identical.", "Bekräftelsen stämmer inte."),
+        ("The confirmation is not identical.", "Bekräftelsen stämmer inte överens."),
 
-        ("Permissions", "Rättigheter"),
+        ("Permissions", "Behörigheter"),
 
         ("Accept", "Acceptera"),
 
-        ("Dismiss", "Tillåt inte"),
+        ("Dismiss", "Avvisa"),
 
-        ("Disconnect", "Koppla ifrån"),
+        ("Disconnect", "Koppla från"),
 
-        ("Enable file copy and paste", "Tillåt kopiering av filer"),
+        ("Enable file copy and paste", "Aktivera kopiering och inklistring av filer"),
 
         ("Connected", "Ansluten"),
 
         ("Direct and encrypted connection", "Direkt och krypterad anslutning"),
 
-        ("Relayed and encrypted connection", "Vidarebefodrad och krypterad anslutning"),
+        ("Relayed and encrypted connection", "Krypterad anslutning via relä"),
 
         ("Direct and unencrypted connection", "Direkt och okrypterad anslutning"),
 
-        ("Relayed and unencrypted connection", "Vidarebefodrad och okrypterad anslutning"),
+        ("Relayed and unencrypted connection", "Okrypterad anslutning via relä"),
 
-        ("Enter Remote ID", "Skriv in fjärr-ID"),
+        ("Enter Remote ID", "Ange fjärr-ID"),
 
-        ("Enter your password", "Skriv in ditt lösenord"),
+        ("Enter your password", "Ange ditt lösenord"),
 
         ("Logging in...", "Loggar in..."),
 
-        ("Enable RDP session sharing", "Tillåt RDP sessionsdelning"),
+        ("Enable RDP session sharing", "Aktivera RDP-sessionsdelning"),
 
-        ("Auto Login", "Auto Login (Bara giltigt om du sätter \"Lås efter sessionens slut\")"),
+        ("Auto Login", "Automatisk inloggning (gäller endast om du ställer in \"Lås efter sessionens slut\")"),
 
-        ("Enable direct IP access", "Tillåt direkt IP anslutningar"),
+        ("Enable direct IP access", "Aktivera direkt IP-åtkomst"),
 
         ("Rename", "Byt namn"),
 
@@ -383,23 +383,23 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Create desktop shortcut", "Skapa skrivbordsgenväg"),
 
-        ("Change Path", "Ändra plats"),
+        ("Change Path", "Ändra sökväg"),
 
         ("Create Folder", "Skapa mapp"),
 
-        ("Please enter the folder name", "Skriv in namnet på mappen"),
+        ("Please enter the folder name", "Ange mappnamnet"),
 
-        ("Fix it", "Fixa det"),
+        ("Fix it", "Åtgärda"),
 
         ("Warning", "Varning"),
 
-        ("Login screen using Wayland is not supported", "Login med Wayland stöds inte"),
+        ("Login screen using Wayland is not supported", "Inloggningsskärm med Wayland stöds inte"),
 
         ("Reboot required", "Omstart krävs"),
 
-        ("Unsupported display server", "Displayserver stöds inte "),
+        ("Unsupported display server", "Visningsservern stöds inte"),
 
-        ("x11 expected", "x11 förväntades"),
+        ("x11 expected", "X11 förväntades"),
 
         ("Port", "Port"),
 
@@ -409,17 +409,17 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Invalid port", "Ogiltig port"),
 
-        ("Closed manually by the peer", "Stängd manuellt av klienten"),
+        ("Closed manually by the peer", "Stängd manuellt av motparten"),
 
-        ("Enable remote configuration modification", "Tillåt fjärrkonfigurering"),
+        ("Enable remote configuration modification", "Aktivera fjärrändring av konfiguration"),
 
         ("Run without install", "Kör utan installation"),
 
-        ("Connect via relay", "Anslut via relay"),
+        ("Connect via relay", "Anslut via relä"),
 
-        ("Always connect via relay", "Anslut alltid via relay"),
+        ("Always connect via relay", "Anslut alltid via relä"),
 
-        ("whitelist_tip", "Bara vitlistade IPs kan koppla upp till mig"),
+        ("whitelist_tip", "Endast vitlistade IP-adresser kan nå mig"),
 
         ("Login", "Logga in"),
 
@@ -427,11 +427,11 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Remember me", "Kom ihåg mig"),
 
-        ("Trust this device", "Lita på denna enhet"),
+        ("Trust this device", "Lita på den här enheten"),
 
-        ("Verification code", "Verifikationskod"),
+        ("Verification code", "Verifieringskod"),
 
-        ("verification_tip", "verifikation_tips"),
+        ("verification_tip", "En verifieringskod har skickats till den registrerade e-postadressen. Ange verifieringskoden för att fortsätta inloggningen."),
 
         ("Logout", "Logga ut"),
 
@@ -439,11 +439,11 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Search ID", "Sök ID"),
 
-        ("whitelist_sep", "Separerat av ett comma, semikolon, mellanslag eller ny linje"),
+        ("whitelist_sep", "Avgränsade med kommatecken, semikolon, mellanslag eller ny rad"),
 
         ("Add ID", "Lägg till ID"),
 
-        ("Add Tag", "Lägg till Tagg"),
+        ("Add Tag", "Lägg till tagg"),
 
         ("Unselect all tags", "Avmarkera alla taggar"),
 
@@ -455,15 +455,15 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Wrong credentials", "Fel användarnamn eller lösenord"),
 
-        ("The verification code is incorrect or has expired", "Verifikationskoden är felaktig eller har löpt ut"),
+        ("The verification code is incorrect or has expired", "Verifieringskoden är felaktig eller har gått ut"),
 
-        ("Edit Tag", "Ändra Tagg"),
+        ("Edit Tag", "Redigera tagg"),
 
-        ("Forget Password", "Ta bort sparat lösenord"),
+        ("Forget Password", "Rensa sparat lösenord"),
 
         ("Favorites", "Favoriter"),
 
-        ("Add to Favorites", "Lägg till favorit"),
+        ("Add to Favorites", "Lägg till i favoriter"),
 
         ("Remove from Favorites", "Ta bort från favoriter"),
 
@@ -471,61 +471,61 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Invalid folder name", "Ogiltigt mappnamn"),
 
-        ("Socks5 Proxy", "Socks5 Proxy"),
+        ("Socks5 Proxy", "SOCKS5-proxy"),
 
-        ("Socks5/Http(s) Proxy", "Socks5/Http(s) Proxy"),
+        ("Socks5/Http(s) Proxy", "SOCKS5/HTTP(S)-proxy"),
 
-        ("Discovered", "Upptäckt"),
+        ("Discovered", "Upptäckta"),
 
-        ("install_daemon_tip", "För att starta efter boot måste du installera systemtjänsten."),
+        ("install_daemon_tip", "För att starta vid uppstart måste du installera systemtjänsten."),
 
-        ("Remote ID", "Fjärr ID"),
+        ("Remote ID", "Fjärr-ID"),
 
         ("Paste", "Klistra in"),
 
         ("Paste here?", "Klistra in här?"),
 
-        ("Are you sure to close the connection?", "Är du säker att du vill avsluta anslutningen?"),
+        ("Are you sure to close the connection?", "Är du säker på att du vill stänga anslutningen?"),
 
         ("Download new version", "Ladda ner ny version"),
 
-        ("Touch mode", "Touchläge"),
+        ("Touch mode", "Pekläge"),
 
         ("Mouse mode", "Musläge"),
 
-        ("One-Finger Tap", "En fingers tryck"),
+        ("One-Finger Tap", "Tryck med ett finger"),
 
-        ("Left Mouse", "Vänster mus"),
+        ("Left Mouse", "Vänsterklick"),
 
-        ("One-Long Tap", "Långt tryck"),
+        ("One-Long Tap", "Långtryck med ett finger"),
 
-        ("Two-Finger Tap", "Långt tryck med två fingrar"),
+        ("Two-Finger Tap", "Tryck med två fingrar"),
 
-        ("Right Mouse", "Höger mus"),
+        ("Right Mouse", "Högerklick"),
 
-        ("One-Finger Move", "En fingers drag"),
+        ("One-Finger Move", "Dra med ett finger"),
 
-        ("Double Tap & Move", "Dubbeltryck och flytta"),
+        ("Double Tap & Move", "Dubbeltryck och dra"),
 
         ("Mouse Drag", "Dra med musen"),
 
-        ("Three-Finger vertically", "Tre fingrar vertikalt"),
+        ("Three-Finger vertically", "Tre fingrar lodrätt"),
 
-        ("Mouse Wheel", "Scrollhjul"),
+        ("Mouse Wheel", "Mushjul"),
 
-        ("Two-Finger Move", "Två fingers flytt"),
+        ("Two-Finger Move", "Dra med två fingrar"),
 
-        ("Canvas Move", "Flytta canvas"),
+        ("Canvas Move", "Flytta vy"),
 
-        ("Pinch to Zoom", "Nyp för zoom"),
+        ("Pinch to Zoom", "Nyp för att zooma"),
 
-        ("Canvas Zoom", "Canvas zoom"),
+        ("Canvas Zoom", "Zooma vy"),
 
-        ("Reset canvas", "Återställ canvas"),
+        ("Reset canvas", "Återställ vy"),
 
-        ("No permission of file transfer", "Rättigheter saknas"),
+        ("No permission of file transfer", "Behörighet för filöverföring saknas"),
 
-        ("Note", "Notering"),
+        ("Note", "Anteckning"),
 
         ("Connection", "Anslutning"),
 
@@ -535,43 +535,43 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Total", "Totalt"),
 
-        ("items", "föremål"),
+        ("items", "objekt"),
 
-        ("Selected", "Valda"),
+        ("Selected", "Markerat"),
 
         ("Screen Capture", "Skärminspelning"),
 
-        ("Input Control", "Inputkontroll"),
+        ("Input Control", "Inmatningskontroll"),
 
         ("Audio Capture", "Ljudinspelning"),
 
         ("Do you accept?", "Accepterar du?"),
 
-        ("Open System Setting", "Öppna systeminställnig"),
+        ("Open System Setting", "Öppna systeminställningar"),
 
-        ("How to get Android input permission?", "Hur får man Android rättigheter?"),
+        ("How to get Android input permission?", "Hur får man behörighet för inmatning på Android?"),
 
-        ("android_input_permission_tip1", "Android rättigheter saknas"),
+        ("android_input_permission_tip1", "För att en fjärrenhet ska kunna styra din Android-enhet med mus eller pekskärm måste du tillåta att MyDesk använder tjänsten \"Tillgänglighet\"."),
 
-        ("android_input_permission_tip2", "Gå till systeminställningarna, hitta [Installed Services], sätt på [MyDesk Input] tjänsten."),
+        ("android_input_permission_tip2", "Gå till nästa sida i systeminställningarna, leta upp och öppna [Installerade tjänster] och aktivera tjänsten [MyDesk Input]."),
 
-        ("android_new_connection_tip", "Ny kontrollförfrågan mottagen, denna vill kontrollera din enhet."),
+        ("android_new_connection_tip", "En ny begäran om fjärrstyrning har tagits emot för den här enheten."),
 
-        ("android_service_will_start_tip", "Sätter du på \"Skärminspelning\" kommer tjänsten automatiskt att starta. Detta tillåter andra enheter att kontrollera din enhet."),
+        ("android_service_will_start_tip", "Om du aktiverar \"Skärminspelning\" startas tjänsten automatiskt, vilket låter andra enheter begära anslutning till din enhet."),
 
-        ("android_stop_service_tip", "Genom att stänga av tjänsten kommer alla enheter att kopplas ifrån."),
+        ("android_stop_service_tip", "Om du stänger tjänsten kopplas alla upprättade anslutningar automatiskt från."),
 
-        ("android_version_audio_tip", "Din version av Android stödjer inte ljudinspelning, Android 10 eller nyare krävs"),
+        ("android_version_audio_tip", "Den aktuella Android-versionen stöder inte ljudinspelning. Uppgradera till Android 10 eller senare."),
 
-        ("android_start_service_tip", "android_start_service_tips"),
+        ("android_start_service_tip", "Tryck på [Starta tjänsten] eller aktivera behörigheten [Skärminspelning] för att starta skärmdelningstjänsten."),
 
-        ("android_permission_may_not_change_tip", "Behörigheter för befintliga anslutningar kanske inte ändras direkt förrän anslutningen återupprättas."),
+        ("android_permission_may_not_change_tip", "Behörigheter för befintliga anslutningar kanske inte ändras omedelbart förrän anslutningen återupprättas."),
 
         ("Account", "Konto"),
 
         ("Overwrite", "Skriv över"),
 
-        ("This file exists, skip or overwrite this file?", "Filen finns redan, hoppa över eller skriv över filen?"),
+        ("This file exists, skip or overwrite this file?", "Filen finns redan. Vill du hoppa över eller skriva över den?"),
 
         ("Quit", "Avsluta"),
 
@@ -581,35 +581,35 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Succeeded", "Lyckades"),
 
-        ("Someone turns on privacy mode, exit", "Någon sätter på säkerhetesläge, avsluta"),
+        ("Someone turns on privacy mode, exit", "Någon aktiverade sekretessläge, avslutar"),
 
         ("Unsupported", "Stöds inte"),
 
-        ("Peer denied", "Klienten nekade"),
+        ("Peer denied", "Motparten nekade"),
 
-        ("Peer exit", "Avsluta klient"),
+        ("Peer exit", "Motparten avslutade"),
 
-        ("Failed to turn off", "Misslyckades med avstängning"),
+        ("Failed to turn off", "Kunde inte stänga av"),
 
-        ("Turned off", "Avstängd"),
+        ("Turned off", "Avstängt"),
 
         ("Language", "Språk"),
 
-        ("Keep RustDesk background service", "Behåll MyDesk i bakgrunden"),
+        ("Keep RustDesk background service", "Behåll bakgrundstjänsten för MyDesk"),
 
         ("Ignore Battery Optimizations", "Ignorera batterioptimering"),
 
-        ("android_open_battery_optimizations_tip", "Om du vill stänga av denna funktion, gå till nästa MyDesk programs inställningar, hitta [Batteri], Checka ur [Obegränsad]"),
+        ("android_open_battery_optimizations_tip", "Om du vill inaktivera den här funktionen går du till nästa sida i appinställningarna för MyDesk, öppnar [Batteri] och avmarkerar [Obegränsad]."),
 
         ("Start on boot", "Starta vid uppstart"),
 
-        ("Start the screen sharing service on boot, requires special permissions", "Starta skärmdelningstjänsten vid uppstart, kräver särskilda rättigheter"),
+        ("Start the screen sharing service on boot, requires special permissions", "Starta skärmdelningstjänsten vid uppstart (kräver särskilda behörigheter)"),
 
-        ("Connection not allowed", "Anslutning ej tillåten"),
+        ("Connection not allowed", "Anslutning inte tillåten"),
 
-        ("Legacy mode", "Legacy mode"),
+        ("Legacy mode", "Kompatibilitetsläge"),
 
-        ("Map mode", "Kartläge"),
+        ("Map mode", "Mappningsläge"),
 
         ("Translate mode", "Översättningsläge"),
 
@@ -617,37 +617,37 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Use both passwords", "Använd båda lösenorden"),
 
-        ("Set permanent password", "Ställ in permanent lösenord"),
+        ("Set permanent password", "Ange permanent lösenord"),
 
-        ("Enable remote restart", "Sätt på fjärromstart"),
+        ("Enable remote restart", "Aktivera fjärromstart"),
 
         ("Restart remote device", "Starta om fjärrenheten"),
 
-        ("Are you sure you want to restart", "Är du säker att du vill starta om?"),
+        ("Are you sure you want to restart", "Vill du starta om"),
 
         ("Restarting remote device", "Startar om fjärrenheten"),
 
-        ("remote_restarting_tip", "Enheten startar om, stäng detta meddelande och anslut igen om en liten stund"),
+        ("remote_restarting_tip", "Fjärrenheten startar om. Stäng det här meddelandet och återanslut med det permanenta lösenordet om en stund."),
 
-        ("Copied", "Kopierad"),
+        ("Copied", "Kopierat"),
 
-        ("Exit Fullscreen", "Gå ur fullskärmsläge"),
+        ("Exit Fullscreen", "Avsluta helskärm"),
 
-        ("Fullscreen", "Fullskärm"),
+        ("Fullscreen", "Helskärm"),
 
-        ("Mobile Actions", "Mobila återgärder"),
+        ("Mobile Actions", "Mobila åtgärder"),
 
         ("Select Monitor", "Välj skärm"),
 
-        ("Control Actions", "Kontroller"),
+        ("Control Actions", "Kontrollåtgärder"),
 
         ("Display Settings", "Skärminställningar"),
 
-        ("Ratio", "Ratio"),
+        ("Ratio", "Förhållande"),
 
         ("Image Quality", "Bildkvalitet"),
 
-        ("Scroll Style", "Scrollstil"),
+        ("Scroll Style", "Rullningsstil"),
 
         ("Show Toolbar", "Visa verktygsfältet"),
 
@@ -655,17 +655,17 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Direct Connection", "Direktanslutning"),
 
-        ("Relay Connection", "Relayanslutning"),
+        ("Relay Connection", "Reläanslutning"),
 
         ("Secure Connection", "Säker anslutning"),
 
         ("Insecure Connection", "Osäker anslutning"),
 
-        ("Scale original", "Skala orginal"),
+        ("Scale original", "Ursprunglig skalning"),
 
-        ("Scale adaptive", "Skala adaptivt"),
+        ("Scale adaptive", "Adaptiv skalning"),
 
-        ("General", "Generellt"),
+        ("General", "Allmänt"),
 
         ("Security", "Säkerhet"),
 
@@ -675,43 +675,43 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Light Theme", "Ljust tema"),
 
-        ("Dark", "Mörk"),
+        ("Dark", "Mörkt"),
 
-        ("Light", "Ljus"),
+        ("Light", "Ljust"),
 
-        ("Follow System", "Följ system"),
+        ("Follow System", "Följ systemet"),
 
-        ("Enable hardware codec", "Aktivera hårdvarucodec"),
+        ("Enable hardware codec", "Aktivera hårdvarukodek"),
 
         ("Unlock Security Settings", "Lås upp säkerhetsinställningar"),
 
-        ("Enable audio", "Sätt på ljud"),
+        ("Enable audio", "Aktivera ljud"),
 
         ("Unlock Network Settings", "Lås upp nätverksinställningar"),
 
         ("Server", "Server"),
 
-        ("Direct IP Access", "Direkt IP åtkomst"),
+        ("Direct IP Access", "Direkt IP-åtkomst"),
 
         ("Proxy", "Proxy"),
 
-        ("Apply", "Tillämpa"),
+        ("Apply", "Verkställ"),
 
-        ("Disconnect all devices?", "Koppla ifrån alla enheter?"),
+        ("Disconnect all devices?", "Koppla från alla enheter?"),
 
-        ("Clear", "Töm"),
+        ("Clear", "Rensa"),
 
-        ("Audio Input Device", "Inmatningsenhet för ljud"),
+        ("Audio Input Device", "Ljudinmatningsenhet"),
 
-        ("Use IP Whitelisting", "Använd IP-Vitlistning"),
+        ("Use IP Whitelisting", "Använd IP-vitlistning"),
 
         ("Network", "Nätverk"),
 
         ("Pin Toolbar", "Fäst verktygsfältet"),
 
-        ("Unpin Toolbar", "Ta bort verktygsfältet"),
+        ("Unpin Toolbar", "Lossa verktygsfältet"),
 
-        ("Recording", "Spelar in"),
+        ("Recording", "Inspelning"),
 
         ("Directory", "Katalog"),
 
@@ -719,25 +719,25 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Automatically record outgoing sessions", "Spela in utgående sessioner automatiskt"),
 
-        ("Change", "Byt"),
+        ("Change", "Ändra"),
 
-        ("Start session recording", "Starta inspelning"),
+        ("Start session recording", "Starta sessionsinspelning"),
 
-        ("Stop session recording", "Avsluta inspelning"),
+        ("Stop session recording", "Stoppa sessionsinspelning"),
 
-        ("Enable recording session", "Sätt på sessionsinspelning"),
+        ("Enable recording session", "Aktivera sessionsinspelning"),
 
-        ("Enable LAN discovery", "Sätt på LAN upptäckt"),
+        ("Enable LAN discovery", "Aktivera LAN-upptäckt"),
 
-        ("Deny LAN discovery", "Neka LAN upptäckt"),
+        ("Deny LAN discovery", "Neka LAN-upptäckt"),
 
         ("Write a message", "Skriv ett meddelande"),
 
-        ("Prompt", "Prompt"),
+        ("Prompt", "Meddelande"),
 
-        ("Please wait for confirmation of UAC...", "Var god vänta för UAC bekräftelse..."),
+        ("Please wait for confirmation of UAC...", "Vänta på UAC-bekräftelse..."),
 
-        ("elevated_foreground_window_tip", "Detta fönster hos klienten kräver en högre behörighet. Du kan be användaren att minimera fönstret, eller att ge högre behörigheter i fönstret för anslutningsinställningar. För att undvika detta problem i framtiden, installera programmet på klientens sida."),
+        ("elevated_foreground_window_tip", "Det aktuella fönstret på fjärrskrivbordet kräver högre behörighet, så mus och tangentbord kan tillfälligt inte användas. Du kan be fjärranvändaren att minimera fönstret eller klicka på knappen för behörighetshöjning i fönstret för anslutningshantering. För att undvika det här problemet rekommenderas att installera programvaran på fjärrenheten."),
 
         ("Disconnected", "Frånkopplad"),
 
@@ -747,29 +747,29 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Keyboard Settings", "Tangentbordsinställningar"),
 
-        ("Full Access", "Full tillgång"),
+        ("Full Access", "Full åtkomst"),
 
         ("Screen Share", "Skärmdelning"),
 
-        ("ubuntu-21-04-required", "Wayland kräver Ubuntu 21.04 eller högre."),
+        ("ubuntu-21-04-required", "Wayland kräver Ubuntu 21.04 eller senare."),
 
-        ("wayland-requires-higher-linux-version", "Wayland kräver en högre version av linux. Försök igen eller byt OS."),
+        ("wayland-requires-higher-linux-version", "Wayland kräver en nyare version av Linux-distributionen. Prova X11-skrivbord eller byt operativsystem."),
 
         ("xdp-portal-unavailable", "Skärminspelning med Wayland misslyckades. XDG Desktop Portal kan ha kraschat eller är otillgänglig. Försök starta om den med `systemctl --user restart xdg-desktop-portal`."),
 
-        ("JumpLink", "JumpLink"),
+        ("JumpLink", "Visa"),
 
-        ("Please Select the screen to be shared(Operate on the peer side).", "Välj skärm att dela"),
+        ("Please Select the screen to be shared(Operate on the peer side).", "Välj den skärm som ska delas (utförs på fjärrenheten)."),
 
         ("Show RustDesk", "Visa MyDesk"),
 
-        ("This PC", "Denna dator"),
+        ("This PC", "Den här datorn"),
 
         ("or", "eller"),
 
-        ("Elevate", "Höj upp"),
+        ("Elevate", "Höj behörighet"),
 
-        ("Zoom cursor", "Zoom"),
+        ("Zoom cursor", "Skala muspekare"),
 
         ("Accept sessions via password", "Acceptera sessioner via lösenord"),
 
@@ -777,25 +777,25 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Accept sessions via both", "Acceptera sessioner via båda"),
 
-        ("Please wait for the remote side to accept your session request...", "Var god vänta på att klienten accepterar din förfrågan..."),
+        ("Please wait for the remote side to accept your session request...", "Vänta på att fjärrsidan accepterar din sessionsförfrågan..."),
 
-        ("One-time Password", "En-gångs lösenord"),
+        ("One-time Password", "Engångslösenord"),
 
-        ("Use one-time password", "Använd en-gångs lösenord"),
+        ("Use one-time password", "Använd engångslösenord"),
 
-        ("One-time password length", "Längd på en-gångs lösenord"),
+        ("One-time password length", "Längd på engångslösenord"),
 
         ("Request access to your device", "Begär åtkomst till din enhet"),
 
-        ("Hide connection management window", "Göm hanteringsfönster"),
+        ("Hide connection management window", "Dölj fönstret för anslutningshantering"),
 
-        ("hide_cm_tip", "Tillåt att gömma endast om accepterande sessioner med lösenord och permanenta lösenord"),
+        ("hide_cm_tip", "Tillåt endast döljande om sessioner accepteras via lösenord och permanent lösenord används"),
 
-        ("wayland_experiment_tip", "Stödet för Wayland är på experimentstadiet. Använd X11 om du behöver obevakad åtkomst."),
+        ("wayland_experiment_tip", "Stödet för Wayland är på experimentstadiet. Använd X11 om du behöver oövervakad åtkomst."),
 
         ("Right click to select tabs", "Högerklicka för att välja flikar"),
 
-        ("Skipped", "Hoppade över"),
+        ("Skipped", "Överhoppat"),
 
         ("Add to address book", "Lägg till i adressboken"),
 
@@ -803,13 +803,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Search", "Sök"),
 
-        ("Closed manually by web console", "Stängt manuellt av webkonsolen"),
+        ("Closed manually by web console", "Stängd manuellt av webbkonsolen"),
 
         ("Local keyboard type", "Lokal tangentbordstyp"),
 
         ("Select local keyboard type", "Välj lokal tangentbordstyp"),
 
-        ("software_render_tip", "Om du använder ett Nvidia-grafikkort under Linux och fjärrfönstret stängs direkt efter anslutning kan det hjälpa att byta till den öppna källkodsdrivrutinen Nouveau och välja mjukvarurendering. En omstart av programvaran krävs."),
+        ("software_render_tip", "Om du använder ett Nvidia-grafikkort under Linux och fjärrfönstret stängs direkt efter anslutning kan det hjälpa att byta till den öppna drivrutinen Nouveau och välja mjukvarurendering. Programvaran måste startas om."),
 
         ("Always use software rendering", "Använd alltid mjukvarurendering"),
 
@@ -817,13 +817,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("config_microphone", "För att kunna tala på distans måste du ge MyDesk behörigheten \"Spela in ljud\"."),
 
-        ("request_elevation_tip", "Du kan även begära förhöjd behörighet om någon finns på den andra sidan."),
+        ("request_elevation_tip", "Du kan även begära förhöjd behörighet om någon finns på fjärrsidan."),
 
         ("Wait", "Vänta"),
 
         ("Elevation Error", "Fel vid behörighetshöjning"),
 
-        ("Ask the remote user for authentication", "Fråga fjärranvändaren för autentisering"),
+        ("Ask the remote user for authentication", "Be fjärranvändaren om autentisering"),
 
         ("Choose this if the remote account is administrator", "Välj detta om fjärrkontot är administratör"),
 
@@ -833,7 +833,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Request Elevation", "Begär förhöjd behörighet"),
 
-        ("wait_accept_uac_tip", "Vänta tills fjärranvändaren accepterar UAC-dialogrutan."),
+        ("wait_accept_uac_tip", "Vänta på att fjärranvändaren accepterar UAC-dialogrutan."),
 
         ("Elevate successfully", "Behörigheten höjdes"),
 
@@ -849,23 +849,23 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Weak", "Svag"),
 
-        ("Medium", "Medium"),
+        ("Medium", "Medel"),
 
         ("Strong", "Stark"),
 
         ("Switch Sides", "Byt sidor"),
 
-        ("Please confirm if you want to share your desktop?", "Vänligen bekräfta att du vill dela ditt skrivbord?"),
+        ("Please confirm if you want to share your desktop?", "Vill du dela ditt skrivbord?"),
 
-        ("Display", "Display"),
+        ("Display", "Skärm"),
 
         ("Default View Style", "Standardvisningsstil"),
 
-        ("Default Scroll Style", "Standardscrollstil"),
+        ("Default Scroll Style", "Standardrullningsstil"),
 
         ("Default Image Quality", "Standardbildkvalitet"),
 
-        ("Default Codec", "Standard Kodek"),
+        ("Default Codec", "Standardkodek"),
 
         ("Bitrate", "Bithastighet"),
 
@@ -873,15 +873,15 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Auto", "Auto"),
 
-        ("Other Default Options", "Andra Standardinställningar"),
+        ("Other Default Options", "Övriga standardinställningar"),
 
         ("Voice call", "Röstsamtal"),
 
-        ("Text chat", "Meddelandechatt"),
+        ("Text chat", "Textchatt"),
 
-        ("Stop voice call", "Stoppa röstsamtal"),
+        ("Stop voice call", "Avsluta röstsamtal"),
 
-        ("relay_hint_tip", "Det kanske inte går att ansluta direkt; du kan försöka ansluta via relä. Om du vill använda en relä redan vid första försöket kan du lägga till suffixet \"/r\" efter ID:t eller välja alternativet \"Anslut alltid via relä\" i kortet för senaste sessioner om det finns."),
+        ("relay_hint_tip", "Det kanske inte går att ansluta direkt; du kan försöka ansluta via relä. Om du vill använda ett relä redan vid första försöket kan du lägga till suffixet \"/r\" efter ID:t eller välja alternativet \"Anslut alltid via relä\" i kortet för senaste sessioner om det finns."),
 
         ("Reconnect", "Återanslut"),
 
@@ -891,13 +891,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("No transfers in progress", "Inga överförningar pågår"),
 
-        ("Set one-time password length", "Ställ in engångslösenordets längd"),
+        ("Set one-time password length", "Ange längd på engångslösenord"),
 
-        ("RDP Settings", "RDP inställningar"),
+        ("RDP Settings", "RDP-inställningar"),
 
         ("Sort by", "Sortera efter"),
 
-        ("New Connection", "Ny Anslutning"),
+        ("New Connection", "Ny anslutning"),
 
         ("Restore", "Återställ"),
 
@@ -905,15 +905,15 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Maximize", "Maximera"),
 
-        ("Your Device", "Din Enhet"),
+        ("Your Device", "Din enhet"),
 
         ("empty_recent_tip", "Hoppsan, inga senaste sessioner!\nDags att planera en ny."),
 
-        ("empty_favorite_tip", "Inga favoritklienter ännu?\nLåt oss hitta någon att ansluta till och lägga till bland dina favoriter!"),
+        ("empty_favorite_tip", "Inga favoritenheter ännu?\nHitta en enhet att ansluta till och lägg till den bland dina favoriter!"),
 
-        ("empty_lan_tip", "Åh nej, det verkar som att vi inte har upptäckt några klienter ännu."),
+        ("empty_lan_tip", "Åh nej, det verkar som att inga enheter har upptäckts ännu."),
 
-        ("empty_address_book_tip", "Kära nån, det verkar inte finnas några klienter i din adressbok just nu."),
+        ("empty_address_book_tip", "Oj då, det verkar inte finnas några enheter i din adressbok just nu."),
 
         ("Empty Username", "Tomt användarnamn"),
 
@@ -921,7 +921,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Me", "Jag"),
 
-        ("identical_file_tip", "Den här filen är identisk med klientens."),
+        ("identical_file_tip", "Den här filen är identisk med filen på fjärrenheten."),
 
         ("show_monitors_tip", "Visa skärmar i verktygsfältet"),
 
@@ -945,7 +945,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Copy Fingerprint", "Kopiera fingeravtryck"),
 
-        ("no fingerprints", "inga fingeravtryck"),
+        ("no fingerprints", "Inga fingeravtryck"),
 
         ("Update", "Uppdatera"),
 
@@ -955,19 +955,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("resolution_custom_tip", "Anpassad upplösning"),
 
-        ("Collapse toolbar", "Komprimera verktygsfältet"),
+        ("Collapse toolbar", "Fäll ihop verktygsfältet"),
 
         ("Accept and Elevate", "Acceptera och höj behörighet"),
 
-        ("accept_and_elevate_btn_tooltip", "Acceptera anslutningen och höj UAC-behörigheter."),
+        ("accept_and_elevate_btn_tooltip", "Acceptera anslutningen och höj UAC-behörigheterna."),
 
-        ("clipboard_wait_response_timeout_tip", "Tidsgränsen för att vänta på kopieringssvar överskreds."),
+        ("clipboard_wait_response_timeout_tip", "Tidsgränsen för kopieringssvar överskreds."),
 
         ("Incoming connection", "Inkommande anslutning"),
 
         ("Outgoing connection", "Utgående anslutning"),
 
-        ("Exit", "Stäng"),
+        ("Exit", "Avsluta"),
 
         ("Open", "Öppna"),
 
@@ -975,9 +975,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Service", "Tjänst"),
 
-        ("Start", "Start"),
+        ("Start", "Starta"),
 
-        ("Stop", "Stopp"),
+        ("Stop", "Stoppa"),
 
         ("exceed_max_devices", "Du har nått det maximala antalet hanterade enheter."),
 
@@ -989,9 +989,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Move tab to new window", "Flytta flik till nytt fönster"),
 
-        ("Can not be empty", "Kan ej vara tom"),
+        ("Can not be empty", "Får inte vara tomt"),
 
-        ("Already exists", "Existerar redan"),
+        ("Already exists", "Finns redan"),
 
         ("Change Password", "Byt lösenord"),
 
@@ -1005,7 +1005,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Select", "Välj"),
 
-        ("Toggle Tags", "Växla flikar"),
+        ("Toggle Tags", "Visa/dölj taggar"),
 
         ("pull_ab_failed_tip", "Det gick inte att uppdatera adressboken"),
 
@@ -1017,21 +1017,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Primary Color", "Primärfärg"),
 
-        ("HSV Color", "HSV färg"),
+        ("HSV Color", "HSV-färg"),
 
         ("Installation Successful!", "Installationen lyckades!"),
 
         ("Installation failed!", "Installationen misslyckades!"),
 
-        ("Reverse mouse wheel", "Ändra riktning för scrollhjulet"),
+        ("Reverse mouse wheel", "Omvänd riktning för mushjulet"),
 
-        ("{} sessions", "{} sessioner"),
+        ("{} sessions", "Sessioner: {}"),
 
         ("scam_title", "Du kan vara utsatt för BEDRÄGERI!"),
 
-        ("scam_text1", "Om du talar i telefon med någon du INTE känner OCH litar på, som har bett dig använda MyDesk och starta tjänsten, fortsätt inte och lägg på omedelbart."),
+        ("scam_text1", "Om du pratar i telefon med någon du INTE känner OCH litar på, och personen har bett dig använda MyDesk och starta tjänsten, ska du inte fortsätta utan lägga på omedelbart."),
 
-        ("scam_text2", "De är troligen bedragare som försöker stjäla dina pengar eller annan privat information."),
+        ("scam_text2", "Det är troligen en bedragare som försöker stjäla dina pengar eller annan privat information."),
 
         ("Don't show again", "Visa inte igen"),
 
@@ -1043,9 +1043,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("auto_disconnect_option_tip", "Stäng inkommande sessioner automatiskt vid användarinaktivitet"),
 
-        ("Connection failed due to inactivity", "Anslutningen misslyckades på grund av inaktivitet"),
+        ("Connection failed due to inactivity", "Frånkopplad automatiskt på grund av inaktivitet"),
 
-        ("Check for software update on startup", "Kolla efter mjukvaruuppdateringar vid start"),
+        ("Check for software update on startup", "Sök efter programuppdateringar vid start"),
 
         ("upgrade_mydesk_server_pro_to_{}_tip", "Uppgradera MyDesk Server Pro till version {} eller senare!"),
 
@@ -1053,17 +1053,17 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Filter by intersection", "Filtrera efter snitt"),
 
-        ("Remove wallpaper during incoming sessions", "Dölj bakgrunden vid inkommande sessioner"),
+        ("Remove wallpaper during incoming sessions", "Dölj skrivbordsbakgrund vid inkommande sessioner"),
 
-        ("Test", "Test"),
+        ("Test", "Testa"),
 
-        ("display_is_plugged_out_msg", "Skärmen har kopplats ur, byter till den första skärmen."),
+        ("display_is_plugged_out_msg", "Skärmen har kopplats ur. Växlar till den första skärmen."),
 
         ("No displays", "Inga skärmar"),
 
         ("Open in new window", "Öppna i nytt fönster"),
 
-        ("Show displays as individual windows", "Visa skärmar som enskilda fönster"),
+        ("Show displays as individual windows", "Visa skärmar i separata fönster"),
 
         ("Use all my displays for the remote session", "Använd alla mina skärmar för fjärrsessionen"),
 
@@ -1079,55 +1079,55 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Plug out all", "Koppla ur alla"),
 
-        ("True color (4:4:4)", "Sann färg (4:4:4)"),
+        ("True color (4:4:4)", "Äkta färg (4:4:4)"),
 
         ("Enable blocking user input", "Aktivera blockering av användarinmatning"),
 
-        ("id_input_tip", "Du kan ange ett ID, en direkt IP-adress eller en domän med port (<domain>:<port>).\nOm du vill nå en enhet på en annan server lägger du till serveradressen (<id>@<server_address>?key=<key_value>), till exempel,\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nOm du vill nå en enhet på en offentlig server anger du \"<id>@public\"; nyckeln behövs inte för en offentlig server.\n\nOm du vill tvinga fram en reläanslutning vid första anslutningen lägger du till \"/r\" i slutet av ID:t, till exempel \"9123456234/r\"."),
+        ("id_input_tip", "Du kan ange ett ID, en direkt IP-adress eller en domän med port (<domain>:<port>).\nOm du vill nå en enhet på en annan server lägger du till serveradressen (<id>@<server_address>?key=<key_value>), till exempel:\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nOm du vill nå en enhet på en offentlig server anger du \"<id>@public\". Nyckeln behövs inte för en offentlig server.\n\nOm du vill tvinga fram en reläanslutning vid första anslutningen lägger du till \"/r\" i slutet av ID:t, till exempel \"9123456234/r\"."),
 
         ("privacy_mode_impl_mag_tip", "Läge 1"),
 
         ("privacy_mode_impl_virtual_display_tip", "Läge 2"),
 
-        ("Enter privacy mode", "Aktivera privatläge"),
+        ("Enter privacy mode", "Sekretessläge aktiverat"),
 
-        ("Exit privacy mode", "Inaktivera privatläge"),
+        ("Exit privacy mode", "Sekretessläge inaktiverat"),
 
-        ("idd_not_support_under_win10_2004_tip", "Indirekt skärmdrivrutin stöds inte. Windows 10 version 2004 eller senare krävs."),
+        ("idd_not_support_under_win10_2004_tip", "Indirekt skärmdrivrutin stöds inte. Windows 10, version 2004 eller senare krävs."),
 
         ("input_source_1_tip", "Inmatningskälla 1"),
 
         ("input_source_2_tip", "Inmatningskälla 2"),
 
-        ("Swap control-command key", "Byt control-command knapp"),
+        ("Swap control-command key", "Byt plats på Control- och Command-tangenterna"),
 
         ("swap-left-right-mouse", "Byt plats på vänster och höger musknapp"),
 
-        ("2FA code", "Tvåstegsverifieringskod"),
+        ("2FA code", "2FA-kod"),
 
         ("More", "Mer"),
 
-        ("enable-2fa-title", "Aktivera tvåstegsverifiering"),
+        ("enable-2fa-title", "Aktivera tvåfaktorsautentisering"),
 
-        ("enable-2fa-desc", "Konfigurera din autentiseringsapp nu. Du kan använda en autentiseringsapp som Authy, Microsoft Authenticator eller Google Authenticator på din telefon eller dator.\n\nSkanna QR-koden med din app och ange koden som appen visar för att aktivera tvåstegsverifiering."),
+        ("enable-2fa-desc", "Konfigurera din autentiseringsapp nu. Du kan använda en autentiseringsapp som Authy, Microsoft Authenticator eller Google Authenticator på din telefon eller dator.\n\nSkanna QR-koden med din app och ange koden som appen visar för att aktivera tvåfaktorsautentisering."),
 
         ("wrong-2fa-code", "Det går inte att verifiera koden. Kontrollera att koden och de lokala tidsinställningarna är korrekta"),
 
-        ("enter-2fa-title", "Tvåstegsverifiering"),
+        ("enter-2fa-title", "Tvåfaktorsautentisering"),
 
-        ("Email verification code must be 6 characters.", "Mailverifikationskoden måste vara 6 tecken."),
+        ("Email verification code must be 6 characters.", "E-postverifieringskoden måste bestå av 6 tecken."),
 
-        ("2FA code must be 6 digits.", "Tvåstegsverifikationskoden måste vara 6 siffor."),
+        ("2FA code must be 6 digits.", "2FA-koden måste bestå av 6 siffror."),
 
-        ("Multiple Windows sessions found", "Flera Windows sessioner hittades"),
+        ("Multiple Windows sessions found", "Flera Windows-sessioner hittades"),
 
         ("Please select the session you want to connect to", "Välj den session du vill ansluta till"),
 
         ("powered_by_me", "Drivs av MyDesk"),
 
-        ("outgoing_only_desk_tip", "Detta är en anpassad utgåva.\nDu kan ansluta till andra enheter, men andra enheter kan inte ansluta till din enhet."),
+        ("outgoing_only_desk_tip", "Det här är en anpassad utgåva.\nDu kan ansluta till andra enheter, men andra enheter kan inte ansluta till din enhet."),
 
-        ("preset_password_warning", "Denna anpassade utgåva levereras med ett förinställt lösenord. Vem som helst som känner till lösenordet kan få full kontroll över din enhet. Om du inte förväntade dig detta, avinstallera programvaran omedelbart."),
+        ("preset_password_warning", "Den här anpassade utgåvan levereras med ett förinställt lösenord. Vem som helst som känner till lösenordet kan få full kontroll över din enhet. Om du inte förväntade dig det här bör du avinstallera programvaran omedelbart."),
 
         ("Security Alert", "Säkerhetsvarning"),
 
@@ -1137,13 +1137,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Owner", "Ägare"),
 
-        ("Set shared password", "Välj delat lösenord"),
+        ("Set shared password", "Ange delat lösenord"),
 
-        ("Exist in", "Existerar i"),
+        ("Exist in", "Finns i"),
 
         ("Read-only", "Skrivskyddad"),
 
-        ("Read/Write", "Läs/Skriv"),
+        ("Read/Write", "Läs/skriv"),
 
         ("Full Control", "Full kontroll"),
 
@@ -1155,13 +1155,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("allow-only-conn-window-open-tip", "Tillåt endast anslutning om MyDesk-fönstret är öppet"),
 
-        ("no_need_privacy_mode_no_physical_displays_tip", "Inga fysiska skärmar, inget behov av att använda säkerhetsläget."),
+        ("no_need_privacy_mode_no_physical_displays_tip", "Inga fysiska skärmar finns, så sekretessläget behövs inte."),
 
-        ("Follow remote cursor", "Följ fjärrpekaren"),
+        ("Follow remote cursor", "Följ fjärrmuspekare"),
 
         ("Follow remote window focus", "Följ fjärrfönstrets fokus"),
 
-        ("default_proxy_tip", "Standardprotokoll och port är Socks5 och 1080"),
+        ("default_proxy_tip", "Standardprotokoll och standardport är SOCKS5 och 1080"),
 
         ("no_audio_input_device_tip", "Ingen ljudinmatningsenhet hittades."),
 
@@ -1169,33 +1169,33 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Outgoing", "Utgående"),
 
-        ("Clear Wayland screen selection", "Rensa wayland-skärmens val"),
+        ("Clear Wayland screen selection", "Rensa skärmval för Wayland"),
 
         ("clear_Wayland_screen_selection_tip", "När du har rensat skärmvalet kan du välja om skärmen som ska delas."),
 
-        ("confirm_clear_Wayland_screen_selection_tip", "Är du säker på att du vill rensa Wayland-skärmvalet?"),
+        ("confirm_clear_Wayland_screen_selection_tip", "Är du säker på att du vill rensa skärmvalet för Wayland?"),
 
         ("android_new_voice_call_tip", "En ny begäran om röstsamtal togs emot. Om du accepterar växlar ljudet till röstkommunikation."),
 
-        ("texture_render_tip", "Använd texturrendering för att göra bilderna jämnare. Du kan prova att inaktivera detta alternativ om du stöter på renderingsproblem."),
+        ("texture_render_tip", "Använd texturrendering för att göra bilden mjukare. Du kan prova att inaktivera det här alternativet om du stöter på renderingsproblem."),
 
         ("Use texture rendering", "Använd texturrendering"),
 
         ("Floating window", "Flytande fönster"),
 
-        ("floating_window_tip", "Det hjälper till att hålla MyDesk-bakgrundstjänsten igång"),
+        ("floating_window_tip", "Hjälper till att hålla bakgrundstjänsten för MyDesk igång"),
 
-        ("Keep screen on", "Behåll skärmen på"),
+        ("Keep screen on", "Håll skärmen tänd"),
 
         ("Never", "Aldrig"),
 
         ("During controlled", "Under fjärrstyrning"),
 
-        ("During service is on", "Medan tjänsten är på"),
+        ("During service is on", "Medan tjänsten körs"),
 
         ("Capture screen using DirectX", "Spela in skärmen med DirectX"),
 
-        ("Back", "Bak"),
+        ("Back", "Tillbaka"),
 
         ("Apps", "Appar"),
 
@@ -1205,7 +1205,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Power", "Strömbrytare"),
 
-        ("Telegram bot", "Telegram bot"),
+        ("Telegram bot", "Telegram-bot"),
 
         ("enable-bot-tip", "Om du aktiverar den här funktionen kan du ta emot 2FA-koden från din bot. Den kan även fungera som en anslutningsavisering."),
 
@@ -1217,19 +1217,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("About RustDesk", "Om MyDesk"),
 
-        ("Send clipboard keystrokes", "Skicka knappkombination för urklipp"),
+        ("Send clipboard keystrokes", "Skicka urklipp som tangenttryckningar"),
 
-        ("network_error_tip", "Kontrollera din nätverksanslutning och klicka sedan på försök igen."),
+        ("network_error_tip", "Kontrollera din nätverksanslutning och klicka sedan på Försök igen."),
 
-        ("Unlock with PIN", "Lås upp med PIN"),
+        ("Unlock with PIN", "Lås upp med PIN-kod"),
 
-        ("Requires at least {} characters", "Kräver minst {} tecken}"),
+        ("Requires at least {} characters", "Kräver minst {} tecken"),
 
-        ("Wrong PIN", "Fel PIN"),
+        ("Wrong PIN", "Fel PIN-kod"),
 
-        ("Set PIN", "Välj PIN"),
+        ("Set PIN", "Ange PIN-kod"),
 
-        ("Enable trusted devices", "Tillåt betrodda enheter"),
+        ("Enable trusted devices", "Aktivera betrodda enheter"),
 
         ("Manage trusted devices", "Hantera betrodda enheter"),
 
@@ -1239,11 +1239,11 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("enable-trusted-devices-tip", "Hoppa över 2FA-verifiering på betrodda enheter"),
 
-        ("Parent directory", "Föräldrakatalog"),
+        ("Parent directory", "Överordnad katalog"),
 
         ("Resume", "Återuppta"),
 
-        ("Invalid file name", "Felaktigt filnamn"),
+        ("Invalid file name", "Ogiltigt filnamn"),
 
         ("one-way-file-transfer-tip", "Enkelriktad filöverföring är aktiverad på den kontrollerade sidan."),
 
@@ -1251,7 +1251,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Authenticate", "Autentisera"),
 
-        ("web_id_input_tip", "Du kan ange ett ID på samma server; direkt IP-åtkomst stöds inte i webbklienten.\nOm du vill nå en enhet på en annan server lägger du till serveradressen (<id>@<server_address>?key=<key_value>), till exempel,\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nOm du vill nå en enhet på en offentlig server anger du \"<id>@public\"; nyckeln behövs inte för en offentlig server."),
+        ("web_id_input_tip", "Du kan ange ett ID på samma server. Direkt IP-åtkomst stöds inte i webbklienten.\nOm du vill nå en enhet på en annan server lägger du till serveradressen (<id>@<server_address>?key=<key_value>), till exempel:\n9123456234@192.168.16.1:31117?key=5Qbwsde3unUcJBtrx9ZkvUmwFNoExHzpryHuPUdqlWM=.\nOm du vill nå en enhet på en offentlig server anger du \"<id>@public\". Nyckeln behövs inte för en offentlig server."),
 
         ("Download", "Ladda ner"),
 
@@ -1271,9 +1271,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("upgrade_remote_mydesk_client_to_{}_tip", "Uppgradera MyDesk-klienten till version {} eller senare på fjärrsidan!"),
 
-        ("d3d_render_tip", "När D3D-rendering är aktiverat kan fjärrstyrningsskärmen vara svart på vissa maskiner."),
+        ("d3d_render_tip", "När D3D-rendering är aktiverad kan fjärrstyrningsskärmen bli svart på vissa datorer."),
 
-        ("Use D3D rendering", "Använd D3D rendering"),
+        ("Use D3D rendering", "Använd D3D-rendering"),
 
         ("Printer", "Skrivare"),
 
@@ -1281,17 +1281,17 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("printer-requires-installed-{}-client-tip", "För att kunna använda fjärrutskrift måste {} vara installerat på den här enheten."),
 
-        ("printer-{}-not-installed-tip", "Skrivaren {} är inte installerad."),
+        ("printer-{}-not-installed-tip", "{}-skrivaren är inte installerad."),
 
-        ("printer-{}-ready-tip", "Skrivaren {} är installerad och klar att användas."),
+        ("printer-{}-ready-tip", "{}-skrivaren är installerad och klar att användas."),
 
-        ("Install {} Printer", "Installera {} skrivare"),
+        ("Install {} Printer", "Installera {}-skrivare"),
 
-        ("Outgoing Print Jobs", "Utgående skrivarjobb"),
+        ("Outgoing Print Jobs", "Utgående utskriftsjobb"),
 
-        ("Incoming Print Jobs", "Inkommande skrivarjobb"),
+        ("Incoming Print Jobs", "Inkommande utskriftsjobb"),
 
-        ("Incoming Print Job", "Inkommande skrivarjobb"),
+        ("Incoming Print Job", "Inkommande utskriftsjobb"),
 
         ("use-the-default-printer-tip", "Använd standardskrivaren"),
 
@@ -1299,7 +1299,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("auto-print-tip", "Skriv ut automatiskt med den valda skrivaren."),
 
-        ("print-incoming-job-confirm-tip", "Du har tagit emot ett utskriftsjobb från fjärrsidan. Vill du köra det på din sida?"),
+        ("print-incoming-job-confirm-tip", "Du har tagit emot ett utskriftsjobb från fjärrsidan. Vill du skriva ut det på din sida?"),
 
         ("remote-printing-disallowed-tile-tip", "Fjärrutskrift tillåts inte"),
 
@@ -1313,9 +1313,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Taking screenshot", "Tar skärmbild"),
 
-        ("screenshot-merged-screen-not-supported-tip", "Sammanslagning av skärmdumpar från flera skärmar stöds för närvarande inte. Byt till en enda skärm och försök igen."),
+        ("screenshot-merged-screen-not-supported-tip", "Sammanslagning av skärmbilder från flera skärmar stöds för närvarande inte. Byt till en enda skärm och försök igen."),
 
-        ("screenshot-action-tip", "Välj hur du vill fortsätta med skärmdumpen."),
+        ("screenshot-action-tip", "Välj hur du vill fortsätta med skärmbilden."),
 
         ("Save as", "Spara som"),
 
@@ -1325,13 +1325,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Import Folder", "Importera mapp"),
 
-        ("Copy to clipboard", "Kppiera till urklipp"),
+        ("Copy to clipboard", "Kopiera till urklipp"),
 
         ("Enable remote printer", "Aktivera fjärrskrivare"),
 
         ("Downloading {}", "Laddar ner {}"),
 
-        ("{} Update", "{} Uppdatera"),
+        ("{} Update", "Uppdatering av {}"),
 
         ("{}-to-update-tip", "{} stängs nu och installerar den nya versionen."),
 
@@ -1351,9 +1351,9 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Numeric one-time password", "Numeriskt engångslösenord"),
 
-        ("Enable IPv6 P2P connection", "Aktivera IPv6 P2P anslutning"),
+        ("Enable IPv6 P2P connection", "Aktivera IPv6 P2P-anslutning"),
 
-        ("Enable UDP hole punching", "Aktivera UDP hålslagning"),
+        ("Enable UDP hole punching", "Aktivera UDP hole punching"),
 
         ("View camera", "Visa kamera"),
 
@@ -1369,25 +1369,25 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("New tab", "Ny flik"),
 
-        ("Keep terminal sessions on disconnect", "Behåll terminalsessioner vid frånkpppling"),
+        ("Keep terminal sessions on disconnect", "Behåll terminalsessioner vid frånkoppling"),
 
-        ("Terminal (Run as administrator)", "Terminal (Kör som administratör)"),
+        ("Terminal (Run as administrator)", "Terminal (kör som administratör)"),
 
         ("terminal-admin-login-tip", "Ange administratörens användarnamn och lösenord för den kontrollerade sidan."),
 
-        ("Failed to get user token.", "Misslyckades med att hämta användartoken."),
+        ("Failed to get user token.", "Det gick inte att hämta användartoken."),
 
         ("Incorrect username or password.", "Felaktigt användarnamn eller lösenord."),
 
-        ("The user is not an administrator.", "Användaren är inte en administratör."),
+        ("The user is not an administrator.", "Användaren är inte administratör."),
 
-        ("Failed to check if the user is an administrator.", "Misslyckades med att kontrollera om användaren är administratör."),
+        ("Failed to check if the user is an administrator.", "Det gick inte att kontrollera om användaren är administratör."),
 
         ("Supported only in the installed version.", "Stöds endast i den installerade versionen."),
 
         ("elevation_username_tip", "Ange användarnamn eller domän\\användarnamn"),
 
-        ("Preparing for installation ...", "Förbereder för installation ..."),
+        ("Preparing for installation ...", "Förbereder installation..."),
 
         ("Show my cursor", "Visa min muspekare"),
 
@@ -1413,19 +1413,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Alias", "Alias"),
 
-        ("ScrollEdge", "Skrolla vid kant"),
+        ("ScrollEdge", "Kantrullning"),
 
         ("Allow insecure TLS fallback", "Tillåt osäker TLS-reserv"),
 
-        ("allow-insecure-tls-fallback-tip", "Som standard verifierar MyDesk serverns certifikat för protokoll som använder TLS.\nMed detta alternativ aktiverat hoppar MyDesk över verifieringssteget och fortsätter om verifieringen misslyckas."),
+        ("allow-insecure-tls-fallback-tip", "Som standard verifierar MyDesk serverns certifikat för protokoll som använder TLS.\nMed det här alternativet aktiverat hoppar MyDesk över verifieringssteget och fortsätter om verifieringen misslyckas."),
 
         ("Disable UDP", "Inaktivera UDP"),
 
-        ("disable-udp-tip", "Styr om endast TCP ska användas.\nNär detta alternativ är aktiverat använder MyDesk inte längre UDP 31116, utan TCP 31116 används i stället."),
+        ("disable-udp-tip", "Styr om endast TCP ska användas.\nNär det här alternativet är aktiverat använder MyDesk inte längre UDP 31116, utan TCP 31116 används i stället."),
 
-        ("server-oss-not-support-tip", "OBS: MyDesk server OSS inkluderar inte denna funktion."),
+        ("server-oss-not-support-tip", "OBS: MyDesk Server OSS inkluderar inte den här funktionen."),
 
-        ("input note here", "ange anteckning här"),
+        ("input note here", "Ange anteckning här"),
 
         ("note-at-conn-end-tip", "Be om anteckning vid anslutningens slut"),
 
@@ -1433,7 +1433,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Relative mouse mode", "Relativt musläge"),
 
-        ("rel-mouse-not-supported-peer-tip", "Relativt musläge stöds inte av den anslutna klienten."),
+        ("rel-mouse-not-supported-peer-tip", "Relativt musläge stöds inte av den anslutna motparten."),
 
         ("rel-mouse-not-ready-tip", "Relativt musläge är inte klart ännu. Försök igen."),
 
@@ -1457,7 +1457,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("preset-password-in-use-tip", "Förinställt lösenord används för närvarande."),
 
-        ("Enable privacy mode", "Aktivera säkerhetsläge"),
+        ("Enable privacy mode", "Aktivera sekretessläge"),
 
         ("allow-remote-toolbar-docking-any-edge", "Tillåt dockning av fjärrverktygsfältet vid valfri fönsterkant"),
 
@@ -1477,7 +1477,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("wayland-keyboard-input-consent-tip", "Det du skriver på den här fjärrdatorn (inklusive lösenord) kan läsas av andra appar på den."),
 
-        ("wayland-keyboard-input-applies-to-tip", "Detta val gäller för:"),
+        ("wayland-keyboard-input-applies-to-tip", "Det här valet gäller för:"),
 
         ("wayland-soft-keyboard-input-label", "Inmatning med skärmtangentbord"),
 
@@ -1497,13 +1497,13 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("#{} monitor", "Skärm {}"),
 
-        ("conn-e2ee-unavailable-tip", "End-to-end-kryptering kunde inte verifieras.\nFjärrenheten kan fortfarande konfigureras. Försök igen senare.\nOm detta fortsätter kan servern vara opålitlig.\nFortsätta ändå?"),
+        ("conn-e2ee-unavailable-tip", "End-to-end-kryptering kunde inte verifieras.\nFjärrenheten kanske fortfarande håller på att ställas in. Försök igen senare.\nOm detta fortsätter kan servern vara opålitlig.\nVill du fortsätta ändå?"),
 
         ("ID whitelisting", "ID-vitlistning"),
 
         ("Use ID whitelisting", "Använd ID-vitlistning"),
 
-        ("id_whitelist_tip", "Bara vitlistade ID:n kan koppla upp till mig"),
+        ("id_whitelist_tip", "Endast vitlistade ID:n kan nå mig"),
 
         ("id_whitelist_wildcard_tip", "Jokertecken stöds: '*' matchar valfritt antal tecken, '?' matchar exakt ett tecken"),
 
@@ -1513,21 +1513,21 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Your ip is blocked by the peer", "Din IP-adress är blockerad av motparten"),
 
-        ("id_whitelist_caveat_tip", "ID:t rapporteras av klienten som ansluter. Vitlistan minskar exponeringen och ersätter inte lösenord eller 2FA"),
+        ("id_whitelist_caveat_tip", "ID:t rapporteras av klienten som ansluter. Vitlistan minskar exponeringen och ersätter inte lösenord eller 2FA."),
 
-        ("whitelist_cidr_tip", "CIDR-notation stöds, till exempel 192.168.1.0/24"),
+        ("whitelist_cidr_tip", "CIDR-notation stöds, till exempel 203.0.113.0/24"),
 
         ("Continue", "Fortsätt"),
 
         ("Browser didn't open? Use the url below to sign in.", "Öppnades inte webbläsaren? Använd URL:en nedan för att logga in."),
 
-        ("Lock canvas", "Lås canvas"),
+        ("Lock canvas", "Lås vy"),
 
         ("Sync clipboard between sessions", "Synkronisera urklipp mellan sessioner"),
 
         ("sync-clipboard-between-sessions-tip", "Text eller bilder som kopieras i en fjärrsession skickas även till urklipp i dina andra anslutna sessioner."),
 
-        ("terminal-clipboard-write-tip", ""),
+        ("terminal-clipboard-write-tip", "En app i terminalen vill kopiera text till urklippet på den här enheten. Om du tillåter det gäller behörigheten för terminalappar i alla anslutningar tills du stänger av den i Inställningar. Manuell kopiering och inklistring påverkas inte."),
 
         ("Allow terminal apps to copy to clipboard", ""),
 
@@ -1537,33 +1537,36 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("port-forward-mux-tip", "Låt alla anslutningar i en portvidarebefordran gå via en enda anslutning till motparten, i stället för att ansluta och logga in på nytt för varje anslutning."),
 
-        ("Enable WebRTC P2P connection", "Aktivera WebRTC P2P anslutning"),
+        ("Enable WebRTC P2P connection", "Aktivera WebRTC P2P-anslutning"),
 
-        ("Enable TCP hole punching", "Aktivera TCP hålslagning"),
+        ("Enable TCP hole punching", "Aktivera TCP hole punching"),
 
         ("doc_mac_permission", "https://rustdesk.com/docs/en/client/mac/#enable-permissions"),
+
         ("doc_fix_wayland", "https://rustdesk.com/docs/en/client/linux/#x11-required"),
+
         ("The screen sharing request was declined on the remote device", "Begäran om skärmdelning avvisades på fjärrenheten"),
 
         ("The screen sharing request timed out on the remote device", "Begäran om skärmdelning nådde tidsgränsen på fjärrenheten"),
 
-        ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", "MyDesk kan inte nå skrivbordssessionen på fjärrenheten, kontrollera att en session körs och att MyDesk kan använda den"),
+        ("RustDesk cannot reach the desktop session on the remote device, check that a desktop session is running and that RustDesk can use it", "MyDesk kan inte nå skrivbordssessionen på fjärrenheten. Kontrollera att en skrivbordssession körs och att MyDesk kan använda den"),
 
-        ("The desktop portal on the remote device is missing a capability needed for screen sharing or remote control, its backend may not be installed", "Skrivbordsportalen på fjärrenheten saknar en funktion som krävs för skärmdelning eller fjärrstyrning, dess bakände är kanske inte installerad"),
+        ("The desktop portal on the remote device is missing a capability needed for screen sharing or remote control, its backend may not be installed", "Skrivbordsportalen på fjärrenheten saknar en funktion som krävs för skärmdelning eller fjärrstyrning. Dess backend kanske inte är installerad"),
 
         ("Screen sharing was approved on the remote device, but the PipeWire connection could not be opened", "Skärmdelning godkändes på fjärrenheten, men PipeWire-anslutningen kunde inte öppnas"),
 
         ("The screen sharing request ended without completing on the remote device", "Begäran om skärmdelning på fjärrenheten avslutades utan att slutföras"),
 
-        ("RustDesk could not obtain a usable screen from the XDG Desktop Portal, the PipeWire library may be too old", "MyDesk fick ingen användbar skärm från XDG Desktop Portal, PipeWire-biblioteket kan vara för gammalt"),
+        ("RustDesk could not obtain a usable screen from the XDG Desktop Portal, the PipeWire library may be too old", "MyDesk kunde inte hämta en användbar skärm från XDG Desktop Portal. PipeWire-biblioteket kan vara för gammalt"),
 
         ("RustDesk could not load a GStreamer component needed for screen capture ({})", "MyDesk kunde inte läsa in en GStreamer-komponent som krävs för skärminspelning ({})"),
 
-        ("Relay fallback delay in seconds", "Fördröjning innan relä används i sekunder"),
+        ("Relay fallback delay in seconds", "Fördröjning innan relä används (sekunder)"),
 
-        ("relay-fallback-delay-tip", "Hur länge en redan upprättad reläanslutning väntar på den direkta WebRTC-anslutningen innan den används i stället. Öka värdet för att ge en långsam direktanslutning mer tid; sänk det för att snabbare falla tillbaka på reläet i nätverk där direktanslutning inte är möjlig. Lämna tomt för standardvärdet 2.5 sekunder."),
+        ("relay-fallback-delay-tip", "Hur länge en redan upprättad reläanslutning väntar på den direkta WebRTC-anslutningen innan den används i stället. Öka värdet för att ge en långsam direktanslutning mer tid, eller sänk det för att snabbare använda reläet i nätverk där direktanslutning inte är möjlig. Lämna tomt för standardvärdet 2,5 sekunder."),
 
-        ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", ""),
+        ("To start a voice call, enable \"Audio capture\" on the \"Share screen\" page.", "Aktivera \"Ljudinspelning\" på sidan \"Dela skärm\" för att starta ett röstsamtal."),
+
         ("Keyboard shortcuts", ""),
 
         ("Configure shortcuts...", ""),
@@ -1572,19 +1575,19 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("shortcut-page-description", ""),
 
-        ("shortcut-passthrough-tip", ""),
+        ("shortcut-passthrough-tip", "När det här alternativet är på skickas alla kopplade kombinationer vidare till fjärrenheten. Användbart när en kombination krockar med något du behöver på fjärrenheten."),
 
         ("Pass-through to remote", ""),
 
         ("Reset to defaults", ""),
 
-        ("shortcut-reset-confirm-tip", ""),
+        ("shortcut-reset-confirm-tip", "Det här ersätter alla nuvarande kortkommandon med standarduppsättningen. Vill du fortsätta?"),
 
         ("Monitor", ""),
 
         ("Keyboard", ""),
 
-        ("Toggle fullscreen", ""),
+        ("Toggle fullscreen", "Växla helskärm"),
 
         ("Switch to next display", ""),
 
@@ -1620,42 +1623,85 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Valid", ""),
 
-        ("shortcut-mobile-physical-keyboard-tip", ""),
+        ("shortcut-mobile-physical-keyboard-tip", "Registrering av kortkommandon kräver ett fysiskt tangentbord. Skärmtangentbord stöds inte."),
 
-        ("shortcut-key-not-supported", ""),
+        ("shortcut-key-not-supported", "\"{}\" kan inte användas som kortkommando."),
 
         ("On", ""),
 
         ("Off", ""),
 
         ("api_server_connection_tip", "Din anpassade server använder okrypterad HTTP. Kontakta din administratör för att aktivera HTTPS."),
-        ("api_server_empty_tip", "När API Server är tom använder din anpassade server HTTP som standard. Kontakta din administratör för att aktivera HTTPS."),
+
+        ("api_server_empty_tip", "När API-server är tomt använder din anpassade server HTTP som standard. Kontakta din administratör för att aktivera HTTPS."),
+
         ("RustDesk storage", "MyDesk-lagring"),
+
         ("Other folders", "Andra mappar"),
+
         ("Choose which folder remote devices can access.", "Välj vilken mapp fjärrenheter kan komma åt."),
+
         ("android-logs-folder-tip", "Välj Android → media för att lagra loggfiler."),
+
         ("Choose folder", "Välj mapp"),
+
         ("Please select Android → media.", "Välj Android → media."),
+
         ("Trust duration (days)", "Förtroendeperiod (dagar)"),
+
         ("Renew trust", "Förnya förtroende"),
+
         ("install-directory-not-empty-tip", "Den valda mappen är inte tom. Installationen kan radera befintliga data. Överväg att välja en annan mapp."),
+
         ("Request approval", "Begär godkännande"),
+
         ("Forever", "För alltid"),
 
-        ("username-login-disabled-oidc-unavailable", "Inloggning med användarnamn och lösenord är inaktiverad, och inga OIDC-inloggningsmetoder är tillgängliga."),
+        ("username-login-disabled-oidc-unavailable", "Inloggning med användarnamn och lösenord är inaktiverad och inga OIDC-inloggningsmetoder är tillgängliga."),
 
         ("Use DRM screen capture", "Använd DRM-skärminspelning"),
 
-        ("drm-capture-tip", "Fångar skärmen direkt från grafikkortet via MyDesk-tjänsten, utan Waylands fråga om skärmdelning, även på inloggningsskärmen. Fungerar kanske inte på alla enheter; om anslutningar fortfarande ber om skärmdelning, stäng av detta eller använd X11. Att ändra detta kopplar från aktuella sessioner."),
+        ("drm-capture-tip", "Fångar skärmen direkt från grafikkortet via MyDesk-tjänsten utan skärmdelningsfrågan i Wayland, även på inloggningsskärmen. Fungerar kanske inte på alla enheter; om anslutningar fortfarande ber om skärmdelning stänger du av det här alternativet eller använder X11. Om du ändrar inställningen kopplas aktuella sessioner från."),
 
-        ("wayland-drm-tip", "Prova DRM-skärminspelning för obevakad åtkomst på Wayland, eller använd X11 om det inte fungerar."),
+        ("wayland-drm-tip", "Prova DRM-skärminspelning för oövervakad åtkomst på Wayland, eller använd X11 om det inte fungerar."),
 
-        ("login-wayland-drm-tip", "Prova DRM-skärminspelning för att nå Waylands inloggningsskärm, eller byt den till X11."),
+        ("login-wayland-drm-tip", "Prova DRM-skärminspelning för att nå inloggningsskärmen i Wayland, eller byt till X11."),
+
         ("Keyboard mode", "Tangentbordsläge"),
+
         ("Enable Unicode input", "Aktivera Unicode-inmatning"),
+
         ("unicode-input-tip", "Fånga Unicode-text som skickas av verktyg som KeePassXC Auto-Type. Kräver inmatningskälla 1."),
 
         ("Remote terminal access requires an active desktop session", "Fjärråtkomst till terminalen kräver en aktiv skrivbordssession"),
+
+        ("IP blacklisting", ""),
+
+        ("ip_blacklist_tip", ""),
+
+        ("Use IP blacklisting", "Använd spärrlista för IP-adresser"),
+
+        ("MCP server", ""),
+
+        ("Enable MCP server", ""),
+
+        ("Running", ""),
+
+        ("Starting...", ""),
+
+        ("MCP connection request", ""),
+
+        ("Agent control request", ""),
+
+        ("An AI agent asks to take exclusive control of {}. Your input is blocked until you take over again.", ""),
+
+        ("AI agent is in control", ""),
+
+        ("Take over", ""),
+
+        ("mcp-server-tip", ""),
+
+        ("An MCP client wants to connect to {} and take initial control. Your input is blocked until you take over. Allow?", ""),
     ].iter().cloned().collect();
 }
 
