@@ -24,7 +24,7 @@ class _Model extends FfiModel {
   void handlePeerInfo(Map<String, dynamic> evt, String id, bool isCache) {}
 }
 
-class _Binding extends Fake implements RustdeskImpl {
+class _Binding extends Fake implements MydeskImpl {
   bool lastTab = true;
   bool viewOnly = false;
 
@@ -158,7 +158,7 @@ void main() {
         closed.add,
         (_) {});
 
-    expect(await close(), contains('RustDesk window'));
+    expect(await close(), contains('MyDesk window'));
     expect(closed, isEmpty);
     binding.lastTab = false;
     expect(await close(), isTrue);

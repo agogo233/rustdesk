@@ -30,7 +30,7 @@ pub fn is_sync_clipboard_between_sessions_enabled() -> bool {
 }
 
 // This format is used to store the flag in the clipboard.
-const RUSTDESK_CLIPBOARD_OWNER_FORMAT: &'static str = "dyn.com.rustdesk.owner";
+const MYDESK_CLIPBOARD_OWNER_FORMAT: &'static str = "dyn.com.mydesk.owner";
 
 // Add special format for Excel XML Spreadsheet
 const CLIPBOARD_FORMAT_EXCEL_XML_SPREADSHEET: &'static str = "XML Spreadsheet";
@@ -72,7 +72,7 @@ const SUPPORTED_FORMATS: &[ClipboardFormat] = &[
     #[cfg(feature = "unix-file-copy-paste")]
     ClipboardFormat::FileUrl,
     ClipboardFormat::Special(CLIPBOARD_FORMAT_EXCEL_XML_SPREADSHEET),
-    ClipboardFormat::Special(RUSTDESK_CLIPBOARD_OWNER_FORMAT),
+    ClipboardFormat::Special(MYDESK_CLIPBOARD_OWNER_FORMAT),
 ];
 
 #[cfg(not(target_os = "android"))]
@@ -188,17 +188,17 @@ fn read_clipboard_message(
 }
 
 #[cfg(all(feature = "unix-file-copy-paste", target_os = "macos"))]
-pub fn is_file_url_set_by_rustdesk(url: &Vec<String>) -> bool {
+pub fn is_file_url_set_by_mydesk(url: &Vec<String>) -> bool {
     if url.len() != 1 {
         return false;
     }
     url.iter()
         .next()
         .map(|s| {
-            // `.rustdesk_<uuid>` in the per-user temporary folder, see `placeholder_dir()`.
+            // `.mydesk_<uuid>` in the per-user temporary folder, see `placeholder_dir()`.
             s.rsplit('/')
                 .next()
-                .and_then(|name| name.strip_prefix(".rustdesk_"))
+                .and_then(|name| name.strip_prefix(".mydesk_"))
                 .map_or(false, |id| id.parse::<uuid::Uuid>().is_ok())
         })
         .unwrap_or(false)
@@ -206,17 +206,17 @@ pub fn is_file_url_set_by_rustdesk(url: &Vec<String>) -> bool {
 
 #[cfg(all(test, feature = "unix-file-copy-paste", target_os = "macos"))]
 mod placeholder_url_tests {
-    use super::is_file_url_set_by_rustdesk;
+    use super::is_file_url_set_by_mydesk;
 
     #[test]
     fn placeholder_in_user_temp_dir_is_not_synced_back() {
         let url = format!(
-            "file:////var/folders/ab/cd/T/.rustdesk_{}",
+            "file:////var/folders/ab/cd/T/.mydesk_{}",
             uuid::Uuid::new_v4()
         );
-        assert!(is_file_url_set_by_rustdesk(&vec![url.clone()]));
-        assert!(is_file_url_set_by_rustdesk(&vec![url[7..].to_string()]));
-        assert!(!is_file_url_set_by_rustdesk(&vec![
+        assert!(is_file_url_set_by_mydesk(&vec![url.clone()]));
+        assert!(is_file_url_set_by_mydesk(&vec![url[7..].to_string()]));
+        assert!(!is_file_url_set_by_mydesk(&vec![
             "file:///Users/me/report.pdf".to_string()
         ]));
     }
@@ -347,12 +347,12 @@ impl Drop for ClipboardReservation<'_> {
 fn decompressed_size(content: &[u8], limit: usize) -> ResultType<usize> {
     use zstd::zstd_safe::{find_frame_compressed_size, get_frame_content_size};
 
-    // RustDesk sends one sized frame. A header only describes the first frame.
+    // MyDesk sends one sized frame. A header only describes the first frame.
     let size = match get_frame_content_size(content) {
         Ok(Some(size)) if find_frame_compressed_size(content) == Ok(content.len()) => size,
         _ => {
             // Count unsized or concatenated frames without growing an output buffer.
-            // Cap the decoder's own history at 8 MiB (RustDesk level 3 uses up to 2 MiB).
+            // Cap the decoder's own history at 8 MiB (MyDesk level 3 uses up to 2 MiB).
             let mut decoder = zstd::Decoder::with_buffer(content)?;
             decoder.window_log_max(23)?;
             io::copy(&mut decoder.take(limit as u64 + 1), &mut io::sink())?
@@ -481,11 +481,11 @@ fn do_update_clipboard_(mut to_update_data: Vec<ClipboardData>, side: ClipboardS
 #[cfg(not(target_os = "android"))]
 fn append_owner_marker(mut data: Vec<ClipboardData>, side: ClipboardSide) -> Vec<ClipboardData> {
     let marker = ClipboardData::Special((
-        RUSTDESK_CLIPBOARD_OWNER_FORMAT.to_owned(),
+        MYDESK_CLIPBOARD_OWNER_FORMAT.to_owned(),
         side.get_owner_data(),
     ));
     // The Windows setter stops at the first format it fails to write, so a marker placed
-    // last can be skipped, leaving content RustDesk no longer recognizes as its own.
+    // last can be skipped, leaving content MyDesk no longer recognizes as its own.
     #[cfg(target_os = "windows")]
     data.insert(0, marker);
     #[cfg(not(target_os = "windows"))]
@@ -637,7 +637,7 @@ impl ClipboardContext {
         if !force {
             for c in data.iter() {
                 if let ClipboardData::Special((s, d)) = c {
-                    if s == RUSTDESK_CLIPBOARD_OWNER_FORMAT && side.is_owner(d) {
+                    if s == MYDESK_CLIPBOARD_OWNER_FORMAT && side.is_owner(d) {
                         return Ok(vec![]);
                     }
                 }
@@ -646,7 +646,7 @@ impl ClipboardContext {
         Ok(data
             .into_iter()
             .filter(|c| match c {
-                ClipboardData::Special((s, _)) => s != RUSTDESK_CLIPBOARD_OWNER_FORMAT,
+                ClipboardData::Special((s, _)) => s != MYDESK_CLIPBOARD_OWNER_FORMAT,
                 // Skip synchronizing empty text to the remote clipboard
                 ClipboardData::Text(text) => !text.is_empty(),
                 _ => true,
@@ -663,7 +663,7 @@ impl ClipboardContext {
         let data = self.get_formats_filter(
             &[
                 ClipboardFormat::FileUrl,
-                ClipboardFormat::Special(RUSTDESK_CLIPBOARD_OWNER_FORMAT),
+                ClipboardFormat::Special(MYDESK_CLIPBOARD_OWNER_FORMAT),
             ],
             side,
             force,
@@ -699,13 +699,13 @@ impl ClipboardContext {
     }
 
     #[cfg(all(feature = "unix-file-copy-paste", target_os = "macos"))]
-    fn get_file_urls_set_by_rustdesk(
+    fn get_file_urls_set_by_mydesk(
         data: Vec<ClipboardData>,
         _side: ClipboardSide,
     ) -> Vec<String> {
         for item in data.into_iter() {
             if let ClipboardData::FileUrl(urls) = item {
-                if is_file_url_set_by_rustdesk(&urls) {
+                if is_file_url_set_by_mydesk(&urls) {
                     return urls;
                 }
             }
@@ -714,7 +714,7 @@ impl ClipboardContext {
     }
 
     #[cfg(all(feature = "unix-file-copy-paste", target_os = "linux"))]
-    fn get_file_urls_set_by_rustdesk(data: Vec<ClipboardData>, side: ClipboardSide) -> Vec<String> {
+    fn get_file_urls_set_by_mydesk(data: Vec<ClipboardData>, side: ClipboardSide) -> Vec<String> {
         let exclude_path =
             clipboard::platform::unix::fuse::get_exclude_paths(side == ClipboardSide::Client);
         data.into_iter()
@@ -734,7 +734,7 @@ impl ClipboardContext {
     fn try_empty_clipboard_files(&mut self, side: ClipboardSide) {
         let _lock = ARBOARD_MTX.lock().unwrap();
         if let Ok(data) = self.get_formats(&[ClipboardFormat::FileUrl]) {
-            let urls = Self::get_file_urls_set_by_rustdesk(data, side);
+            let urls = Self::get_file_urls_set_by_mydesk(data, side);
             if !urls.is_empty() {
                 // FIXME:
                 // The host-side clear file clipboard `let _ = self.inner.clear();`,
@@ -748,7 +748,7 @@ impl ClipboardContext {
                 #[cfg(target_os = "macos")]
                 let is_kde_x11 = false;
                 let clear_holder_text = if is_kde_x11 {
-                    "RustDesk placeholder to clear the file clipboard"
+                    "MyDesk placeholder to clear the file clipboard"
                 } else {
                     ""
                 }
@@ -757,7 +757,7 @@ impl ClipboardContext {
                     .set_formats(&[
                         ClipboardData::Text(clear_holder_text),
                         ClipboardData::Special((
-                            RUSTDESK_CLIPBOARD_OWNER_FORMAT.to_owned(),
+                            MYDESK_CLIPBOARD_OWNER_FORMAT.to_owned(),
                             side.get_owner_data(),
                         )),
                     ])

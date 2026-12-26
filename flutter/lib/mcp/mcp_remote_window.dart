@@ -70,7 +70,7 @@ Future<dynamic> handleMcpWindowCall(
         return false;
       }
       if (allowAskForNoteAtEndOfConnection(entry.value, true)) {
-        return 'Ask the user to close this session in the RustDesk window so '
+        return 'Ask the user to close this session in the MyDesk window so '
             'they can enter an audit note or cancel.';
       }
       closeTab(entry.key);

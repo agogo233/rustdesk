@@ -14,14 +14,14 @@ import 'mcp_dispatcher.dart';
 import 'mcp_input.dart';
 import 'mcp_utils.dart';
 
-/// Requests from `rustdesk --mcp` processes, relayed by the native listener.
+/// Requests from `mydesk --mcp` processes, relayed by the native listener.
 const String _kMcpRequestEvent = 'mcp_request';
 
 class McpServerManager {
   McpServerManager._();
   static final McpServerManager instance = McpServerManager._();
 
-  RustDeskMcpBackend? _backend;
+  MyDeskMcpBackend? _backend;
   McpDispatcher? _dispatcher;
   final _operations = McpOperationQueue();
   String? lastError;
@@ -29,10 +29,10 @@ class McpServerManager {
 
   bool get running => _listening;
 
-  /// The entry an MCP client needs to start this RustDesk over stdio.
+  /// The entry an MCP client needs to start this MyDesk over stdio.
   Map<String, dynamic> clientConfig() => {
         'mcpServers': {
-          'rustdesk': {
+          'mydesk': {
             'command': Platform.resolvedExecutable,
             'args': ['--mcp'],
           }
@@ -63,7 +63,7 @@ class McpServerManager {
       return;
     }
     if (_dispatcher != null) return;
-    final backend = RustDeskMcpBackend(approveConnect: _askUser);
+    final backend = MyDeskMcpBackend(approveConnect: _askUser);
     _backend = backend;
     _dispatcher = McpDispatcher(backend);
     platformFFI.registerEventHandler(
@@ -111,9 +111,9 @@ class McpServerManager {
     if (await windowManager.isMinimized()) await windowManager.restore();
     await windowManager.show();
     await windowManager.focus();
-    // Closing the main window took it off the list of windows that keep RustDesk
+    // Closing the main window took it off the list of windows that keep MyDesk
     // running.
-    await rustDeskWinManager.registerActiveWindow(kWindowMainId);
+    await myDeskWinManager.registerActiveWindow(kWindowMainId);
     await RdPlatformChannel.instance.raiseWindow();
     final shown = Stopwatch()..start();
     final navigator = Navigator.of(context, rootNavigator: true);

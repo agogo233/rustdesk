@@ -99,7 +99,7 @@ void RaiseWithoutActivating(HWND window) {
 // Lets the Dart code of a main or sub window raise the window it runs in.
 void RegisterWindowChannel(flutter::FlutterViewController* controller) {
   flutter::MethodChannel<> channel(
-      controller->engine()->messenger(), "org.rustdesk.rustdesk/window",
+      controller->engine()->messenger(), "org.mydesk.mydesk/window",
       &flutter::StandardMethodCodec::GetInstance());
   // The view gets its top-level window later, so look that up on each call.
   HWND view = controller->view()->GetNativeWindow();
@@ -141,7 +141,7 @@ bool FlutterWindow::OnCreate() {
 
   flutter::MethodChannel<> channel(
     flutter_controller_->engine()->messenger(),
-    "org.rustdesk.rustdesk/host",
+    "org.mydesk.mydesk/host",
     &flutter::StandardMethodCodec::GetInstance());
 
   channel.SetMethodCallHandler(

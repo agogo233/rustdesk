@@ -31,7 +31,7 @@ use windows::Win32::{Foundation::HANDLE, System::Pipes::GetNamedPipeClientProces
 #[cfg(windows)]
 #[inline]
 pub(crate) fn is_windows_main_or_service_ipc(postfix: &str) -> bool {
-    // The MCP pipes of `rustdesk --mcp` take the main pipe's protection.
+    // The MCP pipes of `mydesk --mcp` take the main pipe's protection.
     postfix.is_empty()
         || hbb_common::config::is_service_ipc_postfix(postfix)
         || postfix.starts_with(crate::POSTFIX_MCP)
@@ -1012,7 +1012,7 @@ mod tests {
     #[cfg(all(windows, not(feature = "flutter")))]
     fn test_portable_service_helper_trust_requires_content_match() {
         let unique = format!(
-            "rustdesk-portable-helper-trust-test-{}-{}",
+            "mydesk-portable-helper-trust-test-{}-{}",
             std::process::id(),
             std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)

@@ -1354,7 +1354,7 @@ mod tests {
             assert!(is_requested_screenshot(&response));
             store_screenshot(response);
         }
-        let path = std::env::temp_dir().join(format!("rustdesk-mcp-{session_id}.png"));
+        let path = std::env::temp_dir().join(format!("mydesk-mcp-{session_id}.png"));
         let path = path.to_string_lossy();
 
         assert_eq!(save_screenshot(&wanted, &path).as_deref(), Some(""));

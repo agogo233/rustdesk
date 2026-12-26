@@ -1427,7 +1427,7 @@ pub fn main_get_local_option(key: String) -> SyncReturn<String> {
     SyncReturn(get_local_option(key))
 }
 
-/// Lets `rustdesk --mcp` processes of this user reach the main window. Returns
+/// Lets `mydesk --mcp` processes of this user reach the main window. Returns
 /// an error message, or an empty string once it listens.
 pub fn main_start_mcp_server() -> String {
     #[cfg(not(any(target_os = "android", target_os = "ios")))]

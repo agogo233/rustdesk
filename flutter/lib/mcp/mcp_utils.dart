@@ -28,7 +28,7 @@ final List<RegExp> _kMcpDirectAddress = [
       caseSensitive: false),
 ];
 
-/// Ids RustDesk dials directly instead of through the ID server, as
+/// Ids MyDesk dials directly instead of through the ID server, as
 /// `is_direct_ip_access` in src/common.rs decides.
 bool mcpIsDirectAddress(String id) =>
     _kMcpDirectAddress.any((r) => r.hasMatch(id));
@@ -36,11 +36,11 @@ bool mcpIsDirectAddress(String id) =>
 const String mcpInputDisabledMessage =
     'Input does not reach this peer: the session is in View Mode, or the '
     'remote side has turned off keyboard and mouse control. Ask the user to '
-    'change that in the RustDesk window.';
+    'change that in the MyDesk window.';
 
 const String mcpNotReadyMessage =
     'The session is not ready yet: it is still connecting or waiting for '
-    'authentication. Check the RustDesk window, then call list_sessions and '
+    'authentication. Check the MyDesk window, then call list_sessions and '
     'retry once `ready` is true.';
 
 /// At most one in-flight operation per key.
@@ -192,19 +192,19 @@ McpConnectionStatus? mcpConnectionDialog(Map<String, dynamic> evt) {
 String? mcpNextStep(String state) {
   switch (state) {
     case 'needs_password':
-      return 'Ask the user to type the password in the RustDesk window. When '
+      return 'Ask the user to type the password in the MyDesk window. When '
           'they have, call get_session.';
     case 'wrong_password':
       return 'The password was rejected. Ask the user to type the correct '
-          'password in the RustDesk window. When they have, call get_session.';
+          'password in the MyDesk window. When they have, call get_session.';
     case 'needs_2fa':
-      return 'Ask the user to enter the two-factor code in the RustDesk '
+      return 'Ask the user to enter the two-factor code in the MyDesk '
           'window. When they have, call get_session.';
     case 'unverified':
       return 'The agent may not use this session; it stays open for the user.';
     case 'error':
       return 'The connection failed. The user can retry or close it in the '
-          'RustDesk window; call get_session to see the result.';
+          'MyDesk window; call get_session to see the result.';
     case 'waiting_for_remote_accept':
       return 'Waiting for the person at the remote computer to accept the '
           'request. Ask them to accept it, then call get_session with wait_ms.';

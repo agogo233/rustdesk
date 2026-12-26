@@ -1,5 +1,5 @@
-//! MCP over stdio. An MCP client starts `rustdesk --mcp`, which relays each
-//! message between its stdin/stdout and this user's RustDesk window over local
+//! MCP over stdio. An MCP client starts `mydesk --mcp`, which relays each
+//! message between its stdin/stdout and this user's MyDesk window over local
 //! IPC. The window's Dart dispatcher answers. No network port is opened.
 
 use crate::ipc::{self, Connection, ConnectionTmpl};
@@ -33,9 +33,9 @@ const CONNECT_TIMEOUT_MS: u64 = 1_000;
 const LOG_INTERVAL: Duration = Duration::from_secs(5);
 // JSON-RPC implementation-defined server error.
 const SERVER_ERROR: i32 = -32000;
-const UNAVAILABLE: &str = "RustDesk is not running, or its MCP server is turned off. Start \
-    RustDesk, turn on \"Enable MCP server\" in Settings > General, then retry.";
-const CLOSED: &str = "RustDesk closed the MCP connection before answering. The call may \
+const UNAVAILABLE: &str = "MyDesk is not running, or its MCP server is turned off. Start \
+    MyDesk, turn on \"Enable MCP server\" in Settings > General, then retry.";
+const CLOSED: &str = "MyDesk closed the MCP connection before answering. The call may \
     have run: check the session before you retry it.";
 
 lazy_static::lazy_static! {
@@ -53,7 +53,7 @@ fn postfix() -> String {
     crate::POSTFIX_MCP.to_owned()
 }
 
-/// Starts accepting `rustdesk --mcp` processes of this user, unless it already does.
+/// Starts accepting `mydesk --mcp` processes of this user, unless it already does.
 pub fn start() -> ResultType<()> {
     let mut listener = LISTENER.lock().unwrap();
     if listener.is_some() {
@@ -74,7 +74,7 @@ pub fn start() -> ResultType<()> {
     Ok(())
 }
 
-/// Stops accepting and closes the connections of running `rustdesk --mcp` processes.
+/// Stops accepting and closes the connections of running `mydesk --mcp` processes.
 pub fn stop() {
     // Held until the old listener has gone, so a new one cannot start meanwhile.
     let mut listener = LISTENER.lock().unwrap();
@@ -84,7 +84,7 @@ pub fn stop() {
     }
 }
 
-/// Sends the dispatcher's answer to the `rustdesk --mcp` process that asked.
+/// Sends the dispatcher's answer to the `mydesk --mcp` process that asked.
 pub fn reply(client: i32, body: String) {
     if let Some(tx) = CLIENTS.lock().unwrap().get(&client) {
         tx.send(body).ok();
@@ -130,7 +130,7 @@ async fn relay(stream: Connection) {
     let client = NEXT_CLIENT.fetch_add(1, Ordering::Relaxed);
     let (tx, mut rx) = mpsc::unbounded_channel::<String>();
     CLIENTS.lock().unwrap().insert(client, tx);
-    // Reading goes on while a reply is written: `rustdesk --mcp` may be blocked
+    // Reading goes on while a reply is written: `mydesk --mcp` may be blocked
     // writing a large request at the same time, and neither write would finish.
     let (mut sink, mut source) = stream.into_framed().split();
     let read = async {
@@ -168,16 +168,16 @@ fn forward(client: i32, bytes: &[u8]) {
     }
 }
 
-/// `rustdesk --mcp`: relays MCP messages between stdin/stdout and this user's
-/// RustDesk window, and connects again after RustDesk restarts. Requests made
-/// while RustDesk cannot be reached, or left unanswered when it closes the
+/// `mydesk --mcp`: relays MCP messages between stdin/stdout and this user's
+/// MyDesk window, and connects again after MyDesk restarts. Requests made
+/// while MyDesk cannot be reached, or left unanswered when it closes the
 /// connection, get an error response.
 #[tokio::main(flavor = "current_thread")]
 pub async fn run_stdio() {
     let mut lines = BufReader::new(tokio::io::stdin()).lines();
     let mut stdout = tokio::io::stdout();
     let mut conn: Option<ConnectionTmpl<ConnectionClient>> = None;
-    // Requests sent to RustDesk and not yet answered, by their JSON-encoded id.
+    // Requests sent to MyDesk and not yet answered, by their JSON-encoded id.
     let mut pending = HashMap::new();
     loop {
         tokio::select! {
@@ -190,7 +190,7 @@ pub async fn run_stdio() {
                     conn = ipc::connect_mcp(CONNECT_TIMEOUT_MS, &postfix())
                         .await
                         .map_err(|err| {
-                            throttled_log!(LOG_INTERVAL, warn, "Failed to reach RustDesk: {err}")
+                            throttled_log!(LOG_INTERVAL, warn, "Failed to reach MyDesk: {err}")
                         })
                         .ok();
                 }
@@ -298,7 +298,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn requests_unanswered_by_rustdesk_get_an_error_with_their_id() {
+    fn requests_unanswered_by_mydesk_get_an_error_with_their_id() {
         let batch = br#"[{"jsonrpc":"2.0","id":7,"method":"tools/list"},
             {"jsonrpc":"2.0","method":"notifications/initialized"},
             {"jsonrpc":"2.0","id":"a","result":{}}]"#;

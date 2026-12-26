@@ -25,17 +25,17 @@ const Duration _kScreenshotTimeout = Duration(seconds: 15);
 /// The remote window did not answer, usually because it is still starting.
 class McpWindowBusy extends McpToolException {
   McpWindowBusy()
-      : super('The RustDesk window did not respond. If it was just opened, '
+      : super('The MyDesk window did not respond. If it was just opened, '
             'try again in a moment.');
 }
 
 enum _ControlApproval { newConnection, prompt }
 
-class RustDeskMcpBackend implements McpBackend {
+class MyDeskMcpBackend implements McpBackend {
   /// True grants initial control too; false denies, null means approval expired.
   final Future<bool?> Function(String peerId) approveConnect;
 
-  RustDeskMcpBackend({required this.approveConnect});
+  MyDeskMcpBackend({required this.approveConnect});
 
   bool _stopped = false;
 
@@ -88,7 +88,7 @@ class RustDeskMcpBackend implements McpBackend {
 
   /// Every open session, including those the agent may not see.
   Future<List<Map<String, dynamic>>> listSessions() async {
-    final windows = rustDeskWinManager.remoteDesktopWindows;
+    final windows = myDeskWinManager.remoteDesktopWindows;
     final answers = await Future.wait(windows.map((id) async {
       try {
         final raw = await _callWindowId(
@@ -195,7 +195,7 @@ class RustDeskMcpBackend implements McpBackend {
   McpInputState? _inputFor(String sessionId) =>
       _input[bind.sessionMcpConnectionId(sessionId: UuidValue(sessionId))];
 
-  // RustDesk can end a grant on its own, e.g. when a reconnect is not verified.
+  // MyDesk can end a grant on its own, e.g. when a reconnect is not verified.
   bool _holds(String sessionId, McpInputState? input) =>
       input != null &&
       input.active &&
@@ -254,7 +254,7 @@ class RustDeskMcpBackend implements McpBackend {
   }
 
   Future<void> _refreshControl({String? cancelledRequest}) async {
-    await Future.wait(rustDeskWinManager.remoteDesktopWindows.map((window) =>
+    await Future.wait(myDeskWinManager.remoteDesktopWindows.map((window) =>
         _notifyWindow(window, kWindowEventMcpRefreshControl,
             {'cancelled_request': cancelledRequest})));
   }
@@ -276,7 +276,7 @@ class RustDeskMcpBackend implements McpBackend {
     try {
       await Future.wait(_input.keys.toList().map(_releaseConnection));
     } finally {
-      await Future.wait(rustDeskWinManager.remoteDesktopWindows.map((id) =>
+      await Future.wait(myDeskWinManager.remoteDesktopWindows.map((id) =>
           _notifyWindow(
               id, kWindowEventMcpStop, {'cancelled_requests': cancelled})));
     }
@@ -343,11 +343,11 @@ class RustDeskMcpBackend implements McpBackend {
 
   Future<({String sessionId, McpInputState input})> _open(String peerId) async {
     _checkRunning();
-    // RustDesk rewrites `id/r` and `id@server` before it loads the peer's
+    // MyDesk rewrites `id/r` and `id@server` before it loads the peer's
     // settings, so the checks below would read another peer's. A brace would
     // garble the ID that the approval dialog shows.
     if (peerId.contains(RegExp(r'[@/\\{}]'))) {
-      throw McpToolException('Use the plain RustDesk ID, without "/r" or '
+      throw McpToolException('Use the plain MyDesk ID, without "/r" or '
           '"@server".');
     }
     if (mcpIsDirectAddress(peerId)) {
@@ -356,7 +356,7 @@ class RustDeskMcpBackend implements McpBackend {
     // Automatic OS login may type the saved OS password when the session starts.
     if (bind.mainGetPeerOptionSync(id: peerId, key: 'auto-login').isNotEmpty) {
       throw McpToolException('Automatic OS login is set for $peerId, so the '
-          'agent may not open it. Ask the user to connect it in RustDesk, '
+          'agent may not open it. Ask the user to connect it in MyDesk, '
           'then call request_control.');
     }
     final allowed = await approveConnect(peerId);
@@ -372,7 +372,7 @@ class RustDeskMcpBackend implements McpBackend {
     try {
       open = await listSessions();
     } on McpWindowBusy {
-      throw McpToolException('A RustDesk window is still opening. Call '
+      throw McpToolException('A MyDesk window is still opening. Call '
           'connect again.');
     }
     if (open.any((s) => s['peer_id'] == peerId)) {
@@ -381,7 +381,7 @@ class RustDeskMcpBackend implements McpBackend {
     }
     _checkRunning();
     final sessionId = Uuid().v4();
-    await rustDeskWinManager
+    await myDeskWinManager
         .newRemoteDesktop(peerId, sessionId: sessionId)
         .timeout(_kSessionWaitTimeout, onTimeout: () => throw McpWindowBusy());
     final deadline = DateTime.now().add(_kSessionWaitTimeout);
@@ -421,7 +421,7 @@ class RustDeskMcpBackend implements McpBackend {
       return 'Granted. The connection is now under agent control.';
     } on TimeoutException {
       return 'Not granted yet: the user has not answered the request in the '
-          'RustDesk window. Call request_control again to keep waiting.';
+          'MyDesk window. Call request_control again to keep waiting.';
     }
   }
 
@@ -525,7 +525,7 @@ class RustDeskMcpBackend implements McpBackend {
         continue;
       }
       final state = s['state'] as String;
-      // RustDesk has ended any agent control of an unverified connection.
+      // MyDesk has ended any agent control of an unverified connection.
       if (state == 'unverified') throw McpToolException(mcpUnverifiedMessage);
       if (input != null) _checkGrant(sessionId, input);
       if (state == 'error') {
@@ -593,7 +593,7 @@ class RustDeskMcpBackend implements McpBackend {
     // request is never taken for this one.
     final requestId = Uuid().v4();
     final file =
-        File('${Directory.systemTemp.path}/rustdesk_mcp_$requestId.png');
+        File('${Directory.systemTemp.path}/mydesk_mcp_$requestId.png');
     try {
       await bind.sessionTakeMcpScreenshot(
           sessionId: sid, display: display, requestId: requestId);

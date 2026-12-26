@@ -28,7 +28,7 @@ lazy_static::lazy_static! {
     static ref PASTE_OBSERVER_INFO: Arc<Mutex<Option<PasteObserverInfo>>> = Default::default();
 }
 
-pub const TEMP_FILE_PREFIX: &str = ".rustdesk_";
+pub const TEMP_FILE_PREFIX: &str = ".mydesk_";
 
 // The paste observer watches the whole disk for the placeholder's name. Other accounts can list
 // `/tmp`; they can neither list this per-user folder nor get its FSEvents, so they cannot learn the

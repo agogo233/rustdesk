@@ -28,7 +28,7 @@ class McpImage {
 }
 
 /// Operations an MCP client may perform. The dispatcher is independent of the
-/// RustDesk FFI so that it can be unit tested without the native library.
+/// MyDesk FFI so that it can be unit tested without the native library.
 abstract class McpBackend {
   /// Opens a remote desktop session and returns its description. While the
   /// user has not answered or the window is still opening, returns a
@@ -72,7 +72,7 @@ abstract class McpBackend {
   /// [action] is one of [kMcpRemoteActions].
   Future<void> remoteAction(String sessionId, String action);
 
-  /// [key] uses RustDesk key names such as `VK_RETURN` or `VK_A`. [action] is
+  /// [key] uses MyDesk key names such as `VK_RETURN` or `VK_A`. [action] is
   /// one of [kMcpKeyActions].
   Future<void> pressKey(String sessionId, String key, List<String> modifiers,
       {String action = 'press'});
@@ -197,7 +197,7 @@ const _sessionSchema = {
           'input_scale': {
             'type': 'number',
             'description':
-                'Physical pixels per input unit. RustDesk applies this factor.',
+                'Physical pixels per input unit. MyDesk applies this factor.',
           },
         },
         'required': ['index', 'x', 'y', 'width', 'height'],
@@ -265,14 +265,14 @@ class McpDispatcher {
             'the session is ready, fails with the reason if the connection '
             'fails, or returns early with a `state` such as `needs_password` '
             'and a `next_step`. Passwords and two-factor codes are entered by '
-            'the user in the RustDesk window, never through this server. '
+            'the user in the MyDesk window, never through this server. '
             'State `opening` means the user has not '
             'answered yet or the window is still opening; call connect again '
             'with the same peer_id to keep waiting.',
         {
           'peer_id': {
             'type': 'string',
-            'description': 'RustDesk ID of the peer.'
+            'description': 'MyDesk ID of the peer.'
           },
         },
         ['peer_id'],
@@ -823,9 +823,9 @@ class McpDispatcher {
           'capabilities': {
             'tools': {'listChanged': false},
           },
-          'serverInfo': {'name': 'rustdesk', 'version': '1.0.0'},
+          'serverInfo': {'name': 'mydesk', 'version': '1.0.0'},
           'instructions':
-              'Controls remote computers through RustDesk together with a human. '
+              'Controls remote computers through MyDesk together with a human. '
                   'Call `connect`, then `screenshot` to see the screen before '
                   'using mouse or keyboard tools. If a write is refused because '
                   'the human is in control, call `request_control`; call '

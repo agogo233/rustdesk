@@ -1872,7 +1872,7 @@ mod tests {
             id,
             JobType::Generic,
             "/fake/remote".to_string(),
-            DataSource::FilePath(std::env::temp_dir().join(format!("rustdesk_validation_{id}"))),
+            DataSource::FilePath(std::env::temp_dir().join(format!("mydesk_validation_{id}"))),
             0,
             false,
             true,
@@ -1907,7 +1907,7 @@ mod tests {
     #[cfg(unix)]
     #[test]
     fn transfer_preserves_folder_containing_only_a_hidden_link() {
-        let root = TestTempDir::new("rustdesk_hidden_link");
+        let root = TestTempDir::new("mydesk_hidden_link");
         let folder = root.join("folder");
         std::fs::create_dir_all(&folder).unwrap();
         std::os::unix::fs::symlink("missing", folder.join(".link")).unwrap();
@@ -2190,7 +2190,7 @@ mod tests {
 
     #[test]
     fn write_confirmation_compares_modified_time_in_seconds() {
-        let tmp_root = TestTempDir::new("rustdesk_digest_secs");
+        let tmp_root = TestTempDir::new("mydesk_digest_secs");
         std::fs::create_dir_all(&tmp_root.path).expect("create temp dir");
         let file = tmp_root.join("same.txt");
         std::fs::write(&file, b"content").expect("create file");

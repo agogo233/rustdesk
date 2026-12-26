@@ -20,10 +20,10 @@ use std::{
 };
 
 pub(super) const BUS_NAME: &str = "org.kde.KWin";
-const SCRIPT_NAME: &str = "rustdesk-privacy";
+const SCRIPT_NAME: &str = "mydesk-privacy";
 const SCRIPTING: &str = "org.kde.kwin.Scripting";
 const EFFECTS: &str = "org.kde.kwin.Effects";
-const ACK_PATH: &str = "/org/rustdesk/privacy";
+const ACK_PATH: &str = "/org/mydesk/privacy";
 const TIMEOUT: Duration = Duration::from_secs(2);
 const ACK_TIMEOUT: Duration = Duration::from_secs(3);
 /// `Window::excludeFromCapture`.
@@ -243,7 +243,7 @@ function add(window) {{
         workspace.windowList().forEach(function (other) {{
             if (other.pid !== PID) workspace.constrain(other, window);
         }});
-        callDBus("{bus_name}", "{ACK_PATH}", "org.rustdesk.PrivacyMode", "Marked", window.excludeFromCapture === true);
+        callDBus("{bus_name}", "{ACK_PATH}", "org.mydesk.PrivacyMode", "Marked", window.excludeFromCapture === true);
     }} else {{
         ours.forEach(function (overlay) {{ workspace.constrain(window, overlay); }});
     }}

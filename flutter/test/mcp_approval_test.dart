@@ -18,7 +18,7 @@ import 'package:flutter_hbb/utils/multi_window_manager.dart';
 import 'package:uuid/uuid.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-class _Binding extends Fake implements RustdeskImpl {
+class _Binding extends Fake implements MydeskImpl {
   final options = <String, String>{};
   final peerOptions = <String, String>{};
 
@@ -35,7 +35,7 @@ class _Binding extends Fake implements RustdeskImpl {
   String grant = '';
 
   @override
-  String mainGetAppNameSync({dynamic hint}) => 'RustDesk';
+  String mainGetAppNameSync({dynamic hint}) => 'MyDesk';
 
   @override
   String mainGetPeerOptionSync(
@@ -94,7 +94,7 @@ class _Session extends Fake implements FFI {
   final dialogManager = OverlayDialogManager();
 }
 
-class _Backend extends RustDeskMcpBackend {
+class _Backend extends MyDeskMcpBackend {
   _Backend(Future<bool?> Function(String) approveConnect)
       : super(approveConnect: approveConnect);
 
@@ -110,7 +110,7 @@ class _Backend extends RustDeskMcpBackend {
           : [];
 }
 
-class _HumanSession extends RustDeskMcpBackend {
+class _HumanSession extends MyDeskMcpBackend {
   _HumanSession() : super(approveConnect: (_) async => false);
 
   @override
@@ -158,7 +158,7 @@ void main() {
     await expectLater(
         backend.connect('123'),
         toolError('Automatic OS login is set for 123, so the agent may not '
-            'open it. Ask the user to connect it in RustDesk, then call '
+            'open it. Ask the user to connect it in MyDesk, then call '
             'request_control.'));
     for (final peer in [
       '123/r',
@@ -169,13 +169,13 @@ void main() {
       '12{34'
     ]) {
       await expectLater(backend.connect(peer),
-          toolError('Use the plain RustDesk ID, without "/r" or "@server".'));
+          toolError('Use the plain MyDesk ID, without "/r" or "@server".'));
     }
     await expectLater(backend.connect(' \t'),
         toolError('Missing or invalid argument: peer_id'));
   });
 
-  test('requests of rustdesk --mcp get their answer back', () async {
+  test('requests of mydesk --mcp get their answer back', () async {
     final manager = McpServerManager.instance;
     binding.options[kOptionEnableMcpServer] = 'Y';
     await manager.sync();
@@ -207,7 +207,7 @@ void main() {
             ? 'a tab reused by the window stays under human control'
             : 'the launched tab receives initial control', () async {
       binding.options[kOptionOpenNewConnInTabs] = 'Y';
-      final backend = RustDeskMcpBackend(approveConnect: (_) async => true);
+      final backend = MyDeskMcpBackend(approveConnect: (_) async => true);
       final messenger =
           TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
       const windows = MethodChannel('mixin.one/flutter_multi_window');
@@ -236,12 +236,12 @@ void main() {
         return null;
       });
       addTearDown(() {
-        rustDeskWinManager.clearWindowType(WindowType.RemoteDesktop);
+        myDeskWinManager.clearWindowType(WindowType.RemoteDesktop);
         messenger.setMockMethodCallHandler(windows, null);
         messenger.setMockMethodCallHandler(events, null);
       });
       // The window is registered before its human tab has mounted.
-      await rustDeskWinManager.newRemoteDesktop(reuse ? '123' : '456');
+      await myDeskWinManager.newRemoteDesktop(reuse ? '123' : '456');
       if (reuse) {
         await expectLater(
             backend.connect('123'),
@@ -262,7 +262,7 @@ void main() {
         inputAllowed = false;
         await expectLater(backend.pressKey(binding.tab, 'a', const []),
             toolError(mcpInputDisabledMessage));
-        // RustDesk ended the grant, e.g. after an unverified reconnect.
+        // MyDesk ended the grant, e.g. after an unverified reconnect.
         binding.grant = '';
         expect((await backend.connect('123'))['mode'], 'human');
       }
@@ -273,7 +273,7 @@ void main() {
       'closing the last session keeps the main window a connect prompt reopened',
       (tester) async {
     const main = MethodChannel('window_manager');
-    const window = MethodChannel('org.rustdesk.rustdesk/window');
+    const window = MethodChannel('org.mydesk.mydesk/window');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     final calls = <String>[];
@@ -282,12 +282,12 @@ void main() {
       return call.method == 'isMinimized' ? false : null;
     });
     messenger.setMockMethodCallHandler(window, (_) async => null);
-    rustDeskWinManager.registerActiveWindowListener(onActiveWindowChanged);
+    myDeskWinManager.registerActiveWindowListener(onActiveWindowChanged);
     const sessionWindow = 1;
     final manager = McpServerManager.instance;
     addTearDown(() async {
-      rustDeskWinManager.unregisterActiveWindowListener(onActiveWindowChanged);
-      await rustDeskWinManager.unregisterActiveWindow(kWindowMainId);
+      myDeskWinManager.unregisterActiveWindowListener(onActiveWindowChanged);
+      await myDeskWinManager.unregisterActiveWindow(kWindowMainId);
       binding.options[kOptionEnableMcpServer] = 'N';
       await manager.sync();
       messenger.setMockMethodCallHandler(main, null);
@@ -299,10 +299,10 @@ void main() {
     // The manager keeps its queue, which must not belong to this test's fake clock.
     await tester.runAsync(manager.sync);
 
-    await rustDeskWinManager.registerActiveWindow(kWindowMainId);
-    await rustDeskWinManager.registerActiveWindow(sessionWindow);
+    await myDeskWinManager.registerActiveWindow(kWindowMainId);
+    await myDeskWinManager.registerActiveWindow(sessionWindow);
     // The user closes the main window, which only hides it.
-    await rustDeskWinManager.unregisterActiveWindow(kWindowMainId);
+    await myDeskWinManager.unregisterActiveWindow(kWindowMainId);
     final connect = platformFFI.tryHandle({
       'name': 'mcp_request',
       'client': 3,
@@ -322,7 +322,7 @@ void main() {
     await tester.pumpAndSettle();
     await connect;
 
-    await rustDeskWinManager.unregisterActiveWindow(sessionWindow);
+    await myDeskWinManager.unregisterActiveWindow(sessionWindow);
     expect(calls, isNot(contains('close')));
   });
 
@@ -331,7 +331,7 @@ void main() {
     const channel = MethodChannel('mixin.one/flutter_multi_window');
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-    const window = MethodChannel('org.rustdesk.rustdesk/window');
+    const window = MethodChannel('org.mydesk.mydesk/window');
     messenger.setMockMethodCallHandler(channel, (_) async => null);
     messenger.setMockMethodCallHandler(window, (_) async => null);
     kWindowId = 1;
