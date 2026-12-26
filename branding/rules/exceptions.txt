@@ -953,3 +953,6 @@ Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=e4e17990ea83
 Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=e4e17990ea8342192d7164d3a8cadc48ef083d5b#e4e17990ea8342192d7164d3a8cadc48ef083d5b"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=e4e17990ea8342192d7164d3a8cadc48ef083d5b#e4e17990ea8342192d7164d3a8cadc48ef083d5b"
 Cargo.lock	source = "git+https://github.com/rustdesk-org/webrtc?rev=e4e17990ea8342192d7164d3a8cadc48ef083d5b#e4e17990ea8342192d7164d3a8cadc48ef083d5b"
+Cargo.toml	fsevent = { git = "https://github.com/rustdesk-org/fsevent-rust", rev = "c491027a537da2b968aaaebf670ae533a4230c40" }
+Cargo.lock	source = "git+https://github.com/rustdesk-org/fsevent-rust?rev=c491027a537da2b968aaaebf670ae533a4230c40#c491027a537da2b968aaaebf670ae533a4230c40"
+Cargo.lock	source = "git+https://github.com/rustdesk-org/arboard#08845a50fe0cc0495010fbbfab6573247d3a993f"
