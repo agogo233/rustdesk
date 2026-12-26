@@ -44941,7 +44941,7 @@ index b9d3159761..731dd8d630 100644
  }
 +
 diff --git a/src/lang/it.rs b/src/lang/it.rs
-index afb06797ae..cc7599deba 100644
+index afb06797ae..636aae463e 100644
 --- a/src/lang/it.rs
 +++ b/src/lang/it.rs
 @@ -2,851 +2,1705 @@ lazy_static::lazy_static! {
@@ -46592,6 +46592,7 @@ index afb06797ae..cc7599deba 100644
 -        ("Renew trust", "Rinnova attendibilità"),
 -        ("install-directory-not-empty-tip", "La cartella selezionata non è vuota. L'installazione potrebbe eliminare i dati esistenti. Valuta la possibilità di scegliere una cartella diversa."),
 -        ("Request approval", "Richiedi approvazione"),
+-        ("Forever", "Per sempre"),
 +
 +        ("api_server_connection_tip", ""),
 +
@@ -46617,7 +46618,7 @@ index afb06797ae..cc7599deba 100644
 +
 +        ("Request approval", ""),
 +
-         ("Forever", "Per sempre"),
++        ("Forever", ""),
 +
          ("username-login-disabled-oidc-unavailable", "L'accesso con utente e password è disabilitato e non sono disponibili metodi di accesso OIDC."),
 +

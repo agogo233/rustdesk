@@ -1655,7 +1655,7 @@ pub static ref T: std::collections::HashMap<&'static str, &'static str> =
 
         ("Request approval", ""),
 
-        ("Forever", "Per sempre"),
+        ("Forever", ""),
 
         ("username-login-disabled-oidc-unavailable", "L'accesso con utente e password è disabilitato e non sono disponibili metodi di accesso OIDC."),
 
